@@ -1,0 +1,995 @@
+{
+ "slug": "encube-ethicals-ltd",
+ "company": "Encube Ethicals Limited",
+ "generated": "2026-12-01T02:25Z",
+ "kpis": [
+  {
+   "label": "Revenue FY26",
+   "value": 1848.7,
+   "fmt": "cr",
+   "sub": "CAGR FY24-FY26",
+   "subval": 0.3048,
+   "subfmt": "pct"
+  },
+  {
+   "label": "PAT FY26",
+   "value": 436.7,
+   "fmt": "cr",
+   "sub": "CAGR FY24-FY26",
+   "subval": 0.6726,
+   "subfmt": "pct"
+  },
+  {
+   "label": "EBITDA margin",
+   "value": 0.3588,
+   "fmt": "pct",
+   "sub": "FY24",
+   "subval": 0.2741,
+   "subfmt": "pct"
+  },
+  {
+   "label": "Cash conversion (CFO / PAT, 3 yrs)",
+   "value": 0.9316,
+   "fmt": "pct",
+   "tone": "good"
+  },
+  {
+   "label": "Cash tax rate (3 yrs)",
+   "value": 0.2624,
+   "fmt": "pct",
+   "tone": "good"
+  },
+  {
+   "label": "P/E at reference (post-issue)",
+   "value": 49.45,
+   "fmt": "x",
+   "sub": "peer median",
+   "subval": 29.8591,
+   "subfmt": "x"
+  },
+  {
+   "label": "Adjusted P/E (earnings quality)",
+   "value": 49.49,
+   "fmt": "x",
+   "sub": "reported",
+   "subval": 45.88,
+   "subfmt": "x"
+  },
+  {
+   "label": "Blended value (Neutral)",
+   "value": 251.5247,
+   "fmt": "rs",
+   "sub": "vs reference",
+   "subval": -0.6172,
+   "subfmt": "pct"
+  },
+  {
+   "label": "Reference price",
+   "value": 657.0,
+   "fmt": "rs",
+   "sub": "Rs 625-657"
+  }
+ ],
+ "focus": [
+  {
+   "level": "WATCH",
+   "title": "Cash flow vs profit",
+   "detail": "CFO Rs 181.9 / 299.8 / 303.1 cr FY24-26 against PAT Rs 156.1 / 249.6 / 436.7 cr: cumulative CFO 93% of PAT. H1 FY27 CFO was -Rs 6.0 cr on PAT Rs 280.3 cr as receivables rose by Rs 262.5 cr (US generics growth; Global Generics +54%). Growth-led, to be watched over the full year.",
+   "page": "p. 90"
+  },
+  {
+   "level": "WATCH",
+   "title": "Customer / supplier / geographic concentration",
+   "detail": "US 58.6% / 57.5% / 64.7% of revenue FY24-26 and 71.1% in H1 FY27 (topical generics are exempt from the current US pharma tariffs, p. 36); largest customer 13.3% / 13.5% / 12.6%, top 10 59.7% of FY26 revenue (p. 27); top five generic products 30-47% of Global Generics sales (p. 417). Typical for a US-focused generics exporter.",
+   "page": "pp. 22-23, 27, 36"
+  },
+  {
+   "level": "WATCH",
+   "title": "Contingent liabilities",
+   "detail": "Contingent liabilities Rs 8.3 cr at Sep-26 (p. 92). Not included: DGGI show-cause notice of Rs 98.4 cr on GST refunds 2019-24 (Bombay High Court stayed the hearing; a CBIC circular of 26-Oct-2026 made the rule's omission retrospective, p. 464), and a US DoJ civil investigative demand (2023) on Rx-labelled diclofenac gel shipments to Medicare, with no claim raised (p. 92).",
+   "page": "pp. 92, 464"
+  },
+  {
+   "level": "WATCH",
+   "title": "SME conditions",
+   "detail": "Independent director Sudarshan Jain and CFO C.S. Muralidharan are named in criminal proceedings under the Drugs and Cosmetics Act from former roles at other entities; not related to the company.",
+   "page": "p. 42"
+  },
+  {
+   "level": "GUARD",
+   "title": "Valuation model guard",
+   "detail": "AMBER: DCF and relative diverge by -57.8% - the divergence is the finding; name its cause",
+   "page": ""
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (medium)",
+   "detail": "Anchor book (bids 2-Dec-2026)",
+   "page": "NSE / BSE anchor allocation"
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (medium)",
+   "detail": "Product-level US sales and price erosion by top generic products",
+   "page": "Company"
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (medium)",
+   "detail": "Outcome of the US DoJ civil investigative demand (Medicare, Rx labelling)",
+   "page": "Company / US DoJ"
+  }
+ ],
+ "comfort": [
+  {
+   "title": "Bonus issue / share-count consistency",
+   "detail": "Sub-division 1:10 and bonus 2:1 (13-Jul-2026, 20,25,89,860 bonus shares, p. 107); EPS restated for both in every year (p. 135). FY26 basic EPS Rs 14.38 on owners' PAT Rs 437.0 cr = 30.39 crore weighted shares; pre-issue capital 30,49,26,240 shares (p. 103), on which FY26 EPS is Rs 14.33. Pure OFS, so post-issue capital is unchanged.",
+   "page": "pp. 89, 103-107, 135"
+  },
+  {
+   "title": "Current vs deferred tax",
+   "detail": "Current tax Rs 55.0 / 73.5 / 168.7 cr = 26% / 22% / 29% of PBT; income tax paid in cash Rs 52.7 / 76.4 / 153.4 cr (p. 90).",
+   "page": "pp. 89-90"
+  },
+  {
+   "title": "Related-party capex & subsidiaries",
+   "detail": "Related-party transactions Rs 8.8 / 11.5 / 16.9 cr = 0.81% / 0.86% / 0.91% of revenue FY24-26, mainly KMP pay and promoter-group rent; no related-party capex. SBLC-backed guarantees by the company for the US subsidiary Rs 198.8 cr at Mar-26 (p. 41) are intra-group.",
+   "page": "p. 47"
+  },
+  {
+   "title": "Revaluation reserve",
+   "detail": "No revaluation reserve; no shares issued out of revaluation reserves.",
+   "page": "pp. 88, 110"
+  },
+  {
+   "title": "Goodwill vs tangible equity",
+   "detail": "No goodwill. Intangibles Rs 231.1 cr at Mar-26 (12% of net worth), mainly acquired ANDAs/dossiers Rs 143.9 cr and brands Rs 65.3 cr; all amortised through profit (Rs 40.8 cr FY26).",
+   "page": "pp. 88, 356"
+  },
+  {
+   "title": "Auditor qualifications / changes",
+   "detail": "Walker Chandiok & Co LLP; opinion unmodified. Emphasis of matter limited to the special-purpose basis of the interim statements; other matters on an unaudited associate (immaterial) and CARO / audit-trail observations.",
+   "page": "p. 42"
+  },
+  {
+   "title": "CARO / audit trail",
+   "detail": "USFDA: Goa facility VAI (June 2024, nine observations, inspection closed); Indore facility NAI (January 2025). No warning letter or import alert disclosed.",
+   "page": "p. 25"
+  },
+  {
+   "title": "Eligibility re-computation",
+   "detail": "Offer under Reg 6(1); restated operating profit and net worth tests comfortably met (PBT Rs 208-590 cr FY24-26).",
+   "page": "p. 485"
+  }
+ ],
+ "scorecard": [
+  {
+   "id": "1",
+   "check": "Bonus issue / share-count consistency",
+   "status": "PASS",
+   "page": "pp. 89, 103-107, 135",
+   "finding": "Sub-division 1:10 and bonus 2:1 (13-Jul-2026, 20,25,89,860 bonus shares, p. 107); EPS restated for both in every year (p. 135). FY26 basic EPS Rs 14.38 on owners' PAT Rs 437.0 cr = 30.39 crore weighted shares; pre-issue capital 30,49,26,240 shares (p. 103), on which FY26 EPS is Rs 14.33. Pure OFS, so post-issue capital is unchanged."
+  },
+  {
+   "id": "2",
+   "check": "Cash flow vs profit",
+   "status": "WATCH",
+   "page": "p. 90",
+   "finding": "CFO Rs 181.9 / 299.8 / 303.1 cr FY24-26 against PAT Rs 156.1 / 249.6 / 436.7 cr: cumulative CFO 93% of PAT. H1 FY27 CFO was -Rs 6.0 cr on PAT Rs 280.3 cr as receivables rose by Rs 262.5 cr (US generics growth; Global Generics +54%). Growth-led, to be watched over the full year."
+  },
+  {
+   "id": "3",
+   "check": "Current vs deferred tax",
+   "status": "PASS",
+   "page": "pp. 89-90",
+   "finding": "Current tax Rs 55.0 / 73.5 / 168.7 cr = 26% / 22% / 29% of PBT; income tax paid in cash Rs 52.7 / 76.4 / 153.4 cr (p. 90)."
+  },
+  {
+   "id": "4",
+   "check": "Related-party capex & subsidiaries",
+   "status": "PASS",
+   "page": "p. 47",
+   "finding": "Related-party transactions Rs 8.8 / 11.5 / 16.9 cr = 0.81% / 0.86% / 0.91% of revenue FY24-26, mainly KMP pay and promoter-group rent; no related-party capex. SBLC-backed guarantees by the company for the US subsidiary Rs 198.8 cr at Mar-26 (p. 41) are intra-group."
+  },
+  {
+   "id": "5",
+   "check": "Objects arithmetic as price floor",
+   "status": "N.A.",
+   "page": "p. 103",
+   "finding": "Pure offer for sale (Rs 1,830 cr by the promoter, Rs 1,000 cr by Frontier Investment Holdings); the company receives no proceeds, so there is no objects floor."
+  },
+  {
+   "id": "6",
+   "check": "Revaluation reserve",
+   "status": "PASS",
+   "page": "pp. 88, 110",
+   "finding": "No revaluation reserve; no shares issued out of revaluation reserves."
+  },
+  {
+   "id": "7",
+   "check": "Goodwill vs tangible equity",
+   "status": "PASS",
+   "page": "pp. 88, 356",
+   "finding": "No goodwill. Intangibles Rs 231.1 cr at Mar-26 (12% of net worth), mainly acquired ANDAs/dossiers Rs 143.9 cr and brands Rs 65.3 cr; all amortised through profit (Rs 40.8 cr FY26)."
+  },
+  {
+   "id": "8",
+   "check": "Customer / supplier / geographic concentration",
+   "status": "WATCH",
+   "page": "pp. 22-23, 27, 36",
+   "finding": "US 58.6% / 57.5% / 64.7% of revenue FY24-26 and 71.1% in H1 FY27 (topical generics are exempt from the current US pharma tariffs, p. 36); largest customer 13.3% / 13.5% / 12.6%, top 10 59.7% of FY26 revenue (p. 27); top five generic products 30-47% of Global Generics sales (p. 417). Typical for a US-focused generics exporter."
+  },
+  {
+   "id": "9",
+   "check": "Contingent liabilities",
+   "status": "WATCH",
+   "page": "pp. 92, 464",
+   "finding": "Contingent liabilities Rs 8.3 cr at Sep-26 (p. 92). Not included: DGGI show-cause notice of Rs 98.4 cr on GST refunds 2019-24 (Bombay High Court stayed the hearing; a CBIC circular of 26-Oct-2026 made the rule's omission retrospective, p. 464), and a US DoJ civil investigative demand (2023) on Rx-labelled diclofenac gel shipments to Medicare, with no claim raised (p. 92)."
+  },
+  {
+   "id": "10",
+   "check": "Investor presentation vs DRHP",
+   "status": "N.A.",
+   "page": "",
+   "finding": "No investor presentation reviewed."
+  },
+  {
+   "id": "R1",
+   "check": "Auditor qualifications / changes",
+   "status": "PASS",
+   "page": "p. 42",
+   "finding": "Walker Chandiok & Co LLP; opinion unmodified. Emphasis of matter limited to the special-purpose basis of the interim statements; other matters on an unaudited associate (immaterial) and CARO / audit-trail observations."
+  },
+  {
+   "id": "R2",
+   "check": "CARO / audit trail",
+   "status": "PASS",
+   "page": "p. 25",
+   "finding": "USFDA: Goa facility VAI (June 2024, nine observations, inspection closed); Indore facility NAI (January 2025). No warning letter or import alert disclosed."
+  },
+  {
+   "id": "R3",
+   "check": "Monitoring agency",
+   "status": "N.A.",
+   "page": "",
+   "finding": "No fresh issue, so no monitoring agency is required."
+  },
+  {
+   "id": "R4",
+   "check": "Eligibility re-computation",
+   "status": "PASS",
+   "page": "p. 485",
+   "finding": "Offer under Reg 6(1); restated operating profit and net worth tests comfortably met (PBT Rs 208-590 cr FY24-26)."
+  },
+  {
+   "id": "R5",
+   "check": "SME conditions",
+   "status": "WATCH",
+   "page": "p. 42",
+   "finding": "Independent director Sudarshan Jain and CFO C.S. Muralidharan are named in criminal proceedings under the Drugs and Cosmetics Act from former roles at other entities; not related to the company."
+  },
+  {
+   "id": "R6",
+   "check": "Lead-manager track record",
+   "status": "OPEN",
+   "page": "",
+   "finding": "Track record of JM Financial, Axis Capital and Kotak (large mainboard bankers) not compiled this run."
+  },
+  {
+   "id": "R7",
+   "check": "Firm means of finance",
+   "status": "OPEN",
+   "page": "",
+   "finding": ""
+  }
+ ],
+ "history": {
+  "years": [
+   "FY24",
+   "FY25",
+   "FY26"
+  ],
+  "revenue": [
+   1085.9,
+   1344.8,
+   1848.7
+  ],
+  "ebitda": [
+   297.6,
+   452.1,
+   663.3
+  ],
+  "pat": [
+   156.1,
+   249.6,
+   436.7
+  ],
+  "cfo": [
+   181.9,
+   299.8,
+   303.1
+  ],
+  "ebitda_margin": [
+   0.2741,
+   0.3362,
+   0.3588
+  ],
+  "pat_margin": [
+   0.1438,
+   0.1856,
+   0.2362
+  ],
+  "inventory": [
+   252.6,
+   406.5,
+   440.6
+  ],
+  "receivables": [
+   430.0,
+   497.0,
+   735.7
+  ],
+  "payables": [
+   179.0,
+   258.2,
+   245.4
+  ],
+  "nwc": [
+   503.6,
+   645.3,
+   930.9
+  ],
+  "nwc_pct": [
+   0.4638,
+   0.4798,
+   0.5035
+  ],
+  "unit": "Rs crore"
+ },
+ "valuation": {
+  "reference": 657.0,
+  "floor": 625.0,
+  "cap": 657.0,
+  "reference_note": "Rs 625-657",
+  "scenarios": {
+   "bear": {
+    "dcf": 84.6952,
+    "relative": 353.6443,
+    "blended": 219.1697,
+    "upside_floor": -0.6493,
+    "upside_cap": -0.6664
+   },
+   "neutral": {
+    "dcf": 149.4051,
+    "relative": 353.6443,
+    "blended": 251.5247,
+    "upside_floor": -0.5976,
+    "upside_cap": -0.6172
+   },
+   "bull": {
+    "dcf": 214.7148,
+    "relative": 353.6443,
+    "blended": 284.1795,
+    "upside_floor": -0.5453,
+    "upside_cap": -0.5675
+   }
+  },
+  "objects_floor": null,
+  "wacc": 0.1416,
+  "tv_share": 0.7312,
+  "reverse": {
+   "sentence": "The price asks the business to deliver 172.1 times its current free cash flow, in perpetuity.",
+   "levers": [
+    {
+     "label": "Lever 1 - implied perpetual growth on current FCFF",
+     "required": 0.13497658059421555,
+     "actual": 0.045
+    },
+    {
+     "label": "Lever 2 - implied WACC at terminal g",
+     "required": 0.05107329648637854,
+     "actual": 0.1416
+    },
+    {
+     "label": "Lever 3 - required EBIT margin (steady state)",
+     "required": 1.6385662995118835,
+     "actual": 0.2946
+    },
+    {
+     "label": "Lever 4 - required NWC % of revenue (steady state)",
+     "required": "Unreachable: needs negative working capital",
+     "actual": 0.4077
+    }
+   ]
+  }
+ },
+ "dcf": {
+  "years": [
+   "Y0 (A)",
+   "Y1",
+   "Y2",
+   "Y3",
+   "Y4",
+   "Y5"
+  ],
+  "revenue": [
+   1848.7,
+   2255.414,
+   2638.8344,
+   3008.2712,
+   3369.2637,
+   3706.1901
+  ],
+  "ebitda": [
+   663.3,
+   728.4987,
+   852.3435,
+   971.6716,
+   1088.2722,
+   1197.0994
+  ],
+  "nopat": [
+   407.5242,
+   436.7713,
+   511.0224,
+   582.5655,
+   652.4734,
+   717.7207
+  ],
+  "fcff": [
+   115.8242,
+   212.5342,
+   293.1937,
+   372.6811,
+   447.3864,
+   526.3062
+  ]
+ },
+ "sensitivity": {
+  "wacc_g": {
+   "rows": [
+    0.1216,
+    0.1316,
+    0.1416,
+    0.1516,
+    0.1616
+   ],
+   "cols": [
+    0.035,
+    0.04,
+    0.045,
+    0.05,
+    0.055
+   ],
+   "values": [
+    [
+     180.3754,
+     185.8485,
+     192.0003,
+     198.9729,
+     206.9514
+    ],
+    [
+     159.9181,
+     163.8494,
+     168.2043,
+     173.0605,
+     178.5165
+    ],
+    [
+     143.3766,
+     146.255,
+     149.4051,
+     152.8717,
+     156.7095
+    ],
+    [
+     129.7395,
+     131.8774,
+     134.1932,
+     136.7132,
+     139.469
+    ],
+    [
+     118.3154,
+     119.9202,
+     121.6427,
+     123.4988,
+     125.5073
+    ]
+   ]
+  },
+  "nwc_margin": {
+   "rows": [
+    0.344,
+    0.374,
+    0.404,
+    0.434,
+    0.464
+   ],
+   "cols": [
+    0.303,
+    0.313,
+    0.323,
+    0.333,
+    0.343
+   ],
+   "values": [
+    [
+     142.0035,
+     148.562,
+     155.1205,
+     161.679,
+     168.2375
+    ],
+    [
+     139.1458,
+     145.7043,
+     152.2628,
+     158.8213,
+     165.3799
+    ],
+    [
+     136.2881,
+     142.8466,
+     149.4051,
+     155.9637,
+     162.5222
+    ],
+    [
+     133.4304,
+     139.9889,
+     146.5475,
+     153.106,
+     159.6645
+    ],
+    [
+     130.5727,
+     137.1313,
+     143.6898,
+     150.2483,
+     156.8068
+    ]
+   ]
+  }
+ },
+ "peers": [
+  {
+   "name": "Dr. Reddy's Laboratories Ltd",
+   "pe": 27.567,
+   "pb": 3.0574,
+   "issuer": false
+  },
+  {
+   "name": "Lupin Ltd",
+   "pe": 17.2278,
+   "pb": 4.094,
+   "issuer": false
+  },
+  {
+   "name": "Zydus Lifesciences Ltd",
+   "pe": 23.8071,
+   "pb": 4.426,
+   "issuer": false
+  },
+  {
+   "name": "Aurobindo Pharma Ltd",
+   "pe": 30.0298,
+   "pb": 2.7775,
+   "issuer": false
+  },
+  {
+   "name": "Glenmark Pharmaceuticals Ltd",
+   "pe": 56.8615,
+   "pb": 7.3671,
+   "issuer": false
+  },
+  {
+   "name": "Alembic Pharmaceuticals Ltd",
+   "pe": 29.6883,
+   "pb": 3.5303,
+   "issuer": false
+  },
+  {
+   "name": "Rubicon Research Ltd",
+   "pe": 120.885,
+   "pb": 24.0045,
+   "issuer": false
+  },
+  {
+   "name": "Gland Pharma Ltd",
+   "pe": 54.092,
+   "pb": 5.3848,
+   "issuer": false
+  },
+  {
+   "name": "Encube Ethicals Limited at reference",
+   "pe": 49.4536,
+   "pb": 10.4603,
+   "issuer": true
+  }
+ ],
+ "offer": {
+  "structure": [
+   {
+    "label": "Anchor: MF reserved",
+    "value": 282.1718
+   },
+   {
+    "label": "Anchor: insurers & pension",
+    "value": 56.4682
+   },
+   {
+    "label": "Anchor: open pool",
+    "value": 507.96
+   },
+   {
+    "label": "QIB (non-anchor)",
+    "value": 564.4
+   },
+   {
+    "label": "Non-institutional",
+    "value": 423.3
+   },
+   {
+    "label": "Retail",
+    "value": 987.7
+   }
+  ],
+  "issue_cr": 2822.0,
+  "overhang": [
+   {
+    "label": "Anchor - tranche 1",
+    "shares_lakh": 64.4292,
+    "days": 30,
+    "pct_float": 0.2134
+   },
+   {
+    "label": "Anchor - tranche 2",
+    "shares_lakh": 64.4292,
+    "days": 90,
+    "pct_float": 0.1759
+   },
+   {
+    "label": "Promoter shares above minimum contribution (after OFS)",
+    "shares_lakh": 976.37,
+    "days": 180,
+    "pct_float": 2.2668
+   },
+   {
+    "label": "Promoter's minimum contribution (20% of post-issue capital)",
+    "shares_lakh": 609.85,
+    "days": 548,
+    "pct_float": 0.25
+   },
+   {
+    "label": "Frontier Investment Holdings (after OFS of about 152.2 lakh shares)",
+    "shares_lakh": 305.68,
+    "days": 180,
+    "pct_float": 0.7097
+   },
+   {
+    "label": "Other pre-issue shareholders incl. promoter group (secondary buyers at Rs 493.33 adj.)",
+    "shares_lakh": 726.64,
+    "days": 180,
+    "pct_float": 1.687
+   }
+  ]
+ },
+ "brlm": {
+  "bankers": [
+   {
+    "name": "JM Financial Limited",
+    "owner": "Promoted by the Kampani family: J M Financial & Investment Consultancy Services Pvt Ltd 24.77%, Nimesh Kampani 13.11%, J M Assets Management Pvt Ltd 11.36%, Aruna Kampani 2.82%, SNK Investments 1.95%, Vishal Kampani 1.36%; promoter group about 57% (June 2026)",
+    "listed": "Yes (NSE: JMFINANCIL)",
+    "summary": {
+     "FY2026-27": {
+      "ipos": 19,
+      "amount_rs_m": 546659.65,
+      "d30_discount_lt25": 5,
+      "d30_premium_gt50": 3,
+      "d30_premium_25_50": 1,
+      "d30_premium_lt25": 4
+     },
+     "FY2025-26": {
+      "ipos": 27,
+      "amount_rs_m": 675324.16,
+      "d30_discount_gt50": 1,
+      "d30_discount_25_50": 1,
+      "d30_discount_lt25": 10,
+      "d30_premium_25_50": 6,
+      "d30_premium_lt25": 9,
+      "d180_discount_25_50": 4,
+      "d180_discount_lt25": 8,
+      "d180_premium_gt50": 6,
+      "d180_premium_25_50": 3,
+      "d180_premium_lt25": 6
+     },
+     "FY2024-25": {
+      "ipos": 13,
+      "amount_rs_m": 255434.1,
+      "d30_discount_lt25": 5,
+      "d30_premium_gt50": 5,
+      "d30_premium_25_50": 2,
+      "d30_premium_lt25": 1,
+      "d180_discount_gt50": 1,
+      "d180_discount_25_50": 3,
+      "d180_discount_lt25": 1,
+      "d180_premium_gt50": 4,
+      "d180_premium_25_50": 1,
+      "d180_premium_lt25": 2
+     }
+    },
+    "short": "JM"
+   }
+  ],
+  "issues": [
+   {
+    "issuer": "National Stock Exchange of India Ltd",
+    "sector": "Stock exchange / market infrastructure",
+    "listing_gain": 0.0084,
+    "d30": null,
+    "rev_growth": 0.1232,
+    "pat_growth": 0.2256,
+    "listing_date": "2026-09-24"
+   },
+   {
+    "issuer": "Hero Motors Ltd",
+    "sector": "Auto components / EV powertrain",
+    "listing_gain": -0.0226,
+    "d30": null,
+    "rev_growth": 0.1165,
+    "pat_growth": 1.4175,
+    "listing_date": "2026-09-23"
+   },
+   {
+    "issuer": "Karamtara Engineering Ltd",
+    "sector": "Transmission towers & solar structures",
+    "listing_gain": 0.2598,
+    "d30": null,
+    "rev_growth": 0.778,
+    "pat_growth": 1.2284,
+    "listing_date": "2026-09-17"
+   },
+   {
+    "issuer": "Asset Reconstruction Company (India) Ltd",
+    "sector": "Asset reconstruction / financial services",
+    "listing_gain": 0.0,
+    "d30": null,
+    "rev_growth": 0.3208,
+    "pat_growth": null,
+    "listing_date": "2026-09-17"
+   },
+   {
+    "issuer": "Lumino Industries Ltd",
+    "sector": "Power conductors & cables",
+    "listing_gain": 0.3415,
+    "d30": null,
+    "rev_growth": 0.4504,
+    "pat_growth": 0.8476,
+    "listing_date": "2026-09-03"
+   },
+   {
+    "issuer": "Symbiotec Pharmalab Ltd",
+    "sector": "Pharma APIs (steroids & hormones)",
+    "listing_gain": -0.0099,
+    "d30": null,
+    "rev_growth": 0.2135,
+    "pat_growth": 0.0983,
+    "listing_date": "2026-09-01"
+   },
+   {
+    "issuer": "Augmont Enterprises Ltd",
+    "sector": "Gold & silver refining / bullion",
+    "listing_gain": 0.2195,
+    "d30": null,
+    "rev_growth": 1.6971,
+    "pat_growth": 3.5847,
+    "listing_date": "2026-08-31"
+   },
+   {
+    "issuer": "Tempsens Instruments (India) Ltd",
+    "sector": "Temperature sensors & instrumentation",
+    "listing_gain": 1.1133,
+    "d30": 0.7702,
+    "rev_growth": 0.6189,
+    "pat_growth": 0.7368,
+    "listing_date": "2026-08-28"
+   },
+   {
+    "issuer": "Gaja Alternative Asset Management Ltd",
+    "sector": "Alternative asset management",
+    "listing_gain": 0.1562,
+    "d30": -0.0879,
+    "rev_growth": 0.5179,
+    "pat_growth": 0.8319,
+    "listing_date": "2026-08-26"
+   },
+   {
+    "issuer": "Horizon Industrial Parks Ltd",
+    "sector": "Industrial & warehousing parks",
+    "listing_gain": 0.0042,
+    "d30": -0.1207,
+    "rev_growth": 2.1274,
+    "pat_growth": null,
+    "listing_date": "2026-08-24"
+   },
+   {
+    "issuer": "Orient Cables (India) Ltd",
+    "sector": "Cables and wires",
+    "listing_gain": 0.5331,
+    "d30": null,
+    "rev_growth": null,
+    "pat_growth": null,
+    "listing_date": "2026-10-05"
+   },
+   {
+    "issuer": "Elevate Campuses Ltd",
+    "sector": "Student housing / real estate",
+    "listing_gain": -0.0191,
+    "d30": null,
+    "rev_growth": null,
+    "pat_growth": null,
+    "listing_date": "2026-09-30"
+   },
+   {
+    "issuer": "Varmora Granito Ltd",
+    "sector": "Ceramic tiles",
+    "listing_gain": 0.0473,
+    "d30": null,
+    "rev_growth": null,
+    "pat_growth": null,
+    "listing_date": "2026-09-29"
+   }
+  ]
+ },
+ "swot": null,
+ "earnings_quality": {
+  "years": [
+   "FY24",
+   "FY25",
+   "FY26"
+  ],
+  "price": 657.0,
+  "shares": 30.4926,
+  "tax": 0.2517,
+  "rows": [
+   {
+    "basis": "Reported FY26",
+    "pat": 436.7,
+    "eps": 14.3215,
+    "pe": 45.88
+   },
+   {
+    "basis": "FY26 after: FX gains",
+    "pat": 404.7476,
+    "eps": 13.2736,
+    "pe": 49.5
+   },
+   {
+    "basis": "FY26 after: one-off impairments",
+    "pat": 404.8224,
+    "eps": 13.2761,
+    "pe": 49.49
+   },
+   {
+    "basis": "FY24-FY26 average, reported",
+    "pat": 280.8,
+    "eps": 9.2088,
+    "pe": 71.34
+   },
+   {
+    "basis": "FY24-FY26 average, adjusted",
+    "pat": 276.9587,
+    "eps": 9.0828,
+    "pe": 72.33
+   }
+  ],
+  "adjustments": [
+   {
+    "item": "Foreign exchange gains in other income",
+    "short": "FX gains",
+    "pre_tax": [
+     -3.8,
+     -7.0,
+     -42.7
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "pp. 89, 373",
+    "reason": "Net gain on foreign currency transactions Rs 3.8 / 7.0 / 42.7 cr FY24-26 (p. 373) sits in other income, outside the issuer's EBITDA; FY26's gain is 7.2% of PBT and depends on the rupee's move against the dollar on US receivables, so it is not a recurring operating earning. H1 FY27 again Rs 15.7 cr.",
+    "post_tax": [
+     -2.8435,
+     -5.2381,
+     -31.9524
+    ],
+    "pe_if_applied": 49.5
+   },
+   {
+    "item": "Exceptional items and impairments (one-off charges)",
+    "short": "one-off impairments",
+    "pre_tax": [
+     16.7,
+     21.3,
+     0.1
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "pp. 89-90",
+    "reason": "Exceptional items Rs 13.7 cr and goodwill impairment Rs 3.0 cr in FY24, investment impairment Rs 20.9 cr and exceptional Rs 0.4 cr in FY25 (pp. 89-90). One-off charges that depressed earlier years; added back so the test stays two-sided.",
+    "post_tax": [
+     12.4966,
+     15.9388,
+     0.0748
+    ],
+    "pe_if_applied": 45.87
+   },
+   {
+    "item": "Treasury gains on surplus funds (mutual funds)",
+    "short": "treasury gains",
+    "pre_tax": [
+     -6.6,
+     -11.2,
+     -15.1
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "p. 373",
+    "reason": "Profit on sale of investments and mutual-fund fair-value gains Rs 6.6 / 11.2 / 15.1 cr FY24-26 (p. 373) on surplus cash of about Rs 300 cr. Real cash returns, already reflected in net cash; shown for information.",
+    "post_tax": [
+     -4.9388,
+     -8.381,
+     -11.2993
+    ],
+    "pe_if_applied": 47.09
+   },
+   {
+    "item": "Government grants and export incentives",
+    "short": "grants and incentives",
+    "pre_tax": [
+     -14.1,
+     -21.9,
+     -30.7
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "pp. 372-373",
+    "reason": "Government grants in revenue Rs 10.4 / 13.6 / 19.7 cr, export incentives Rs 3.7 / 6.3 / 7.9 cr and grant income in other income Rs 0 / 2.0 / 3.1 cr (pp. 372-373). Recurring export-linked schemes; for information.",
+    "post_tax": [
+     -10.551,
+     -16.3878,
+     -22.9728
+    ],
+    "pe_if_applied": 48.42
+   }
+  ],
+  "adjusted_pat": [
+   165.7531,
+   260.3007,
+   404.8224
+  ],
+  "pe_reported": 45.88,
+  "pe_adjusted": 49.49,
+  "pat_change": -0.073,
+  "material": false,
+  "verdict": "Reported P/E is a fair measure: the adjustments found move FY26 PAT by -7.3%, within the 10% threshold. On the FY24-FY26 average, which smooths one-year items, the P/E is 71.3x reported and 72.3x adjusted.",
+  "flags": [
+   "Net gain on foreign currency transactions Rs 3.8 / 7.0 / 42.7 cr FY24-26 (p. 373) sits in other income, outside the issuer's EBITDA; FY26's gain is 7.2% of PBT and depends on the rupee's move against the dollar on US receivables, so it is not a recurring operating earning. H1 FY27 again Rs 15.7 cr.",
+   "Exceptional items Rs 13.7 cr and goodwill impairment Rs 3.0 cr in FY24, investment impairment Rs 20.9 cr and exceptional Rs 0.4 cr in FY25 (pp. 89-90). One-off charges that depressed earlier years; added back so the test stays two-sided."
+  ],
+  "checked": [
+   "R&D is expensed (Rs 120.0 / 92.9 / 137.6 cr FY24-26, Note 25, p. 377); no internally generated development cost is capitalised (p. 340); R&D capex limited to the Palava centre (Rs 109 cr FY25)",
+   "Acquired dossiers are amortised through profit (Rs 23.5 cr FY26, p. 356)",
+   "Current tax 22-29% of PBT; tax paid in cash (pp. 89-90)",
+   "ESOP cost expensed (Rs 4.3 cr FY26, p. 90)",
+   "Gross-to-net: chargebacks, returns and rebates deducted from a contracted value of Rs 4,335 cr to reach FY26 product revenue of Rs 1,810 cr (p. 373), consistent with US generics practice",
+   "H1 FY27 is not annualised"
+  ]
+ },
+ "counts": {
+  "fail": 0,
+  "watch": 4,
+  "pass": 8,
+  "open": 2
+ }
+}
