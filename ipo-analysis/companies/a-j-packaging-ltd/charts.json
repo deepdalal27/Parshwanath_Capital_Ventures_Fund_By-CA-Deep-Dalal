@@ -1,7 +1,7 @@
 {
  "slug": "a-j-packaging-ltd",
  "company": "A J Packaging Limited",
- "generated": "2026-12-01T02:19Z",
+ "generated": "2026-12-01T02:21Z",
  "kpis": [
   {
    "label": "Revenue FY26",
@@ -67,7 +67,7 @@
    "label": "Reference price",
    "value": 180.0,
    "fmt": "rs",
-   "sub": "Rs 175-180"
+   "sub": "Upper band Rs 180 (27,50,000 fresh shares Rs 49.50 cr + 2,50,000 OFS shares Rs 4.50 cr = Rs 54.00 cr). At Rs 180: market cap Rs 189.1 cr post-issue; P/E 23.9x on FY26 PAT on post-issue shares (17.6x on the company's EPS of Rs 10.20 on pre-issue shares); P/B about 2.1x post-issue; EV/EBITDA about 8.2x. RHP peers Shetron 26.1x, Rajeshwari Cans 6.6x (Kaira Can 69.8x excluded). Objects floor Rs 150."
   }
  ],
  "focus": [
@@ -339,7 +339,7 @@
   "reference": 180.0,
   "floor": 175.0,
   "cap": 180.0,
-  "reference_note": "Rs 175-180",
+  "reference_note": "Upper band Rs 180 (27,50,000 fresh shares Rs 49.50 cr + 2,50,000 OFS shares Rs 4.50 cr = Rs 54.00 cr). At Rs 180: market cap Rs 189.1 cr post-issue; P/E 23.9x on FY26 PAT on post-issue shares (17.6x on the company's EPS of Rs 10.20 on pre-issue shares); P/B about 2.1x post-issue; EV/EBITDA about 8.2x. RHP peers Shetron 26.1x, Rajeshwari Cans 6.6x (Kaira Can 69.8x excluded). Objects floor Rs 150.",
   "scenarios": {
    "bear": {
     "dcf": 55.05,
@@ -1081,7 +1081,30 @@
    }
   ]
  },
- "swot": null,
+ "swot": {
+  "strengths": [
+   "30-year operating record; two plants (Hyderabad, Ghaziabad) with 15,000 MT capacity",
+   "EBITDA margin up from 8.7% to 11.6% in two years; Q1 FY27 PAT Rs 3.49 cr",
+   "CFO 267% of PAT over FY24-26",
+   "ROE 17.8% (FY26)"
+  ],
+  "weaknesses": [
+   "Net debt Rs 67 cr, 1.5x net worth; finance cost 88% of PBT",
+   "Inventory 141 days of revenue",
+   "Top ten customers 66-77% of revenue",
+   "Promoter company both customer and supplier"
+  ],
+  "opportunities": [
+   "42% spare capacity at current plants",
+   "Packaged edible oil and paint demand",
+   "Working-capital funding from the issue cuts interest cost"
+  ],
+  "threats": [
+   "Tin-plate price swings",
+   "Plastic and flexible packaging substitution",
+   "Loss of a large customer"
+  ]
+ },
  "earnings_quality": {
   "years": [
    "FY24",

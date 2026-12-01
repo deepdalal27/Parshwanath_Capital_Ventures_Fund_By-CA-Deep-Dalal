@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T02:19Z",
+  "updated": "2026-12-01T02:24Z",
   "issuers": [
     {
       "slug": "monomark-engineering-india-ltd",
@@ -190,10 +190,16 @@
         "floor": 175.0,
         "cap": 180.0
       },
-      "call": null,
-      "business_stage": null,
-      "headline": null,
-      "red_flags": null,
+      "call": "Avoid",
+      "business_stage": "Mature, cyclical (30-year-old tin-can maker; revenue flat FY24-26 apart from FY26 recovery, 58% capacity use)",
+      "headline": "A 30-year-old Hyderabad maker of metal tins and cans for edible oil, paint and food (FY26 revenue Rs 223 cr, EBITDA margin 11.6%, PAT Rs 7.9 cr) priced at 23.9x FY26 earnings after the issue; our fair value is Rs 110 (Avoid) because thin margins, a heavy inventory book and Rs 67 cr of net debt leave little free cash per rupee of profit.",
+      "red_flags": [
+        "Revenue Rs 210.03 cr (FY24) -> Rs 193.46 cr (FY25) -> Rs 223.03 cr (FY26); PAT margin 1.8% -> 2.6% -> 3.5%",
+        "Inventory Rs 86.38 cr at Mar-26 (141 days of revenue), up Rs 20.85 cr in FY26; net debt Rs 67.15 cr against net worth Rs 44.46 cr",
+        "AJ Cans Pvt Ltd (a promoter) is both an 11.9% customer and a Rs 27.2 cr supplier",
+        "Top ten customers 66% of FY26 revenue, 77% in Q1 FY27",
+        "BRLM's one recent issue (Alpine Texworld, Jul-2026) closed 41% below issue price at 30 days; fair value Rs 89 / 110 / 137 vs Rs 180"
+      ],
       "doc_url": "https://nsearchives.nseindia.com/content/ipo/RHP_AJPACK.zip",
       "status": "analysed",
       "counts": {
