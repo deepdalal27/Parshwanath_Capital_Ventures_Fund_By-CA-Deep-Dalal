@@ -1,0 +1,461 @@
+{
+ "_source": "A J Packaging Limited, Red Herring Prospectus dated 18-Nov-2026 (NSE Emerge), restated financial information to 30-Jun-2026 (standalone for FY26 and Q1 FY27; consolidated with associate for FY24-FY25), audited by Chowdary & Rao, read from the RHP file at nsearchives.nseindia.com/content/ipo/RHP_AJPACK.zip. Page numbers are the RHP's printed pages. Price band Rs 175-180 is from the price-band announcement (the RHP prints [●]); lot size not located in the RHP or the announcement read.",
+ "screening": {
+  "basis": {
+   "name": "A J Packaging Limited",
+   "platform": "SME",
+   "stage": "RHP",
+   "doc_date": "2026-11-18",
+   "aud_to": "2026-06-30",
+   "band": "Yes",
+   "brlm": "D & A Financial Services Private Limited",
+   "outside": "Price band from the company's price-band announcement; RHP prints [●]. Lot size not confirmed",
+   "bid_cat": "NII / Individual",
+   "exit": "2-3 year hold (assumed)"
+  },
+  "items": {
+   "rev": [
+    210.03,
+    193.46,
+    223.03,
+    78.86
+   ],
+   "oth": [
+    0.37,
+    0.48,
+    0.66,
+    0.38
+   ],
+   "pbt": [
+    5.19,
+    7.22,
+    11.05,
+    4.86
+   ],
+   "ctax": [
+    0.8,
+    1.61,
+    2.69,
+    1.36
+   ],
+   "dtax": [
+    0.67,
+    0.52,
+    0.44,
+    0.01
+   ],
+   "pat": [
+    3.78,
+    5.12,
+    7.91,
+    3.49
+   ],
+   "cfo": [
+    16.17,
+    13.03,
+    15.75,
+    2.23
+   ],
+   "rpt_s": [
+    26.93,
+    25.07,
+    26.74,
+    9.65
+   ],
+   "rpt_p": [
+    36.3,
+    29.4,
+    27.6,
+    9.65
+   ],
+   "nw": [
+    26.7,
+    37.33,
+    44.46,
+    47.95
+   ],
+   "recv": [
+    10.84,
+    15.43,
+    15.44,
+    13.17
+   ],
+   "inv": [
+    56.69,
+    65.53,
+    86.38,
+    86.66
+   ],
+   "pay": [
+    32.04,
+    37.0,
+    44.75,
+    37.32
+   ],
+   "cl": [
+    82.09,
+    91.3,
+    116.7,
+    107.12
+   ],
+   "gw": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reval": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cites": {
+   "rev": "Restated P&L p. 57 (summary) / Annexure II p. 203; KPI table p. 103",
+   "oth": "p. 57 (interest income Rs 0.14 cr, dividend Rs 0.01 cr, profit on sale of fixed assets Rs 0.01 cr in FY26; cash flow p. 58)",
+   "pbt": "p. 57",
+   "ctax": "p. 57 (FY24 current tax Rs 0.88 cr less MAT credit Rs 0.08 cr)",
+   "dtax": "p. 57",
+   "pat": "p. 57 (FY24-25 include share of associate profit Rs 0.07 / 0.02 cr)",
+   "cfo": "Restated cash flow p. 58",
+   "rpt_s": "Related-party summary pp. 60-61: goods sold to and machinery rent from AJ Cans Private Limited (promoter)",
+   "rpt_p": "pp. 60-61: goods bought from AJ Cans Pvt Ltd (Rs 35.88 / 29.00 / 27.24 cr), rent to Asian Colour Cartons and Ranjani Agarwal",
+   "nw": "Restated balance sheet p. 56; KPI table p. 103",
+   "recv": "p. 56",
+   "inv": "p. 56",
+   "pay": "p. 56 (MSME + others)",
+   "cl": "p. 56 (short-term borrowings, trade payables, other current liabilities, short-term provisions)",
+   "gw": "No goodwill or intangibles shown (p. 56)"
+  },
+  "single": {
+   "top1c": null,
+   "top10c": 0.6612,
+   "top1s": null,
+   "geo": null,
+   "waca": 10.08,
+   "offer": 54.0
+  },
+  "checks": {
+   "1": {
+    "status": "PASS",
+    "page": "pp. 72-75, 100",
+    "finding": "Share count reconciles: 48,36,830 shares after a 2017 rights issue; 1:2 bonus on 30-Dec-2024 (72,55,245); 5,00,000 shares on 20-Jan-2025 by preferential allotment at Rs 115, giving the pre-issue 77,55,245. FY26 EPS Rs 10.20 x 77.55 lakh shares = Rs 7.91 cr, the reported PAT. Post-issue 1,05,05,245 shares (27,50,000 fresh)."
+   },
+   "2": {
+    "status": "WATCH",
+    "page": "pp. 56, 58",
+    "finding": "Cumulative CFO Rs 44.95 cr against PAT Rs 16.81 cr over FY24-26 (267%), helped by finance cost being added back (Rs 9.75 cr in FY26). But inventory rose from Rs 56.69 cr to Rs 86.38 cr (141 days of FY26 revenue) and was funded by supplier credit (payables Rs 44.75 cr) and short-term debt (Rs 58.81 cr). Q1 FY27 CFO Rs 2.23 cr as payables fell Rs 7.43 cr."
+   },
+   "3": {
+    "status": "PASS",
+    "page": "p. 57",
+    "finding": "FY26 tax Rs 3.14 cr on PBT Rs 11.05 cr (28.4%): current Rs 2.69 cr, deferred Rs 0.44 cr."
+   },
+   "4": {
+    "status": "WATCH",
+    "page": "pp. 60-61",
+    "finding": "AJ Cans Private Limited, a promoter, is both a customer (sales Rs 26.55 cr in FY26, 11.9% of revenue) and a supplier (purchases Rs 27.24 cr). Receivable from it Rs 3.13 cr at Jun-26. Promoter loans Rs 1.79 cr outstanding (Nitin Agarwal Rs 1.70 cr); AJ Cans' Rs 7 cr loan of FY24 has been repaid. Rent Rs 0.36 cr a year to Asian Colour Cartons (promoter group). Disclosed, priced terms not stated."
+   },
+   "5": {
+    "status": "PASS",
+    "page": "pp. 90-97",
+    "finding": "Objects: Rs 7.00 cr repayment of borrowings and Rs 29.30 cr working capital; GCP up to 15% of gross proceeds. No capex object. At Rs 180 the fresh issue is Rs 49.50 cr, so issue expenses plus GCP are about Rs 13.2 cr; expenses taken at 12%."
+   },
+   "7": {
+    "status": "PASS",
+    "page": "p. 56",
+    "finding": "No goodwill or intangibles."
+   },
+   "8": {
+    "status": "WATCH",
+    "page": "pp. 22, 151, 159",
+    "finding": "Top 5 customers 53.37% and top 10 66.12% of FY26 revenue; 64.97% / 77.21% in Q1 FY27. Customer relationships run by the two promoter directors; two sales staff. Two plants (Hyderabad, Ghaziabad) at 58% combined utilisation in FY26."
+   },
+   "9": {
+    "status": "PASS",
+    "page": "p. 59",
+    "finding": "Contingent liabilities Rs 3.74 cr at Jun-26 (LCs Rs 3.66 cr, bank guarantee Rs 0.08 cr) plus a disputed GST demand of Rs 1.10 cr under adjudication. Export obligation under an advance licence fulfilled; redemption pending."
+   },
+   "10": {
+    "status": "N.A.",
+    "page": "",
+    "finding": "No investor presentation reviewed."
+   },
+   "R1": {
+    "status": "PASS",
+    "page": "p. 56",
+    "finding": "Restated statements signed by Chowdary & Rao (FRN 000656S); FY24-25 are consolidated (associate) and FY26 standalone, so the years are not fully like-for-like (associate share of profit was Rs 0.07 / 0.02 cr)."
+   },
+   "R5": {
+    "status": "PASS",
+    "page": "cover",
+    "finding": "In-principle approval from NSE dated 31-Jul-2026; offer 28.56% of post-issue capital; market maker R. K. Stockholding."
+   },
+   "R6": {
+    "status": "WATCH",
+    "page": "p. 312",
+    "finding": "D & A Financial Services (sole BRLM) lists one past issue in the period: Alpine Texworld (Rs 12.6 cr, July 2026) closed 40.97% below issue price at 30 days and 58.12% below at 90 days."
+   }
+  },
+  "gaps": [
+   {
+    "item": "Lot size and minimum application not located in the RHP or the announcement read; check the exchange notice before bidding",
+    "severity": "Medium",
+    "source": "NSE Emerge notice"
+   },
+   {
+    "item": "Final issue expenses and GCP amount (RHP prints [●]); taken at 12%",
+    "severity": "Low",
+    "source": "Prospectus"
+   },
+   {
+    "item": "Largest single customer share and export share not disclosed in the sections read",
+    "severity": "Low",
+    "source": "Company"
+   },
+   {
+    "item": "Terms of related-party sales and purchases with AJ Cans Pvt Ltd (arm's-length basis not quantified)",
+    "severity": "Medium",
+    "source": "Company / auditor"
+   },
+   {
+    "item": "Listing date not stated in the RHP",
+    "severity": "Low",
+    "source": "Prospectus / NSE"
+   }
+  ]
+ },
+ "anchor": {
+  "inputs": {
+   "name": "A J Packaging Limited",
+   "board": "SME",
+   "offer": 180,
+   "anchor_px": 180,
+   "issue": 54.0,
+   "emp": 0,
+   "shr": 0,
+   "qib_pct": 0.5,
+   "nii_pct": 0.15,
+   "rii_pct": 0.35,
+   "anc_pct": 0.6,
+   "mf_anc": 0.3333,
+   "ins_anc": 0.0667,
+   "bid_date": "2026-11-30",
+   "allot_date": null,
+   "list_date": null
+  },
+  "total_shares_lakh": 105.05245,
+  "overhang": [
+   [
+    "Promoters' minimum contribution (20% of post-issue capital)",
+    21.0105,
+    1095,
+    "pp. 85-88"
+   ],
+   [
+    "Promoters' excess holding, first half",
+    24.1967,
+    365,
+    "pp. 85-88"
+   ],
+   [
+    "Promoters' excess holding, second half",
+    24.1967,
+    730,
+    "pp. 85-88"
+   ],
+   [
+    "Pre-issue non-promoter shareholders",
+    5.6485,
+    365,
+    "p. 85"
+   ]
+  ]
+ },
+ "valuation": {
+  "inputs": {
+   "name": "A J Packaging Limited",
+   "basis": "Standalone",
+   "pre_sh": 0.7755245,
+   "esop": 0,
+   "fresh": 49.5,
+   "fresh_sh_fixed": 0.275,
+   "ofs_sh": 0.025,
+   "floor": 175,
+   "cap": 180,
+   "obj_net": 36.3,
+   "exp_pct": 0.12,
+   "gcp_pct": 0,
+   "ipo_capex": 0,
+   "rev0": 223.03,
+   "rev_prev": 193.46,
+   "ebitda0": 25.97,
+   "da0": 5.83,
+   "pat0": 7.91,
+   "nw0": 44.46,
+   "nd0": 67.15,
+   "nwc0": 52.14,
+   "nwc_prev": 44.38,
+   "capex0": 6.82,
+   "kd": 0.13,
+   "w_pb": 0,
+   "w_eve": 0
+  },
+  "drivers": {
+   "g1": [
+    0.05,
+    0.15,
+    0.22
+   ],
+   "g2": [
+    0.06,
+    0.13,
+    0.18
+   ],
+   "g3": [
+    0.06,
+    0.11,
+    0.14
+   ],
+   "g4": [
+    0.05,
+    0.09,
+    0.11
+   ],
+   "g5": [
+    0.05,
+    0.07,
+    0.09
+   ],
+   "m": [
+    0.095,
+    0.11,
+    0.125
+   ],
+   "nwc": [
+    0.25,
+    0.22,
+    0.19
+   ],
+   "roic": [
+    0.15,
+    0.15,
+    0.17
+   ]
+  },
+  "rationale": {
+   "g1": "Revenue from operations Rs 210.03 / 193.46 / 223.03 cr (-7.9%, +15.3%; p. 57). Q1 FY27 Rs 78.86 cr is 41% above the FY26 quarterly average (part from Rs 14.19 cr of traded goods). Utilisation was 58% in FY26 (p. 159), so volume can grow without capex; the issue funds Rs 29.30 cr of working capital. Neutral 15% then 13 / 11 / 9 / 7%; Bear 5-6% (the FY24-26 average); Bull 22% (Q1 run-rate partly sustained).",
+   "m": "EBITDA excluding other income on revenue 8.7% / 10.9% / 11.6% (KPI table p. 103 less other income), 10.5% in Q1 FY27. Tin-plate is most of cost (raw material 60-74% of revenue). Neutral 11.0% (between the FY25-26 levels and Q1); Bear 9.5%; Bull 12.5%.",
+   "nwc": "Operating working capital (inventory, receivables, short-term loans and other current assets less payables, other current liabilities and provisions; p. 56) Rs 37.45 / 44.38 / 52.14 cr, 17.8% / 22.9% / 23.4% of revenue; inventory alone is 141 days. The objects add Rs 29.30 cr of working capital, which mostly replaces costly short-term credit. Neutral 22%; Bear 25%; Bull 19%.",
+   "roic": "ROCE 15.42% / 15.32% / 17.41% pre-tax (p. 103), about 12-13% after tax; ROE 17.79% in FY26. The model WACC is about 14.9% (cost of equity 16.2% for a small listed company, 20% debt at 13% pre-tax). The after-tax return earned so far is below that, so terminal ROIC is set at 15%, about equal to WACC, in Bear and Neutral: terminal growth then neither adds nor destroys value. Bull 17% (the FY26 ROE).",
+   "capex": "Capex Rs 13.65 / 9.57 / 6.82 cr (p. 58) against D&A Rs 3.76 / 5.06 / 5.83 cr. Capacity is 15,000 MT with 8,766 MT produced in FY26, so growth to the Neutral year-5 level needs little new capacity; capex0 set at the FY26 level (Rs 6.82 cr), slightly above D&A.",
+   "nd0": "Borrowings Rs 16.19 cr long-term + Rs 58.81 cr short-term = Rs 75.00 cr at Mar-26 less cash and bank Rs 7.85 cr = Rs 67.15 cr, the RHP's own net debt (p. 103). The issue repays Rs 7.00 cr.",
+   "kd": "FY26 finance cost Rs 9.75 cr on average borrowings of about Rs 72 cr is 13.5% (includes bill discounting and LC charges); taken at 13%.",
+   "fresh": "Fresh issue 27,50,000 shares x Rs 180 = Rs 49.50 cr; OFS 2,50,000 shares (Rs 4.50 cr) by Ranjani Agarwal at WACA Rs 10.08. Issue expenses taken at 12%, leaving about Rs 7.3 cr for GCP after the Rs 36.30 cr of objects, within the 15% cap.",
+   "relative": "Relative value uses peer P/E only. RHP peers (p. 104): Shetron (CMP Rs 116.05, EPS Rs 4.44, P/E 26.1x, NAV Rs 68.55), Rajeshwari Cans (CMP Rs 14.12, EPS Rs 2.14, P/E 6.6x, NAV Rs 27.16) and Kaira Can (CMP Rs 1,356.25, EPS Rs 19.43, P/E 69.8x on 1.97% RoNW). Kaira Can is excluded as an outlier. Peers entered per share (shares = 1)."
+  },
+  "peers": [
+   [
+    "Shetron Ltd (per share)",
+    "Y",
+    "Metal packaging - RHP peer",
+    "Standalone",
+    116.05,
+    1,
+    null,
+    null,
+    null,
+    4.44,
+    68.55,
+    null
+   ],
+   [
+    "Rajeshwari Cans Ltd (per share)",
+    "Y",
+    "Metal cans - RHP peer, much smaller",
+    "Standalone",
+    14.12,
+    1,
+    null,
+    null,
+    null,
+    2.14,
+    27.16,
+    null
+   ],
+   [
+    "Kaira Can Company Ltd (per share)",
+    "N",
+    "Metal cans - RHP peer; excluded, P/E 69.8x on 1.97% RoNW",
+    "Standalone",
+    1356.25,
+    1,
+    null,
+    null,
+    null,
+    19.43,
+    984.03,
+    null
+   ]
+  ]
+ },
+ "kpi": {
+  "ebitda": [
+   18.69,
+   21.47,
+   26.63
+  ],
+  "_cite": "EBITDA (PBT + D&A + finance cost, includes other income) Rs 18.69 / 21.47 / 26.63 cr; margins on total income 8.88% / 11.07% / 11.90% (KPI table p. 103); Q1 FY27 Rs 8.66 cr."
+ },
+ "earnings_quality": {
+  "_note": "Pre-tax Rs crore by year [FY24, FY25, FY26].",
+  "adjustments": [
+   {
+    "item": "Profit on sale of fixed assets",
+    "short": "asset-sale gains",
+    "pre_tax": [
+     0,
+     -0.05,
+     -0.01
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "p. 58",
+    "reason": "Rs 0.05 cr in FY25 and Rs 0.01 cr in FY26; not recurring."
+   },
+   {
+    "item": "Share of associate profit (consolidated years)",
+    "short": "associate profit",
+    "pre_tax": [
+     -0.07,
+     -0.02,
+     0
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "p. 57",
+    "reason": "FY24-25 PAT includes Rs 0.07 / 0.02 cr from the associate; FY26 is standalone and has none."
+   },
+   {
+    "item": "Notional interest on promoter loans at 13%",
+    "short": "promoter loans",
+    "pre_tax": [
+     0,
+     -0.19,
+     -0.29
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "pp. 60-61",
+    "reason": "Promoter loans of about Rs 1.8-2.8 cr; interest terms not disclosed, so shown for information."
+   }
+  ],
+  "checked": [
+   "MAT credit of Rs 0.08 cr in FY24 only (p. 57)",
+   "No goodwill, no capitalised interest shown (p. 56)",
+   "Director remuneration Rs 0.60 cr in FY26 for the two promoter directors (p. 60); no market-rate figure, so no adjustment",
+   "Dividend paid Rs 0.39 cr in FY26 (p. 58)"
+  ]
+ }
+}
