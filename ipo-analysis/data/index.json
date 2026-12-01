@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-01T02:29Z",
+  "updated": "2026-12-01T13:23Z",
   "issuers": [
+    {
+      "slug": "tmc-transformers-india-ltd",
+      "company": "TMC Transformers (India) Limited",
+      "platform": "Mainboard",
+      "stage": "RHP",
+      "filed_on": "2026-11-27",
+      "analysed_on": "2026-12-01",
+      "sector": "Power and distribution transformers (oil-filled up to 220 kV, dry-type, compact substations) for railways, renewables and BESS, industry and DISCOMs",
+      "brlm": "Anand Rathi Advisors; Intensive Fiscal Services",
+      "issue_size_cr": 550.0,
+      "price_band": "Rs 611-642",
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "allotment_date": "2026-12-09",
+      "listing_date": "2026-12-11",
+      "lot_size": 23,
+      "exchange": "NSE, BSE",
+      "depth": "Full",
+      "rhp_read": true,
+      "company_pe": {
+        "period": "FY26",
+        "pat_cr": 95.71,
+        "pat_basis": "restated consolidated",
+        "eps_basic": 14.11,
+        "eps_diluted": 14.05,
+        "industry_pe": {
+          "high": 61.51,
+          "low": 24.61,
+          "avg": 40.21
+        },
+        "source": "RHP pp. 152-155 (Basis for Issue Price); PAT p. 335",
+        "note": "EPS is on about 6.78 crore weighted shares after the 2,825:1 bonus (Jun-2026). Pre-issue capital is now 7.09 crore shares after the Jun-2026 placement at Rs 600 and the Oct-2026 CCPS conversion; FY26 EPS on them is Rs 13.51. Industry P/E is from the issuer's eight-company peer set at closing prices of 17-Nov-2026 (p. 152). Band as announced by the company and reported (Angel One, Kotak Neo, AIR News); the RHP prints [●].",
+        "pe_floor_basic": 43.3,
+        "pe_cap_basic": 45.5,
+        "pe_floor_diluted": 43.49,
+        "pe_cap_diluted": 45.69,
+        "floor": 611.0,
+        "cap": 642.0
+      },
+      "call": "Avoid",
+      "business_stage": "Scaling (revenue +53.6% in FY26; order book Rs 1,064 cr = 2.5x FY26 revenue; capacity 8,500 to 13,500 MVA, and a 78,000 MVA EHV plant to come)",
+      "headline": "A fast-scaling transformer maker that has moved up to 100 MVA / 220 kV units (FY26 revenue Rs 417 cr, +53.6%; EBITDA margin 31.9%; order book 2.5x revenue), priced at 53x FY26 earnings and 97x the three-year average against a peer median of 33x, with profits not yet turning into cash (cumulative CFO 14% of PAT FY24-26); fair value Rs 344 (Neutral).",
+      "red_flags": [
+        "Revenue Rs 247.5 / 271.7 / 417.2 cr FY24-26 (+9.8%, +53.6%); Q1 FY27 Rs 150.5 cr; order book Rs 1,063.8 cr at Sep-26 (pp. 60, 335)",
+        "Operating EBITDA margin 9.0% / 24.5% / 31.9% FY24-26 and 31.7% in Q1 FY27; gross margin 18.8% to 43.0% (p. 156)",
+        "CFO Rs 11.3 / 21.3 / -9.8 cr against PAT Rs 15.1 / 46.6 / 95.7 cr; Q1 FY27 CFO -Rs 41.7 cr; inventory Rs 18 cr to Rs 100 cr in FY26 (p. 337)",
+        "Fresh issue Rs 550 cr: Rs 243.4 cr for a 78,000 MVA EHV plant at Halol, Rs 166.0 cr working capital (p. 127)",
+        "Top customer 18.1% and top 10 74.7% of FY26 revenue (96.7% in Q1 FY27); purchases from a promoter-group firm 5.4% of revenue (pp. 23, 95)",
+        "Band Rs 611-642 = 53.3x FY26 PAT post-issue (company's own P/E 45.5x pre-issue); peer median P/E 32.6x; fair value Rs 291 / 344 / 418 (p. 155)"
+      ],
+      "doc_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html",
+      "status": "analysed",
+      "counts": {
+        "fail": 0,
+        "watch": 5,
+        "pass": 9,
+        "open": 2
+      },
+      "focus_top": [
+        "Cash flow vs profit",
+        "Related-party capex & subsidiaries",
+        "Customer / supplier / geographic concentration"
+      ],
+      "neutral": {
+        "dcf": 206.0634,
+        "relative": 481.5769,
+        "blended": 343.8201,
+        "upside_floor": -0.4373,
+        "upside_cap": -0.4645
+      },
+      "bear": 290.8534,
+      "bull": 417.7032,
+      "pdf": "TMC_TRANSFORMERS_INDIA_L_Report.pdf",
+      "pe_reported": 53.28,
+      "pe_adjusted": 53.59,
+      "eq_material": false
+    },
     {
       "slug": "encube-ethicals-ltd",
       "company": "Encube Ethicals Limited",

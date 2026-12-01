@@ -1,0 +1,554 @@
+{
+ "_source": "RHP dated 27-Nov-2026 (SEBI filing 103902); printed page = PDF page - 5. Restated consolidated financials FY24, FY25, FY26 and Q1 FY27 (three months to 30-Jun-2026), Rs million converted to Rs crore. Price band Rs 611-642 and lot 23 from the company's announcement as reported (Angel One, Kotak Neo, AIR News, 1-Dec-2026); the RHP prints [●]. Fresh issue of Rs 550 cr; no offer for sale.",
+ "screening": {
+  "basis": {
+   "name": "TMC Transformers (India) Limited",
+   "platform": "Mainboard",
+   "stage": "RHP",
+   "doc_date": "2026-11-27",
+   "aud_to": "2026-06-30",
+   "band": "No",
+   "brlm": "Anand Rathi Advisors; Intensive Fiscal Services",
+   "outside": "Price band Rs 611-642 and lot 23 from the company's announcement as reported (Angel One, Kotak Neo, AIR News); RHP prints [●]",
+   "bid_cat": "Anchor",
+   "exit": "2-3 year hold (assumed)"
+  },
+  "items": {
+   "rev": [
+    247.53,
+    271.69,
+    417.24,
+    150.52
+   ],
+   "oth": [
+    0.48,
+    1.47,
+    2.41,
+    1.08
+   ],
+   "pbt": [
+    20.26,
+    63.01,
+    128.09,
+    5.26
+   ],
+   "ctax": [
+    5.26,
+    16.7,
+    33.22,
+    11.56
+   ],
+   "dtax": [
+    -0.09,
+    -0.34,
+    -0.85,
+    0.06
+   ],
+   "pat": [
+    15.1,
+    46.65,
+    95.71,
+    -6.36
+   ],
+   "cfo": [
+    11.29,
+    21.26,
+    -9.82,
+    -41.71
+   ],
+   "rpt_s": [
+    8.34,
+    1.0,
+    1.08,
+    0.25
+   ],
+   "rpt_p": [
+    13.86,
+    26.01,
+    31.23,
+    7.05
+   ],
+   "nw": [
+    28.99,
+    75.61,
+    178.91,
+    222.55
+   ],
+   "recv": [
+    54.3,
+    82.61,
+    120.06,
+    165.04
+   ],
+   "inv": [
+    3.26,
+    18.24,
+    100.32,
+    116.54
+   ],
+   "pay": [
+    20.64,
+    31.61,
+    50.89,
+    39.17
+   ],
+   "cl": [
+    0.12,
+    0,
+    0,
+    0
+   ],
+   "gw": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reval": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cites": {
+   "rev": "p. 335",
+   "oth": "pp. 335, 360",
+   "pbt": "p. 335 (Q1 FY27 after an exceptional non-cash CCPS fair-value loss of Rs 40.54 cr)",
+   "ctax": "p. 335 (incl. earlier-year adjustments)",
+   "dtax": "p. 335",
+   "pat": "p. 335",
+   "cfo": "p. 337",
+   "rpt_s": "pp. 38-39, 95 (sales to United Insulation Industries, a promoter-group firm)",
+   "rpt_p": "pp. 38-39, 95 (related-party expense transactions: purchases from United Insulation Industries Rs 22.5 cr FY26, rent, KMP pay)",
+   "nw": "p. 334 (total equity)",
+   "recv": "p. 334",
+   "inv": "p. 334",
+   "pay": "p. 334 (MSE + others)",
+   "cl": "p. 94 (income-tax claim Rs 0.12 cr FY24; nil since)",
+   "gw": "p. 334 (intangibles Rs 0.01 cr; no goodwill)",
+   "reval": "p. 115 (no shares issued out of revaluation reserves)"
+  },
+  "single": {
+   "top1c": 0.1815,
+   "top10c": 0.7465,
+   "geo": 0.835,
+   "fresh_net": 517.0,
+   "waca": 3.13,
+   "offer": 642
+  },
+  "checks": {
+   "1": {
+    "status": "PASS",
+    "page": "pp. 110-112, 152, 335",
+    "finding": "Bonus 2,825:1 (6-Jun-2026, 6,80,74,025 shares), restated in every year's EPS (p. 152). FY26 PAT Rs 95.71 cr / basic EPS Rs 14.11 = 6.78 crore weighted shares. Pre-issue capital 7,08,58,059 shares after the Jun-2026 placement (8,33,333 at Rs 600) and the Oct-2026 conversion of 1,023 CCPS into 19,26,604 shares (pp. 109-112); FY26 EPS on these is Rs 13.51. Post-issue about 7.94 crore shares at the cap."
+   },
+   "2": {
+    "status": "WATCH",
+    "page": "pp. 337, 416-417",
+    "finding": "CFO Rs 11.3 / 21.3 / -9.8 cr FY24-26 against PAT Rs 15.1 / 46.6 / 95.7 cr: cumulative CFO 14% of PAT. Q1 FY27 CFO -Rs 41.7 cr. The business reason is stated: inventory rose from Rs 18.2 cr to Rs 100.3 cr and receivables from Rs 82.6 cr to Rs 120.1 cr in FY26 as the order book grew to 2.5x revenue and the mix moved to larger transformers with longer cycles (pp. 416-417). Not yet a full cycle; the IPO funds Rs 166 cr of working capital."
+   },
+   "3": {
+    "status": "PASS",
+    "page": "pp. 335, 337",
+    "finding": "Current tax Rs 5.3 / 16.7 / 33.2 cr = 26% of PBT each year; taxes paid in cash Rs 5.3 / 12.8 / 38.9 cr."
+   },
+   "4": {
+    "status": "WATCH",
+    "page": "pp. 38-39, 95, 111",
+    "finding": "Related-party expense transactions Rs 13.9 / 26.0 / 31.2 cr = 6.1% / 12.4% / 10.7% of total expenses, mainly purchases from United Insulation Industries, a promoter-group partnership (Rs 11.4 / 15.9 / 22.5 cr, 5.4% of FY26 revenue), rent to promoter-group firms (Rs 2.9 cr FY26) and promoter pay (Rs 2.5 cr). The material subsidiary Anshuman Transpower was bought from the promoter family by share swap in Sep-2025 (Rs 14.7 cr). All disclosed."
+   },
+   "5": {
+    "status": "PASS",
+    "page": "pp. 127, 147",
+    "finding": "Gross Rs 550 cr: EHV plant capex Rs 243.4 cr (of a Rs 317.4 cr project; Rs 45.1 cr already spent by Sep-26, Rs 28.9 cr from internal accruals), working capital Rs 166.0 cr, general corporate purposes up to 25% of gross. Issue expenses [●]; at 6% about Rs 33 cr, leaving about Rs 108 cr for GCP. Monitoring agency: CARE Ratings."
+   },
+   "6": {
+    "status": "PASS",
+    "page": "p. 115",
+    "finding": "No revaluation reserve; no shares issued out of revaluation reserves."
+   },
+   "7": {
+    "status": "PASS",
+    "page": "p. 334",
+    "finding": "No goodwill; intangibles Rs 0.01 cr. The subsidiary acquisition is pooled under common control (capital reserve Rs 0.01 cr, p. 360)."
+   },
+   "8": {
+    "status": "WATCH",
+    "page": "p. 23",
+    "finding": "Largest customer 10.3% / 13.9% / 18.1% of revenue FY24-26 and 31.9% in Q1 FY27; top 10 customers 60.7% / 62.2% / 74.7% and 96.7% in Q1 FY27; top 3 69.0% in Q1 FY27. Customers change year to year. Typical of a project-based transformer maker, but rising."
+   },
+   "9": {
+    "status": "PASS",
+    "page": "p. 94",
+    "finding": "Contingent liabilities nil at Jun-26 and Mar-26 (Rs 0.12 cr income-tax claim at Mar-24)."
+   },
+   "10": {
+    "status": "N.A.",
+    "page": "",
+    "finding": "No investor presentation reviewed."
+   },
+   "R1": {
+    "status": "PASS",
+    "page": "pp. 28-29, 378",
+    "finding": "M P P S & Co (Vadodara); no qualifications. Emphasis of matter only on the special-purpose basis of preparation (common-control acquisition); CARO note on unspent CSR not transferred in time."
+   },
+   "R2": {
+    "status": "WATCH",
+    "page": "pp. 58, 432",
+    "finding": "Show-cause notice from the MCA Cost Audit Branch for late filing of the FY24 cost audit report (filed Oct-2025); suo-moto adjudication application for a Companies Act non-compliance in the Sep-2025 share-swap allotment."
+   },
+   "R3": {
+    "status": "PASS",
+    "page": "p. 7",
+    "finding": "Monitoring agency CARE Ratings appointed for the gross proceeds."
+   },
+   "R4": {
+    "status": "WATCH",
+    "page": "pp. 1, 440",
+    "finding": "Issue under Reg 6(2) because the company does not meet Reg 6(1)(a): at least 75% of the net issue to QIBs, up to 15% NII and up to 10% retail."
+   },
+   "R5": {
+    "status": "PASS",
+    "page": "pp. 432-434",
+    "finding": "No material litigation against the company, subsidiary, promoter or directors; three direct-tax matters against directors (Rs 0.03 cr)."
+   },
+   "R6": {
+    "status": "OPEN",
+    "page": "",
+    "finding": "Track record of Anand Rathi Advisors and Intensive Fiscal Services not compiled this run."
+   }
+  },
+  "gaps": [
+   {
+    "item": "Issue expenses and post-issue share count (RHP prints [●])",
+    "severity": "Low",
+    "source": "Prospectus"
+   },
+   {
+    "item": "Anchor book (bids 3-Dec-2026)",
+    "severity": "Medium",
+    "source": "NSE / BSE anchor allocation"
+   },
+   {
+    "item": "Customer names and order-book customer mix",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Halol EHV plant approvals, type tests and customer qualification for 220-400 kV",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "H1 FY27 results (six months to Sep-26)",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Lead-manager track record",
+    "severity": "Low",
+    "source": "Exchange data"
+   }
+  ]
+ },
+ "anchor": {
+  "inputs": {
+   "name": "TMC Transformers (India) Limited",
+   "board": "Mainboard",
+   "offer": 642,
+   "anchor_px": 642,
+   "issue": 550.0,
+   "emp": 2.0,
+   "shr": 0,
+   "qib_pct": 0.75,
+   "nii_pct": 0.15,
+   "rii_pct": 0.1,
+   "anc_pct": 0.6,
+   "mf_anc": 0.3333,
+   "ins_anc": 0.0667,
+   "bid_date": "2026-12-03",
+   "allot_date": "2026-12-09",
+   "list_date": "2026-12-11"
+  },
+  "total_shares_lakh": 794.25,
+  "overhang": [
+   [
+    "Promoter shares above minimum contribution",
+    444.87,
+    180,
+    "pp. 118-120; six months"
+   ],
+   [
+    "Promoter's minimum contribution (20% of post-issue capital)",
+    158.85,
+    548,
+    "p. 119; eighteen months"
+   ],
+   [
+    "Promoter group (five family members)",
+    51.89,
+    180,
+    "p. 121; six months"
+   ],
+   [
+    "Other pre-issue holders (India SME Investments Fund II, Rs 600 placees, others)",
+    42.97,
+    180,
+    "pp. 110-112, 121; six months"
+   ]
+  ]
+ },
+ "valuation": {
+  "inputs": {
+   "name": "TMC Transformers (India) Limited",
+   "basis": "Consolidated",
+   "pre_sh": 7.0858059,
+   "esop": 0,
+   "fresh": 550.0,
+   "fresh_sh_fixed": 0,
+   "ofs_sh": 0,
+   "floor": 611,
+   "cap": 642,
+   "obj_net": 409.35,
+   "exp_pct": 0.06,
+   "gcp_pct": 0.196,
+   "ipo_capex": 243.4,
+   "rev0": 417.24,
+   "rev_prev": 271.69,
+   "ebitda0": 133.05,
+   "da0": 2.58,
+   "pat0": 95.15,
+   "nw0": 178.91,
+   "nd0": -61.8,
+   "nwc0": 145.88,
+   "nwc_prev": 57.76,
+   "capex0": 26.03,
+   "kd": 0.08
+  },
+  "drivers": {
+   "g1": [
+    0.25,
+    0.45,
+    0.6
+   ],
+   "g2": [
+    0.15,
+    0.3,
+    0.4
+   ],
+   "g3": [
+    0.12,
+    0.25,
+    0.3
+   ],
+   "g4": [
+    0.1,
+    0.18,
+    0.22
+   ],
+   "g5": [
+    0.08,
+    0.12,
+    0.15
+   ],
+   "m": [
+    0.15,
+    0.218,
+    0.3
+   ],
+   "nwc": [
+    0.35,
+    0.215,
+    0.18
+   ],
+   "roic": [
+    0.18,
+    0.25,
+    0.35
+   ]
+  },
+  "rationale": {
+   "g1": "Revenue from operations Rs 247.5 / 271.7 / 417.2 cr FY24-26 (+9.8%, +53.6%) and Rs 150.5 cr in Q1 FY27 alone, 36% of FY26 in a seasonally weaker quarter (H1 carried 35-40% of MVA sold, p. 47). Order book Rs 1,063.8 cr at Sep-26 = 2.5x FY26 revenue, 57% of it in 51-160 MVA units (p. 60); installed capacity raised from 8,500 to 13,500 MVA during FY27 against 4,920 MVA produced in FY26 (p. 26). Neutral 45% in FY27 fading to 12% by year 5 as the Halol EHV plant (78,000 MVA, deployment FY27-28) ramps; Bear 25% fading to 8% (execution delays, tender-driven orders); Bull 60% fading to 15%. Power transformer market +16% a year FY26-31 and EHV +17-18% (CRISIL, commissioned by the company, p. 128).",
+   "m": "Operating EBITDA (excludes other income) Rs 22.4 / 66.7 / 133.1 cr = 9.0% / 24.5% / 31.9% FY24-26 and 31.7% in Q1 FY27 (p. 156), on gross margin up from 18.8% to 43.0% as the mix moved to higher MVA/kV units. FY26 is above every listed peer. Neutral 21.8% (three-year average, house rule); Bear 15% (peer-like margins as capacity across the industry catches up); Bull 30% (the FY26-Q1 FY27 level holds).",
+   "nwc": "Working capital measured as trade receivables + inventories - trade payables - advances from customers: Rs 20.4 / 57.8 / 145.9 cr = 8.3% / 21.3% / 35.0% of revenue FY24-26 (pp. 334, 358); issuer's NWC days 24 / 59 / 136 (p. 156). Inventory rose to Rs 116.5 cr and receivables to Rs 165.0 cr at Jun-26. Neutral 21.5% (three-year average, house rule); Bear 35% (FY26 level persists with larger, slower orders); Bull 18%.",
+   "roic": "RoCE (issuer) 100% / 122% / 79% FY24-26 on a small asset base (p. 156); the Halol plant multiplies the capital base. Terminal ROIC 25% Neutral, 18% Bear, 35% Bull; WACC about 14-15% on house inputs.",
+   "capex": "D&A Rs 2.6 cr FY26 (p. 335). Capex Rs 8.9 / 13.2 / 26.0 cr FY24-26 and Rs 38.3 cr in Q1 FY27 (p. 337). IPO capex Rs 243.4 cr for the Halol EHV plant (total Rs 317.4 cr, Rs 45.1 cr spent by Sep-26, p. 127). Net debt Mar-26, excluding the CCPS (Rs 76.39 cr, converted to equity on 9-Oct-2026, p. 355): borrowings Rs 41.0 cr + leases Rs 16.3 cr - cash Rs 17.5 cr - free fixed deposits Rs 51.7 cr (margin money of Rs 25.0 cr pledged for bank guarantees excluded) = -Rs 11.8 cr; less Rs 50.0 cr raised in the Jun-2026 placement whose shares are in the pre-issue count = -Rs 61.8 cr. PAT for relative value is FY26 PAT less the after-tax FX gain and plus the one-off asset-sale loss (earnings-quality test)."
+  },
+  "peers": [
+   [
+    "Transformers & Rectifiers India Ltd (per share)",
+    "Y",
+    "Power and distribution transformers up to 1,200 kV; issuer's peer, p. 155",
+    "Consolidated",
+    306.8,
+    1,
+    null,
+    null,
+    null,
+    9.07,
+    50.47,
+    null
+   ],
+   [
+    "Voltamp Transformers Ltd (per share)",
+    "Y",
+    "Oil-filled and dry-type power and distribution transformers; issuer's peer, p. 155",
+    "Standalone",
+    9470.25,
+    1,
+    null,
+    null,
+    null,
+    301.85,
+    1771.06,
+    null
+   ],
+   [
+    "Atlanta Electricals Ltd (per share)",
+    "Y",
+    "Power and inverter-duty transformers; issuer's peer, p. 155",
+    "Consolidated",
+    1467.35,
+    1,
+    null,
+    null,
+    null,
+    27.17,
+    125.12,
+    null
+   ],
+   [
+    "Shilchar Technologies Ltd (per share)",
+    "Y",
+    "Power and distribution transformers incl. renewables; issuer's peer, p. 155",
+    "Standalone",
+    3402.35,
+    1,
+    null,
+    null,
+    null,
+    138.25,
+    429.05,
+    null
+   ],
+   [
+    "Marsons Ltd (per share)",
+    "Y",
+    "Power and distribution transformers; issuer's peer, p. 155",
+    "Consolidated",
+    160.95,
+    1,
+    null,
+    null,
+    null,
+    2.69,
+    12.64,
+    null
+   ],
+   [
+    "Indo Tech Transformers Ltd (per share)",
+    "Y",
+    "Power, distribution and special transformers; issuer's peer, p. 155",
+    "Standalone",
+    2540.15,
+    1,
+    null,
+    null,
+    null,
+    87.36,
+    351.89,
+    null
+   ],
+   [
+    "Danish Power Ltd (per share)",
+    "Y",
+    "Inverter-duty and power transformers for renewables; issuer's peer, p. 155",
+    "Consolidated",
+    961.65,
+    1,
+    null,
+    null,
+    null,
+    35.03,
+    234.32,
+    null
+   ],
+   [
+    "Kanohar Electricals Ltd (per share)",
+    "Y",
+    "Power and distribution transformers; issuer's peer, p. 155",
+    "Standalone",
+    1070.9,
+    1,
+    null,
+    null,
+    null,
+    17.41,
+    50.09,
+    null
+   ]
+  ]
+ },
+ "kpi": {
+  "ebitda": [
+   22.39,
+   66.69,
+   133.05
+  ],
+  "_cite": "Issuer KPI table (p. 156): operating EBITDA excludes other income."
+ },
+ "earnings_quality": {
+  "_note": "Pre-tax Rs crore by year [FY24, FY25, FY26]; negative reduces profit.",
+  "adjustments": [
+   {
+    "item": "Foreign exchange gains in other income",
+    "short": "FX gains",
+    "pre_tax": [
+     -0.37,
+     -0.23,
+     -1.15
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "p. 360",
+    "reason": "Net FX gain Rs 0.37 / 0.23 / 1.15 cr FY24-26 sits in other income, outside operating EBITDA; it rose with export revenue (Rs 68.8 cr in FY26, p. 408) and depends on the rupee, so it is not a recurring operating earning."
+   },
+   {
+    "item": "Loss / (profit) on sale of property, plant and equipment",
+    "short": "asset-sale result",
+    "pre_tax": [
+     0,
+     -0.1,
+     0.39
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "pp. 337, 360",
+    "reason": "Profit on sale of fixed assets Rs 0.10 cr in FY25 and a loss of Rs 0.39 cr in FY26 (p. 337); one-off, reversed so the test stays two-sided."
+   },
+   {
+    "item": "Interest on fixed deposits (CCPS proceeds and margin money)",
+    "short": "FD interest",
+    "pre_tax": [
+     -0.1,
+     -1.14,
+     -1.26
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "p. 360",
+    "reason": "Interest on fixed deposits Rs 0.10 / 1.14 / 1.26 cr FY24-26, earned on CCPS money raised in Feb-2026 and on margin money for bank guarantees; real cash returns, shown for information."
+   }
+  ],
+  "checked": [
+   "Current tax 26% of PBT in each year; taxes paid in cash Rs 38.9 cr in FY26 (pp. 335, 337)",
+   "Warranty provision built with sales: Rs 4.4 cr at Mar-26, fresh charge Rs 2.1 cr in FY26 (p. 358)",
+   "No development cost capitalised; intangibles Rs 0.01 cr (p. 334)",
+   "Unrealised intra-group inventory profit eliminated in the restatement (p. 336)",
+   "Q1 FY27 includes a one-off non-cash fair-value loss of Rs 40.54 cr on the Series A CCPS (exceptional item, outside the three years tested); adjusted Q1 PAT Rs 34.2 cr (p. 156)",
+   "Gross margin rose from 18.8% to 43.0% FY24-26 with the shift to 100 MVA / 132-220 kV units (14 + 3 sold in FY26, p. 408); no single-item gain found",
+   "Q1 FY27 is not annualised"
+  ]
+ }
+}
