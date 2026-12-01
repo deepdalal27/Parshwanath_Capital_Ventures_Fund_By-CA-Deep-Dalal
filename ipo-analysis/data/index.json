@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T02:25Z",
+  "updated": "2026-12-01T02:29Z",
   "issuers": [
     {
       "slug": "encube-ethicals-ltd",
@@ -42,8 +42,15 @@
       },
       "call": "Avoid",
       "business_stage": "Scaling (revenue +37.5% in FY26 and +25% in H1 FY27; US topical generics volume share up from 5.3% to 13.8% in two years)",
-      "headline": null,
-      "red_flags": null,
+      "headline": "A fast-growing, high-margin topical generics and CDMO maker (FY26 revenue Rs 1,849 cr, +37.5%; EBITDA margin 35.9%; net cash), offered entirely by its promoter and PE investor at 45.9x FY26 earnings (49.5x excluding FX gains) and 72x the three-year average, against a peer median of 29.9x; fair value Rs 252 (Neutral).",
+      "red_flags": [
+        "Revenue Rs 1,085.9 / 1,344.8 / 1,848.7 cr FY24-26 (+23.8%, +37.5%), H1 FY27 Rs 1,064.5 cr (+25.0%); Global Generics +58.5% in FY26 (pp. 89, 145)",
+        "EBITDA margin 27.4% / 33.6% / 35.9% FY24-26 and 38.6% in H1 FY27; PAT Rs 156.1 / 249.6 / 436.7 cr (pp. 89, 145)",
+        "Pure OFS of Rs 2,830 cr: promoter Rs 1,830 cr (cost Rs 0.08), Frontier Rs 1,000 cr (cost Rs 199.31); company receives nothing (p. 1)",
+        "US 64.7% of FY26 revenue (71.1% H1 FY27); top 10 customers 59.7% (pp. 27, 36)",
+        "CFO 93% of PAT FY24-26 but -Rs 6.0 cr in H1 FY27 as receivables rose Rs 262.5 cr; net cash Rs 104 cr at Mar-26 (pp. 88, 90)",
+        "Band Rs 625-657 = 45.9x FY26 PAT, P/B 10.5x; peer median P/E 29.9x; fair value Rs 219 / 252 / 284 (pp. 137-138)"
+      ],
       "doc_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html",
       "status": "analysed",
       "counts": {

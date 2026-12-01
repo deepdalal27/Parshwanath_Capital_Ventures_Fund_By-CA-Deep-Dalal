@@ -1,7 +1,7 @@
 {
  "slug": "encube-ethicals-ltd",
  "company": "Encube Ethicals Limited",
- "generated": "2026-12-01T02:25Z",
+ "generated": "2026-12-01T02:27Z",
  "kpis": [
   {
    "label": "Revenue FY26",
@@ -67,7 +67,7 @@
    "label": "Reference price",
    "value": 657.0,
    "fmt": "rs",
-   "sub": "Rs 625-657"
+   "sub": "Band Rs 625-657, lot 22 (company announcement as reported; RHP prints [●]). At Rs 657: 30.49 crore shares (unchanged, pure OFS), market cap Rs 20,034 cr; P/E 45.9x FY26 PAT (49.5x excluding FX gains); company's own P/E 45.7x (weighted shares); P/B 10.5x Mar-26 net worth; EV/EBITDA 30.0x FY26."
   }
  ],
  "focus": [
@@ -350,7 +350,7 @@
   "reference": 657.0,
   "floor": 625.0,
   "cap": 657.0,
-  "reference_note": "Rs 625-657",
+  "reference_note": "Band Rs 625-657, lot 22 (company announcement as reported; RHP prints [●]). At Rs 657: 30.49 crore shares (unchanged, pure OFS), market cap Rs 20,034 cr; P/E 45.9x FY26 PAT (49.5x excluding FX gains); company's own P/E 45.7x (weighted shares); P/B 10.5x Mar-26 net worth; EV/EBITDA 30.0x FY26.",
   "scenarios": {
    "bear": {
     "dcf": 84.6952,
@@ -843,7 +843,32 @@
    }
   ]
  },
- "swot": null,
+ "swot": {
+  "strengths": [
+   "EBITDA margin 35.9% FY26, 38.6% H1 FY27 (p. 145)",
+   "US topical volume share 13.83%, second globally (p. 251)",
+   "Net cash Rs 104 cr at Mar-26 (p. 88)",
+   "USFDA: Goa VAI closed, Indore NAI (p. 25)"
+  ],
+  "weaknesses": [
+   "US 64.7% of FY26 revenue (p. 36)",
+   "H1 FY27 CFO -Rs 6.0 cr as receivables rose (p. 90)",
+   "CDMO flat and India brands -6.9% in H1 FY27 (p. 145)",
+   "Top 10 customers 59.7% (p. 27)"
+  ],
+  "opportunities": [
+   "13 approved-not-launched and 17 filed ANDAs (p. 251)",
+   "57 topicals lose exclusivity FY21-32 (p. 209)",
+   "25 UK/Germany dossiers (p. 251)",
+   "Indore capacity 27% utilised (p. 54)"
+  ],
+  "threats": [
+   "US generic price erosion (p. 22)",
+   "US tariffs if the topical exemption ends (p. 36)",
+   "US DoJ civil investigative demand (p. 92)",
+   "DGGI GST notice Rs 98.4 cr (p. 464)"
+  ]
+ },
  "earnings_quality": {
   "years": [
    "FY24",

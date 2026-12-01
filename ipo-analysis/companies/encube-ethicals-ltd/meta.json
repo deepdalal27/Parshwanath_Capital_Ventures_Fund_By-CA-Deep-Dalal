@@ -94,5 +94,42 @@
     "Customer / supplier / geographic concentration",
     "Contingent liabilities"
   ],
-  "analysed_on": "2026-12-01"
+  "analysed_on": "2026-12-01",
+  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the upper band of Rs 657 (as announced by the company and reported): Neutral fair value Rs 251.5 (DCF Rs 149.4 and relative Rs 353.6 blended 50:50) is 61.7% below the price, beyond the -30% line, and the Bull value Rs 284.2 is also below it (-56.8%), so the Avoid limb applies. At the Rs 625 floor the Neutral value is 59.8% below. It would read Neutral at about Rs 359 or below and Subscribe at about Rs 279 or below. No material issue under the Fund's rules.",
+  "headline": "A fast-growing, high-margin topical generics and CDMO maker (FY26 revenue Rs 1,849 cr, +37.5%; EBITDA margin 35.9%; net cash), offered entirely by its promoter and PE investor at 45.9x FY26 earnings (49.5x excluding FX gains) and 72x the three-year average, against a peer median of 29.9x; fair value Rs 252 (Neutral).",
+  "red_flags": [
+    "Revenue Rs 1,085.9 / 1,344.8 / 1,848.7 cr FY24-26 (+23.8%, +37.5%), H1 FY27 Rs 1,064.5 cr (+25.0%); Global Generics +58.5% in FY26 (pp. 89, 145)",
+    "EBITDA margin 27.4% / 33.6% / 35.9% FY24-26 and 38.6% in H1 FY27; PAT Rs 156.1 / 249.6 / 436.7 cr (pp. 89, 145)",
+    "Pure OFS of Rs 2,830 cr: promoter Rs 1,830 cr (cost Rs 0.08), Frontier Rs 1,000 cr (cost Rs 199.31); company receives nothing (p. 1)",
+    "US 64.7% of FY26 revenue (71.1% H1 FY27); top 10 customers 59.7% (pp. 27, 36)",
+    "CFO 93% of PAT FY24-26 but -Rs 6.0 cr in H1 FY27 as receivables rose Rs 262.5 cr; net cash Rs 104 cr at Mar-26 (pp. 88, 90)",
+    "Band Rs 625-657 = 45.9x FY26 PAT, P/B 10.5x; peer median P/E 29.9x; fair value Rs 219 / 252 / 284 (pp. 137-138)"
+  ],
+  "swot": {
+    "strengths": [
+      "EBITDA margin 35.9% FY26, 38.6% H1 FY27 (p. 145)",
+      "US topical volume share 13.83%, second globally (p. 251)",
+      "Net cash Rs 104 cr at Mar-26 (p. 88)",
+      "USFDA: Goa VAI closed, Indore NAI (p. 25)"
+    ],
+    "weaknesses": [
+      "US 64.7% of FY26 revenue (p. 36)",
+      "H1 FY27 CFO -Rs 6.0 cr as receivables rose (p. 90)",
+      "CDMO flat and India brands -6.9% in H1 FY27 (p. 145)",
+      "Top 10 customers 59.7% (p. 27)"
+    ],
+    "opportunities": [
+      "13 approved-not-launched and 17 filed ANDAs (p. 251)",
+      "57 topicals lose exclusivity FY21-32 (p. 209)",
+      "25 UK/Germany dossiers (p. 251)",
+      "Indore capacity 27% utilised (p. 54)"
+    ],
+    "threats": [
+      "US generic price erosion (p. 22)",
+      "US tariffs if the topical exemption ends (p. 36)",
+      "US DoJ civil investigative demand (p. 92)",
+      "DGGI GST notice Rs 98.4 cr (p. 464)"
+    ]
+  },
+  "reference_note": "Band Rs 625-657, lot 22 (company announcement as reported; RHP prints [●]). At Rs 657: 30.49 crore shares (unchanged, pure OFS), market cap Rs 20,034 cr; P/E 45.9x FY26 PAT (49.5x excluding FX gains); company's own P/E 45.7x (weighted shares); P/B 10.5x Mar-26 net worth; EV/EBITDA 30.0x FY26."
 }
