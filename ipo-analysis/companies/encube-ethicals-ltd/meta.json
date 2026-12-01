@@ -1,0 +1,135 @@
+{
+  "slug": "encube-ethicals-ltd",
+  "company": "Encube Ethicals Limited",
+  "platform": "Mainboard",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-11-28",
+  "doc_date": "2026-11-28",
+  "doc_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html",
+  "sector": "Topical and transdermal pharmaceutical formulations: US generics, global CDMO and India brands",
+  "brlm": "JM Financial; Axis Capital; Kotak Mahindra Capital",
+  "issue_size_cr": 2830.0,
+  "price_band": "Rs 625-657",
+  "open_date": "2026-12-03",
+  "close_date": "2026-12-07",
+  "allotment_date": "2026-12-08",
+  "listing_date": "2026-12-10",
+  "lot_size": 22,
+  "exchange": "NSE, BSE",
+  "depth": "Full",
+  "exit_route": "2-3 year hold (assumed)",
+  "status": "analysed",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 437.0,
+    "pat_basis": "restated consolidated, attributable to equity holders of the parent (Rs 436.7 cr including non-controlling interest)",
+    "eps_basic": 14.38,
+    "eps_diluted": 14.36,
+    "industry_pe": {
+      "high": 120.89,
+      "low": 17.23,
+      "avg": 45.02
+    },
+    "source": "RHP pp. 135-136 (Basis for Offer Price); PAT p. 89",
+    "note": "EPS is on about 30.39 crore weighted shares after the 1:10 split and 2:1 bonus (Jul-2026). Pure offer for sale, so the 30.49 crore pre-issue shares are also the post-issue count; FY26 EPS on them is Rs 14.33. Industry P/E is from the issuer's nine-company peer set at BSE closing prices of 26-Nov-2026 (p. 136). Band as announced by the company and reported (Upstox, Kotak Neo); the RHP prints [●].",
+    "pe_floor_basic": 43.46,
+    "pe_cap_basic": 45.69,
+    "pe_floor_diluted": 43.52,
+    "pe_cap_diluted": 45.75,
+    "floor": 625.0,
+    "cap": 657.0
+  },
+  "call": "Avoid",
+  "business_stage": "Scaling (revenue +37.5% in FY26 and +25% in H1 FY27; US topical generics volume share up from 5.3% to 13.8% in two years)",
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor bidding 2-Dec-2026; allocation not yet published at writing"
+  },
+  "files": {
+    "screening": "ENCUBE_ETHICALS_LTD_01_Screening.xlsx",
+    "anchor": "ENCUBE_ETHICALS_LTD_02_Anchor_QIB.xlsx",
+    "valuation": "ENCUBE_ETHICALS_LTD_03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "ENCUBE_ETHICALS_LTD_Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 84.6952,
+      "relative": 353.6443,
+      "blended": 219.1697,
+      "upside_floor": -0.6493,
+      "upside_cap": -0.6664
+    },
+    "neutral": {
+      "dcf": 149.4051,
+      "relative": 353.6443,
+      "blended": 251.5247,
+      "upside_floor": -0.5976,
+      "upside_cap": -0.6172
+    },
+    "flags": [
+      "AMBER: DCF and relative diverge by -57.8% - the divergence is the finding; name its cause"
+    ],
+    "reverse_dcf": "The price asks the business to deliver 172.1 times its current free cash flow, in perpetuity.",
+    "objects_floor": null,
+    "bull": {
+      "dcf": 214.7148,
+      "relative": 353.6443,
+      "blended": 284.1795,
+      "upside_floor": -0.5453,
+      "upside_cap": -0.5675
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 4,
+    "pass": 8,
+    "open": 2
+  },
+  "focus_top": [
+    "Cash flow vs profit",
+    "Customer / supplier / geographic concentration",
+    "Contingent liabilities"
+  ],
+  "analysed_on": "2026-12-01",
+  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the upper band of Rs 657 (as announced by the company and reported): Neutral fair value Rs 251.5 (DCF Rs 149.4 and relative Rs 353.6 blended 50:50) is 61.7% below the price, beyond the -30% line, and the Bull value Rs 284.2 is also below it (-56.8%), so the Avoid limb applies. At the Rs 625 floor the Neutral value is 59.8% below. It would read Neutral at about Rs 359 or below and Subscribe at about Rs 279 or below. No material issue under the Fund's rules.",
+  "headline": "A fast-growing, high-margin topical generics and CDMO maker (FY26 revenue Rs 1,849 cr, +37.5%; EBITDA margin 35.9%; net cash), offered entirely by its promoter and PE investor at 45.9x FY26 earnings (49.5x excluding FX gains) and 72x the three-year average, against a peer median of 29.9x; fair value Rs 252 (Neutral).",
+  "red_flags": [
+    "Revenue Rs 1,085.9 / 1,344.8 / 1,848.7 cr FY24-26 (+23.8%, +37.5%), H1 FY27 Rs 1,064.5 cr (+25.0%); Global Generics +58.5% in FY26 (pp. 89, 145)",
+    "EBITDA margin 27.4% / 33.6% / 35.9% FY24-26 and 38.6% in H1 FY27; PAT Rs 156.1 / 249.6 / 436.7 cr (pp. 89, 145)",
+    "Pure OFS of Rs 2,830 cr: promoter Rs 1,830 cr (cost Rs 0.08), Frontier Rs 1,000 cr (cost Rs 199.31); company receives nothing (p. 1)",
+    "US 64.7% of FY26 revenue (71.1% H1 FY27); top 10 customers 59.7% (pp. 27, 36)",
+    "CFO 93% of PAT FY24-26 but -Rs 6.0 cr in H1 FY27 as receivables rose Rs 262.5 cr; net cash Rs 104 cr at Mar-26 (pp. 88, 90)",
+    "Band Rs 625-657 = 45.9x FY26 PAT, P/B 10.5x; peer median P/E 29.9x; fair value Rs 219 / 252 / 284 (pp. 137-138)"
+  ],
+  "swot": {
+    "strengths": [
+      "EBITDA margin 35.9% FY26, 38.6% H1 FY27 (p. 145)",
+      "US topical volume share 13.83%, second globally (p. 251)",
+      "Net cash Rs 104 cr at Mar-26 (p. 88)",
+      "USFDA: Goa VAI closed, Indore NAI (p. 25)"
+    ],
+    "weaknesses": [
+      "US 64.7% of FY26 revenue (p. 36)",
+      "H1 FY27 CFO -Rs 6.0 cr as receivables rose (p. 90)",
+      "CDMO flat and India brands -6.9% in H1 FY27 (p. 145)",
+      "Top 10 customers 59.7% (p. 27)"
+    ],
+    "opportunities": [
+      "13 approved-not-launched and 17 filed ANDAs (p. 251)",
+      "57 topicals lose exclusivity FY21-32 (p. 209)",
+      "25 UK/Germany dossiers (p. 251)",
+      "Indore capacity 27% utilised (p. 54)"
+    ],
+    "threats": [
+      "US generic price erosion (p. 22)",
+      "US tariffs if the topical exemption ends (p. 36)",
+      "US DoJ civil investigative demand (p. 92)",
+      "DGGI GST notice Rs 98.4 cr (p. 464)"
+    ]
+  },
+  "reference_note": "Band Rs 625-657, lot 22 (company announcement as reported; RHP prints [●]). At Rs 657: 30.49 crore shares (unchanged, pure OFS), market cap Rs 20,034 cr; P/E 45.9x FY26 PAT (49.5x excluding FX gains); company's own P/E 45.7x (weighted shares); P/B 10.5x Mar-26 net worth; EV/EBITDA 30.0x FY26."
+}
