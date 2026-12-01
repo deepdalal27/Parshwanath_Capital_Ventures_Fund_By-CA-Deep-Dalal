@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T13:35Z",
+  "updated": "2026-12-01T02:19Z",
   "issuers": [
     {
       "slug": "monomark-engineering-india-ltd",
@@ -150,6 +150,76 @@
       "pe_reported": 33.84,
       "pe_adjusted": 49.74,
       "eq_material": true
+    },
+    {
+      "slug": "a-j-packaging-ltd",
+      "company": "A J Packaging Limited",
+      "platform": "SME",
+      "stage": "RHP",
+      "filed_on": "2026-11-18",
+      "analysed_on": "2026-12-01",
+      "sector": "Metal tin containers and cans (Hyderabad and Ghaziabad)",
+      "brlm": "D & A Financial Services Private Limited",
+      "issue_size_cr": 54.0,
+      "price_band": "Rs 175-180",
+      "open_date": "2026-12-01",
+      "close_date": "2026-12-03",
+      "allotment_date": null,
+      "listing_date": null,
+      "lot_size": null,
+      "exchange": "NSE Emerge",
+      "depth": "Snapshot",
+      "rhp_read": true,
+      "company_pe": {
+        "period": "FY26",
+        "pat_cr": 7.91,
+        "pat_basis": "standalone",
+        "eps_basic": 10.2,
+        "eps_diluted": 10.2,
+        "industry_pe": {
+          "high": 69.8,
+          "low": 6.59,
+          "avg": 34.17
+        },
+        "source": "RHP pp. 100-101 (Basis for Offer Price); PAT p. 57",
+        "note": "EPS Rs 10.20 is on 77.55 lakh pre-issue shares (no change in FY26). On the 1.05 crore post-issue shares FY26 EPS is Rs 7.53, a P/E of 23.2x-23.9x across the band. Industry P/E is the average of Shetron (26.13x), Kaira Can (69.80x) and Rajeshwari Cans (6.59x).",
+        "pe_floor_basic": 17.16,
+        "pe_cap_basic": 17.65,
+        "pe_floor_diluted": 17.16,
+        "pe_cap_diluted": 17.65,
+        "floor": 175.0,
+        "cap": 180.0
+      },
+      "call": null,
+      "business_stage": null,
+      "headline": null,
+      "red_flags": null,
+      "doc_url": "https://nsearchives.nseindia.com/content/ipo/RHP_AJPACK.zip",
+      "status": "analysed",
+      "counts": {
+        "fail": 0,
+        "watch": 4,
+        "pass": 7,
+        "open": 5
+      },
+      "focus_top": [
+        "Cash flow vs profit",
+        "Related-party capex & subsidiaries",
+        "Customer / supplier / geographic concentration"
+      ],
+      "neutral": {
+        "dcf": 95.9121,
+        "relative": 123.2422,
+        "blended": 109.5772,
+        "upside_floor": -0.3738,
+        "upside_cap": -0.3912
+      },
+      "bear": 89.1461,
+      "bull": 137.2662,
+      "pdf": "A_J_PACKAGING_LTD_Report.pdf",
+      "pe_reported": 23.91,
+      "pe_adjusted": 23.93,
+      "eq_material": false
     },
     {
       "slug": "matangi-rubber-ltd",

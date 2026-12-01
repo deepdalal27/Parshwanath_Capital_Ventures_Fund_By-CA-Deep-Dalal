@@ -1,0 +1,94 @@
+{
+  "slug": "a-j-packaging-ltd",
+  "company": "A J Packaging Limited",
+  "platform": "SME",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-11-18",
+  "doc_url": "https://nsearchives.nseindia.com/content/ipo/RHP_AJPACK.zip",
+  "sector": "Metal tin containers and cans (Hyderabad and Ghaziabad)",
+  "brlm": "D & A Financial Services Private Limited",
+  "issue_size_cr": 54.0,
+  "price_band": "Rs 175-180",
+  "open_date": "2026-12-01",
+  "close_date": "2026-12-03",
+  "allotment_date": null,
+  "listing_date": null,
+  "lot_size": null,
+  "exchange": "NSE Emerge",
+  "depth": "Snapshot",
+  "status": "analysed",
+  "exit_route": "2-3 year hold (assumed)",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 7.91,
+    "pat_basis": "standalone",
+    "eps_basic": 10.2,
+    "eps_diluted": 10.2,
+    "industry_pe": {
+      "high": 69.8,
+      "low": 6.59,
+      "avg": 34.17
+    },
+    "source": "RHP pp. 100-101 (Basis for Offer Price); PAT p. 57",
+    "note": "EPS Rs 10.20 is on 77.55 lakh pre-issue shares (no change in FY26). On the 1.05 crore post-issue shares FY26 EPS is Rs 7.53, a P/E of 23.2x-23.9x across the band. Industry P/E is the average of Shetron (26.13x), Kaira Can (69.80x) and Rajeshwari Cans (6.59x).",
+    "pe_floor_basic": 17.16,
+    "pe_cap_basic": 17.65,
+    "pe_floor_diluted": 17.16,
+    "pe_cap_diluted": 17.65,
+    "floor": 175.0,
+    "cap": 180.0
+  },
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor portion, if any, bid on 30-Nov-2026; NSE allocation report not read"
+  },
+  "files": {
+    "screening": "A_J_PACKAGING_LTD_01_Screening.xlsx",
+    "anchor": "A_J_PACKAGING_LTD_02_Anchor_QIB.xlsx",
+    "valuation": "A_J_PACKAGING_LTD_03_Valuation.xlsx",
+    "pdf": "A_J_PACKAGING_LTD_Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 55.05,
+      "relative": 123.2422,
+      "blended": 89.1461,
+      "upside_floor": -0.4906,
+      "upside_cap": -0.5047
+    },
+    "neutral": {
+      "dcf": 95.9121,
+      "relative": 123.2422,
+      "blended": 109.5772,
+      "upside_floor": -0.3738,
+      "upside_cap": -0.3912
+    },
+    "flags": [
+      "RED: objects floor sits above blended fair value"
+    ],
+    "reverse_dcf": "The price asks the business to deliver 33.6 times its current free cash flow, in perpetuity.",
+    "objects_floor": 150.0,
+    "bull": {
+      "dcf": 151.2902,
+      "relative": 123.2422,
+      "blended": 137.2662,
+      "upside_floor": -0.2156,
+      "upside_cap": -0.2374
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 4,
+    "pass": 7,
+    "open": 5
+  },
+  "focus_top": [
+    "Cash flow vs profit",
+    "Related-party capex & subsidiaries",
+    "Customer / supplier / geographic concentration"
+  ],
+  "analysed_on": "2026-12-01"
+}
