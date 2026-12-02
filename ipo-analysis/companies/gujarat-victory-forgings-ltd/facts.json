@@ -1,0 +1,462 @@
+{
+ "_source": "RHP dated 01-Dec-2026 (SEBI filing 80600). Restated consolidated financials FY24, FY25, FY26 and Q1 FY27 (three months to 30-Jun-2026), Rs million converted to Rs crore; printed page numbers cited. Price band Rs 142-152 and lot 98 from the company's announcement as reported (Upstox, Angel One, BW Businessworld, 2-Dec-2026); the RHP prints [●]. Fresh issue of 65,00,000 shares and an offer for sale of 1,20,00,000 shares by the promoter Vijendrakumar Bishamber Gupta.",
+ "screening": {
+  "basis": {
+   "name": "Gujarat Victory Forgings Limited",
+   "platform": "Mainboard",
+   "stage": "RHP",
+   "doc_date": "2026-12-01",
+   "aud_to": "2026-06-30",
+   "band": "No",
+   "brlm": "Monarch Networth Capital; Nirbhay Capital Services",
+   "outside": "Price band Rs 142-152 and lot 98 from the company's announcement as reported (Upstox, Angel One, BW Businessworld); RHP prints [●]",
+   "bid_cat": "Anchor",
+   "exit": "2-3 year hold (assumed)"
+  },
+  "items": {
+   "rev": [
+    511.15,
+    607.65,
+    816.99,
+    285.57
+   ],
+   "oth": [
+    4.31,
+    6.46,
+    17.11,
+    2.26
+   ],
+   "pbt": [
+    15.71,
+    29.22,
+    65.72,
+    20.44
+   ],
+   "ctax": [
+    5.41,
+    8.64,
+    16.18,
+    5.06
+   ],
+   "dtax": [
+    1.0,
+    0.2,
+    -0.38,
+    0.15
+   ],
+   "pat": [
+    9.31,
+    20.38,
+    49.92,
+    15.22
+   ],
+   "cfo": [
+    19.36,
+    18.5,
+    -32.81,
+    4.98
+   ],
+   "rpt_s": [
+    23.31,
+    57.18,
+    40.68,
+    3.0
+   ],
+   "rpt_p": [
+    16.1,
+    14.49,
+    25.03,
+    0.02
+   ],
+   "nw": [
+    64.32,
+    87.01,
+    136.82,
+    152.0
+   ],
+   "recv": [
+    22.96,
+    30.51,
+    100.05,
+    95.91
+   ],
+   "inv": [
+    29.98,
+    75.97,
+    79.45,
+    84.96
+   ],
+   "pay": [
+    75.67,
+    98.68,
+    98.4,
+    103.55
+   ],
+   "cl": [
+    3.69,
+    8.14,
+    9.43,
+    9.43
+   ],
+   "gw": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reval": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cites": {
+   "rev": "p. 82",
+   "oth": "p. 82; Note 28 (p. 301)",
+   "pbt": "p. 82",
+   "ctax": "p. 82 (FY26 incl. Rs 0.47 cr earlier-year tax)",
+   "dtax": "p. 82",
+   "pat": "p. 82 (FY26 attributable to owners Rs 49.83 cr)",
+   "cfo": "p. 83",
+   "rpt_s": "pp. 29, 307 (sales to Vedanta Copper Extrusion and Singhal Sheets and Foils, common director)",
+   "rpt_p": "pp. 29, 307 (purchases from the same two firms)",
+   "nw": "p. 81 (equity attributable to owners)",
+   "recv": "p. 81",
+   "inv": "p. 81",
+   "pay": "p. 81 (MSE + others)",
+   "cl": "p. 51 (GST and income-tax claims not acknowledged as debt)",
+   "gw": "p. 81 (no goodwill)",
+   "reval": "p. 102 (no shares issued out of revaluation reserves)"
+  },
+  "single": {
+   "top1c": 0.1495,
+   "top10c": 0.6308,
+   "top1s": 0.1277,
+   "geo": 0.9129,
+   "fresh_net": 90.9,
+   "waca": 0.01,
+   "offer": 152
+  },
+  "checks": {
+   "1": {
+    "status": "PASS",
+    "page": "pp. 102, 132",
+    "finding": "Split of Rs 100 shares into Rs 10 (Feb-2026) and bonus 390:1 (6-Mar-2026, 6,72,75,000 shares), restated in every year's EPS. FY26 PAT to owners Rs 49.83 cr / EPS Rs 7.39 = 6.74 crore shares. Pre-issue capital 6,74,47,500 shares; post-issue 7,39,47,500 with 65,00,000 fresh shares."
+   },
+   "2": {
+    "status": "WATCH",
+    "page": "pp. 83, 135",
+    "finding": "CFO Rs 19.4 / 18.5 / -32.8 cr FY24-26 against PAT Rs 9.3 / 20.4 / 49.9 cr: cumulative CFO 6% of PAT. Q1 FY27 CFO Rs 5.0 cr. The stated reason is growth: inventory rose from Rs 30.0 cr to Rs 76.0 cr in FY25 as capacity utilisation rose, and receivables from Rs 30.5 cr to Rs 100.1 cr in FY26 (18 to 45 days of revenue). Short-term borrowings rose Rs 33 cr in FY26 to fund it. Working capital is the issue's second object (debt repayment Rs 40 cr)."
+   },
+   "3": {
+    "status": "PASS",
+    "page": "pp. 82-83",
+    "finding": "Current tax Rs 5.4 / 8.6 / 16.2 cr = 34% / 30% / 25% of PBT; taxes paid in cash Rs 5.2 / 6.0 / 13.2 cr."
+   },
+   "4": {
+    "status": "WATCH",
+    "page": "pp. 29, 47, 307",
+    "finding": "Loan of USD 3.15 mn (Rs 29.8 cr) to Buntingwa Resources (Zambia), a former subsidiary that became an associate in FY26, repayable in a single instalment in 2034; interest receivable Rs 10.8 cr at Jun-26 against Rs 0.4 cr of interest received in cash in FY26. The loss of control produced a Rs 4.5 cr gain in FY26 other income. Sales to and purchases from two firms with a common director (Vedanta Copper Extrusion, Singhal Sheets and Foils): sales Rs 40.7 cr (5.0% of FY26 revenue), purchases Rs 25.0 cr. All disclosed."
+   },
+   "5": {
+    "status": "PASS",
+    "page": "pp. 115-117",
+    "finding": "Fresh issue Rs 98.8 cr at the cap: Unit III copper cathode expansion Rs 32.9 cr (4,200 MTPA, 5,400 to 9,600 MTPA; GST Rs 5.6 cr from internal accruals), repayment of borrowings Rs 40.0 cr, general corporate purposes up to 25% of gross. Issue expenses [●]; at 8% the company's share is about Rs 7.9 cr, leaving about Rs 18 cr for GCP. Cost vetted by CARE; not appraised by a bank. Monitoring agency CARE Ratings."
+   },
+   "6": {
+    "status": "PASS",
+    "page": "p. 102",
+    "finding": "No shares issued out of revaluation reserves."
+   },
+   "7": {
+    "status": "PASS",
+    "page": "p. 81",
+    "finding": "No goodwill; intangibles nil at Mar-26."
+   },
+   "8": {
+    "status": "WATCH",
+    "page": "pp. 27-29",
+    "finding": "Largest customer 16.8% / 21.6% / 15.0% of revenue FY24-26 and 17.1% in Q1 FY27; top 10 customers 68.4% / 74.8% / 63.1% and 71.4% in Q1 FY27, all in India; one is a related party. Top supplier 12.8% and top 10 48.6% of raw material in FY26; supplier 2 is in the UAE. Repeat customers fell to 15 in Q1 FY27. Exports 8.7% of FY26 revenue."
+   },
+   "9": {
+    "status": "PASS",
+    "page": "p. 51",
+    "finding": "Contingent liabilities Rs 9.4 cr at Jun-26 (GST Rs 8.8 cr, income tax Rs 0.7 cr) = 6.3% of net worth."
+   },
+   "10": {
+    "status": "N.A.",
+    "page": "",
+    "finding": "No investor presentation reviewed."
+   },
+   "R1": {
+    "status": "PASS",
+    "page": "p. 350",
+    "finding": "Parikh Mehta & Associates; no reservations, qualifications or adverse remarks in the last three fiscals."
+   },
+   "R2": {
+    "status": "PASS",
+    "page": "p. 50",
+    "finding": "No criminal or regulatory proceedings against the company or promoters; 24 tax matters and 2 material matters against the company totalling Rs 11.7 cr (11 small direct-tax matters since settled), 7 tax matters against promoters Rs 7.1 cr."
+   },
+   "R3": {
+    "status": "PASS",
+    "page": "p. 8",
+    "finding": "Monitoring agency CARE Ratings appointed (agreement 1-Dec-2026)."
+   },
+   "R4": {
+    "status": "PASS",
+    "page": "p. 1",
+    "finding": "Issue under Regulation 6(1): up to 50% QIB, at least 15% NII and at least 35% retail."
+   },
+   "R5": {
+    "status": "WATCH",
+    "page": "pp. 47, 50",
+    "finding": "Certain approvals still in the earlier private-company name or pending renewal (ground-water NOC, petroleum storage licence); educational records of certain directors not traceable."
+   },
+   "R6": {
+    "status": "OPEN",
+    "page": "",
+    "finding": "Track record of Monarch Networth Capital and Nirbhay Capital Services not compiled this run."
+   }
+  },
+  "gaps": [
+   {
+    "item": "Issue expenses and final GCP amount (RHP prints [●])",
+    "severity": "Low",
+    "source": "Prospectus"
+   },
+   {
+    "item": "Anchor book (bids 4-Dec-2026)",
+    "severity": "Medium",
+    "source": "NSE / BSE anchor allocation"
+   },
+   {
+    "item": "Customer and supplier names",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Financial position and repayment capacity of the Zambian associate (Buntingwa Resources)",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "H1 FY27 results (six months to Sep-26)",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Lead-manager track record",
+    "severity": "Low",
+    "source": "Exchange data"
+   }
+  ]
+ },
+ "anchor": {
+  "inputs": {
+   "name": "Gujarat Victory Forgings Limited",
+   "board": "Mainboard",
+   "offer": 152,
+   "anchor_px": 152,
+   "issue": 281.2,
+   "emp": 0,
+   "shr": 0,
+   "qib_pct": 0.5,
+   "nii_pct": 0.15,
+   "rii_pct": 0.35,
+   "anc_pct": 0.6,
+   "mf_anc": 0.3333,
+   "ins_anc": 0.0667,
+   "bid_date": "2026-12-04",
+   "allot_date": "2026-12-10",
+   "list_date": "2026-12-14"
+  },
+  "total_shares_lakh": 739.475,
+  "overhang": [
+   [
+    "Promoter shares above minimum contribution (after the OFS)",
+    405.016,
+    180,
+    "pp. 99-112; six months"
+   ],
+   [
+    "Promoters' minimum contribution (20% of post-issue capital)",
+    147.895,
+    548,
+    "p. 111; eighteen months"
+   ],
+   [
+    "Other pre-issue holders",
+    1.564,
+    180,
+    "p. 99; six months"
+   ]
+  ]
+ },
+ "valuation": {
+  "inputs": {
+   "name": "Gujarat Victory Forgings Limited",
+   "basis": "Consolidated",
+   "pre_sh": 6.74475,
+   "esop": 0,
+   "fresh": 98.8,
+   "fresh_sh_fixed": 0.65,
+   "ofs_sh": 1.2,
+   "floor": 142,
+   "cap": 152,
+   "obj_net": 72.92,
+   "exp_pct": 0.08,
+   "gcp_pct": 0.0,
+   "ipo_capex": 32.92,
+   "rev0": 816.99,
+   "rev_prev": 607.65,
+   "ebitda0": 55.3,
+   "da0": 5.1,
+   "pat0": 40.48,
+   "nw0": 136.82,
+   "nd0": 6.13,
+   "nwc0": 81.1,
+   "nwc_prev": 7.8,
+   "capex0": 4.9,
+   "kd": 0.09
+  },
+  "drivers": {
+   "g1": [
+    0.1,
+    0.25,
+    0.35
+   ],
+   "g2": [
+    0.08,
+    0.18,
+    0.25
+   ],
+   "g3": [
+    0.07,
+    0.15,
+    0.2
+   ],
+   "g4": [
+    0.06,
+    0.12,
+    0.15
+   ],
+   "g5": [
+    0.05,
+    0.1,
+    0.12
+   ],
+   "m": [
+    0.035,
+    0.048,
+    0.068
+   ],
+   "nwc": [
+    0.1,
+    0.06,
+    0.03
+   ],
+   "roic": [
+    0.14,
+    0.16,
+    0.2
+   ]
+  },
+  "rationale": {
+   "g1": "Revenue from operations Rs 511.2 / 607.7 / 817.0 cr FY24-26 (+18.9%, +34.4%) and Rs 285.6 cr in Q1 FY27 alone (35% of FY26). Revenue tracks copper prices and cathode volumes: cathode utilisation rose to 86-91% from Oct-2025 after a steam-washing upgrade lifted purity to 99.99% (p. 55). The issue adds 4,200 MTPA of cathode capacity (5,400 to 9,600 MTPA, p. 119), deployed in FY27. Neutral 25% in FY27 fading to 10% by year 5; Bear 10% fading to 5% (copper price and volume pressure); Bull 35% fading to 12% (new capacity filled quickly). Industry data from a CareEdge report commissioned and paid for by the company.",
+   "m": "Operating EBITDA (excludes other income) Rs 15.3 / 28.4 / 55.3 cr = 3.0% / 4.7% / 6.8% FY24-26 and 7.0% in Q1 FY27 (p. 135). A copper refiner and processor: raw material is 91.5% of FY26 revenue (p. 82), so the margin is a thin spread on metal. Neutral 4.8% (FY24-26 average, house rule); Bear 3.5%; Bull 6.8% (FY26 level holds).",
+   "nwc": "Working capital = trade receivables + inventories - trade payables: Rs -22.7 / 7.8 / 81.1 cr = -4.4% / 1.3% / 9.9% of revenue FY24-26; Rs 77.3 cr at Jun-26 (pp. 81). The FY24 figure reflects supplier credit that has since unwound, so the three-year average (2.3%) understates the current need. Neutral 6% (Jun-26 level against annualised Q1 revenue is 6.8%; FY25-26 average 5.6%); Bear 10% (FY26 level); Bull 3%.",
+   "roic": "RoCE (issuer) 18.0% / 27.0% / 37.6% FY24-26 (p. 135), boosted in FY26 by Rs 17.1 cr of other income. Terminal ROIC 16% Neutral, 14% Bear (about WACC), 20% Bull.",
+   "capex": "D&A Rs 5.1 cr FY26 (p. 82). Capex Rs 31.4 / 7.4 / 4.9 cr FY24-26 (p. 83). IPO capex Rs 32.9 cr for the cathode expansion. Net debt at Mar-26: borrowings Rs 40.9 cr - cash and bank Rs 9.4 cr - mutual funds Rs 25.3 cr = Rs 6.1 cr; the Rs 29.8 cr loan and Rs 10.8 cr interest receivable from the Zambian associate are left out (repayable 2034). PAT for relative value is FY26 PAT to owners less the after-tax effect of the gain on loss of control, unrealised FX gains and accrued associate interest (earnings-quality test). GCP (up to 25% of gross) is the residual of the fresh issue after expenses and the two named objects, so it is set at 0% in the objects-floor arithmetic: at Rs 152 it is about Rs 18 cr, at Rs 142 about Rs 12 cr."
+  },
+  "peers": [
+   [
+    "Jain Resource Recycling Ltd (per share)",
+    "Y",
+    "Non-ferrous metal recycling and refining (copper, lead, aluminium); issuer's only listed peer, p. 134",
+    "Consolidated",
+    290.1,
+    1,
+    null,
+    null,
+    null,
+    10.54,
+    45.24,
+    null
+   ]
+  ]
+ },
+ "kpi": {
+  "ebitda": [
+   15.34,
+   28.38,
+   55.3
+  ],
+  "_cite": "Issuer KPI table (p. 135): operating EBITDA excludes other income."
+ },
+ "earnings_quality": {
+  "_note": "Pre-tax Rs crore by year [FY24, FY25, FY26]; negative reduces profit.",
+  "adjustments": [
+   {
+    "item": "Gain on derecognition of the Zambian subsidiary (loss of control)",
+    "short": "gain on loss of control",
+    "pre_tax": [
+     0,
+     0,
+     -4.51
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "pp. 83, 301",
+    "reason": "Other income includes a Rs 4.51 cr gain when Buntingwa Resources (Zambia) ceased to be a subsidiary in FY26; a one-off accounting gain with no cash."
+   },
+   {
+    "item": "Unrealised foreign-exchange gains",
+    "short": "unrealised FX gains",
+    "pre_tax": [
+     -0.08,
+     -0.21,
+     -4.58
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "pp. 83, 301",
+    "reason": "Unrealised FX gain Rs 4.58 cr in FY26 (cash flow statement), mostly on the USD loan and interest receivable from the Zambian associate after the rupee weakened; total FX gain in other income was Rs 6.99 cr. Depends on the rupee, not on operations."
+   },
+   {
+    "item": "Interest accrued on the loan to the Zambian associate",
+    "short": "accrued associate interest",
+    "pre_tax": [
+     0,
+     0,
+     -3.4
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "pp. 47, 307",
+    "reason": "Interest income of Rs 3.40 cr from Buntingwa Resources in FY26 (eliminated in FY24-25 while it was a subsidiary); interest received in cash in FY26 was Rs 0.39 cr in total and interest receivable stood at Rs 10.8 cr at Jun-26 on a loan repayable in 2034."
+   },
+   {
+    "item": "Fair-value gains on mutual funds",
+    "short": "MF fair-value gains",
+    "pre_tax": [
+     -1.67,
+     -1.86,
+     -1.0
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "p. 301",
+    "reason": "Treasury gains on Rs 25 cr of mutual funds; real but non-operating; shown for information."
+   }
+  ],
+  "checked": [
+   "Current tax 25-34% of PBT; tax paid in cash Rs 13.2 cr in FY26 (pp. 82-83)",
+   "Expected credit loss provision of Rs 2.66 cr charged in FY26, not released (p. 83)",
+   "No development cost capitalised; no intangibles (p. 81)",
+   "No auditor qualifications in three years (p. 350)",
+   "Q1 FY27 is not annualised"
+  ]
+ }
+}

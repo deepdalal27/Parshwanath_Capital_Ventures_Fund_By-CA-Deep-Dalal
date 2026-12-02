@@ -1,0 +1,136 @@
+{
+  "slug": "gujarat-victory-forgings-ltd",
+  "company": "Gujarat Victory Forgings Limited",
+  "platform": "Mainboard",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-12-01",
+  "doc_date": "2026-12-01",
+  "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
+  "sector": "Copper refining and processing: copper cathodes, master alloys of copper, copper tubes, rods, busbars and coils (Vadodara, Gujarat)",
+  "brlm": "Monarch Networth Capital; Nirbhay Capital Services",
+  "issue_size_cr": 281.2,
+  "price_band": "Rs 142-152",
+  "open_date": "2026-12-07",
+  "close_date": "2026-12-09",
+  "allotment_date": "2026-12-10",
+  "listing_date": "2026-12-14",
+  "lot_size": 98,
+  "exchange": "NSE, BSE",
+  "depth": "Full",
+  "exit_route": "2-3 year hold (assumed)",
+  "status": "analysed",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 49.83,
+    "pat_basis": "restated consolidated, attributable to owners",
+    "eps_basic": 7.39,
+    "eps_diluted": 7.39,
+    "industry_pe": {
+      "high": 27.52,
+      "low": 27.52,
+      "avg": 27.52
+    },
+    "source": "RHP pp. 132-134 (Basis for Offer Price); PAT p. 82",
+    "note": "EPS is on 6.74 crore shares after the 10:1 split and 390:1 bonus (Mar-2026). Restated PAT for the year is Rs 49.92 cr, of which Rs 49.83 cr is attributable to owners. The industry P/E is a single peer, Jain Resource Recycling, at the NSE close of 18-Nov-2026; Bhagyanagar India was dropped after its copper business was demerged (p. 133). Band as announced by the company and reported (Upstox, Angel One, BW Businessworld); the RHP prints [●].",
+    "pe_floor_basic": 19.22,
+    "pe_cap_basic": 20.57,
+    "pe_floor_diluted": 19.22,
+    "pe_cap_diluted": 20.57,
+    "floor": 142.0,
+    "cap": 152.0
+  },
+  "call": "Neutral",
+  "business_stage": "Scaling (revenue +34.4% in FY26; cathode capacity utilisation 86-91% since Oct-2025; issue adds 4,200 MTPA, 5,400 to 9,600 MTPA)",
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor bidding 4-Dec-2026; allocation not yet published at writing"
+  },
+  "headline": "A Vadodara copper refiner and processor growing fast on a thin metal spread (FY26 revenue Rs 817 cr, +34%; EBITDA margin 6.8%, 4.8% on the three-year average), priced at 27.7x adjusted FY26 earnings, in line with its only listed peer, with profits not yet turning into cash (cumulative CFO 6% of PAT FY24-26); fair value Rs 110 (Neutral), 27.5% below the cap.",
+  "red_flags": [
+    "Revenue Rs 511.2 / 607.7 / 817.0 cr FY24-26 (+18.9%, +34.4%); Q1 FY27 Rs 285.6 cr; raw material 91.5% of FY26 revenue (p. 82)",
+    "Operating EBITDA margin 3.0% / 4.7% / 6.8% FY24-26 and 7.0% in Q1 FY27; cathode utilisation 86-91% since Oct-2025 (pp. 55, 135)",
+    "CFO Rs 19.4 / 18.5 / -32.8 cr against PAT Rs 9.3 / 20.4 / 49.9 cr; receivables Rs 30.5 cr to Rs 100.1 cr in FY26 (pp. 81, 83)",
+    "Other income Rs 17.1 cr = 26% of FY26 PBT, incl. a Rs 4.5 cr gain on losing control of a Zambian subsidiary, Rs 7.0 cr FX gains and Rs 3.4 cr accrued interest on a USD 3.15 mn loan to it (pp. 47, 301)",
+    "Offer Rs 281.2 cr at the cap: fresh Rs 98.8 cr (cathode capacity +4,200 MTPA Rs 32.9 cr; debt Rs 40.0 cr) and OFS Rs 182.4 cr by the promoter at a cost of Rs 0.01 a share (pp. 115, 110)",
+    "Band Rs 142-152 = 22.5x FY26 PAT post-issue, 27.7x adjusted (company's own P/E 20.6x); peer Jain Resource Recycling 27.5x; fair value Rs 96 / 110 / 133 (p. 134)"
+  ],
+  "swot": {
+    "strengths": [
+      "Cathode purity raised to 99.99% with BIS certification; utilisation 86-91% since Oct-2025 (p. 55)",
+      "Revenue +34.4% and PAT +145% in FY26 (p. 131)",
+      "Net debt about Rs 6 cr at Mar-26 after Rs 25 cr of mutual funds (p. 81)",
+      "No auditor qualifications in three years (p. 350)"
+    ],
+    "weaknesses": [
+      "Thin spread: raw material 91.5% of revenue, EBITDA margin 4.8% on the FY24-26 average (pp. 82, 135)",
+      "Cumulative CFO 6% of PAT FY24-26 (p. 83)",
+      "Other income 26% of FY26 PBT (p. 301)",
+      "Top 10 customers 63-75% of revenue (p. 27)"
+    ],
+    "opportunities": [
+      "Cathode capacity 5,400 to 9,600 MTPA funded by the issue (p. 119)",
+      "Copper demand from power, EV and renewables (CareEdge, commissioned by the company)",
+      "Copper coils plant started Jun-2025, 12% utilised (p. 55)",
+      "Exports 8.7% of FY26 revenue (p. 27)"
+    ],
+    "threats": [
+      "Copper price swings pass through revenue and inventory",
+      "USD 3.15 mn loan and Rs 10.8 cr interest receivable from a Zambian associate, repayable 2034 (p. 47)",
+      "Supplier credit from related parties and imports from the UAE (pp. 28-29)",
+      "GST claims of Rs 8.8 cr (p. 51)"
+    ]
+  },
+  "files": {
+    "screening": "GUJARAT_VICTORY_FORGINGS_01_Screening.xlsx",
+    "anchor": "GUJARAT_VICTORY_FORGINGS_02_Anchor_QIB.xlsx",
+    "valuation": "GUJARAT_VICTORY_FORGINGS_03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "GUJARAT_VICTORY_FORGINGS_Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 26.276,
+      "relative": 166.2685,
+      "blended": 96.2723,
+      "upside_floor": -0.322,
+      "upside_cap": -0.3666
+    },
+    "neutral": {
+      "dcf": 53.9956,
+      "relative": 166.2685,
+      "blended": 110.132,
+      "upside_floor": -0.2244,
+      "upside_cap": -0.2754
+    },
+    "flags": [
+      "AMBER: DCF and relative diverge by -67.5% - the divergence is the finding; name its cause",
+      "RED: objects floor sits above blended fair value"
+    ],
+    "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
+    "objects_floor": 121.9398,
+    "bull": {
+      "dcf": 100.4628,
+      "relative": 166.2685,
+      "blended": 133.3656,
+      "upside_floor": -0.0608,
+      "upside_cap": -0.1226
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 4,
+    "pass": 10,
+    "open": 2
+  },
+  "focus_top": [
+    "Cash flow vs profit",
+    "Related-party capex & subsidiaries",
+    "Customer / supplier / geographic concentration"
+  ],
+  "analysed_on": "2026-12-02",
+  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the upper band of Rs 152 (as announced by the company and reported): Neutral fair value Rs 110.1 (DCF Rs 54.0 and relative Rs 166.3 blended 50:50) is 27.5% below the price, between -10% and -30%, so the Neutral limb applies; the Bull value Rs 133.4 is also below the price (-12.3%). At the Rs 142 floor the Neutral value is 22.4% below. It would read Subscribe at about Rs 122 or below and Avoid above about Rs 157. No material issue under the Fund's rules.",
+  "reference_note": "Band Rs 142-152, lot 98 (company announcement as reported; RHP prints [●]). At Rs 152: 7.39 crore shares after the issue (6.74 crore pre-issue + 0.65 crore fresh), market cap Rs 1,124 cr; P/E 22.5x FY26 PAT (27.7x adjusted); company's own P/E 20.6x (pre-issue shares); P/B 4.9x post-issue net worth; EV/EBITDA 20.4x FY26."
+}
