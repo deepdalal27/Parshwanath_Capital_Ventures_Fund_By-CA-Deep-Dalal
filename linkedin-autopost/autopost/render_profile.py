@@ -278,14 +278,43 @@ def render_slide(post, cfg, i, photo):
     return img
 
 
+HTML_TYPES = {"scorecard", "timeline", "lesson", "donut", "visual"}
+
+
+def render_html(post, out_base, photo_path=None):
+    """v2 renderer (3 Dec 2026): carousel/carousel.html in headless Chromium. Returns slide PNG paths."""
+    import json
+    import subprocess
+    import tempfile
+    here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    car = os.path.join(here, "carousel")
+    if not os.path.isdir(os.path.join(car, "node_modules", "@fontsource")):
+        subprocess.run(["npm", "install", "--silent"], cwd=car, check=True, timeout=300)
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+        json.dump(post, f, ensure_ascii=False)
+    args = ["node", os.path.join(car, "render.js"), f.name, out_base] + ([photo_path] if photo_path else [])
+    r = subprocess.run(args, capture_output=True, text=True, timeout=300)
+    os.unlink(f.name)
+    if r.returncode:
+        raise RuntimeError(r.stderr.strip()[-400:])
+    return json.loads(r.stdout.strip().splitlines()[-1])
+
+
 def render_post(post, cfg, out_base, photo_path=None):
-    """Returns (cover_png, pdf_or_None, [slide pngs])."""
-    imgs = [render_slide(post, cfg, i, photo_path) for i in range(len(post["slides"]))]
-    pngs = []
-    for k, im in enumerate(imgs, 1):
-        p = f"{out_base}-{k:02d}.png"
-        im.save(p, "PNG", optimize=True)
-        pngs.append(p)
+    """Returns (cover_png, pdf_or_None, [slide pngs]). Uses the HTML carousel system; the old PIL slides are a fallback."""
+    try:
+        pngs = render_html(post, out_base, photo_path)
+        imgs = [Image.open(p).convert("RGB") for p in pngs]
+    except Exception as e:  # node/playwright missing: fall back to the PIL renderer (basic slide types only)
+        if any(s.get("type") in HTML_TYPES for s in post["slides"]):
+            raise RuntimeError(f"HTML renderer failed and the PIL fallback cannot draw {sorted(HTML_TYPES)}: {e}")
+        print(f"HTML renderer failed ({str(e)[:200]}); using the basic PIL slides.")
+        imgs = [render_slide(post, cfg, i, photo_path) for i in range(len(post["slides"]))]
+        pngs = []
+        for k, im in enumerate(imgs, 1):
+            p = f"{out_base}-{k:02d}.png"
+            im.save(p, "PNG", optimize=True)
+            pngs.append(p)
     pdf = None
     if len(imgs) >= 2:
         pdf = f"{out_base}.pdf"

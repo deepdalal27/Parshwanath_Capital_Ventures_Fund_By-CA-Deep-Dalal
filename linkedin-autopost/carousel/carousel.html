@@ -1,0 +1,250 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="node_modules/@fontsource/fraunces/600.css">
+<link rel="stylesheet" href="node_modules/@fontsource/fraunces/800.css">
+<link rel="stylesheet" href="node_modules/@fontsource/fraunces/600-italic.css">
+<link rel="stylesheet" href="node_modules/@fontsource/inter/400.css">
+<link rel="stylesheet" href="node_modules/@fontsource/inter/500.css">
+<link rel="stylesheet" href="node_modules/@fontsource/inter/700.css">
+<link rel="stylesheet" href="node_modules/@fontsource/space-grotesk/500.css">
+<link rel="stylesheet" href="node_modules/@fontsource/space-grotesk/700.css">
+<link rel="stylesheet" href="node_modules/@fontsource/ibm-plex-mono/500.css">
+<link rel="stylesheet" href="node_modules/@fontsource/ibm-plex-mono/600.css">
+<style>
+/* CA Deep Dalal - LinkedIn carousel system v2 (3 Dec 2026).
+   1080x1350 slides, editorial look: serif headlines (Fraunces), grotesk numbers (Space Grotesk), mono labels.
+   Eight multi-colour themes (window.POST.theme); every slide takes its own accent from the theme's 4-colour set,
+   so a carousel never reads as one or two colours. Content comes from window.POST (see ../PROFILE_RULES.md). */
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#222;width:1080px}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif}
+.slide .tex{position:absolute;inset:0;pointer-events:none;opacity:var(--grain,.35);background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .09 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.deco{position:absolute;pointer-events:none}
+.top{position:absolute;left:80px;right:80px;top:64px;display:flex;align-items:center;justify-content:space-between;z-index:5}
+.tag{font:600 22px 'IBM Plex Mono';letter-spacing:.14em;text-transform:uppercase;padding:12px 20px;border-radius:999px;background:var(--a);color:var(--on-a)}
+.date{font:500 22px 'IBM Plex Mono';letter-spacing:.08em;color:var(--muted);margin-left:16px}
+.count{font:600 24px 'IBM Plex Mono';color:var(--muted)}
+.foot{position:absolute;left:80px;right:80px;bottom:56px;display:flex;align-items:center;justify-content:space-between;z-index:5}
+.sig{display:flex;align-items:center;gap:18px}
+.sig .av{width:76px;height:76px;border-radius:50%;background:var(--a2) center/cover;box-shadow:0 0 0 4px var(--bg),0 0 0 7px var(--a)}
+.sig b{display:block;font:700 26px 'Inter';color:var(--ink)}
+.sig span{display:block;font:500 20px 'Inter';color:var(--muted);margin-top:3px}
+.swipe{font:600 22px 'IBM Plex Mono';color:var(--ink);display:flex;align-items:center;gap:10px}
+.swipe i{display:inline-block;width:54px;height:54px;border-radius:50%;background:var(--a);color:var(--on-a);font-style:normal;text-align:center;line-height:54px;font-size:30px}
+.body{position:absolute;left:80px;right:80px;top:170px;bottom:170px;z-index:4}
+.kick{font:600 24px 'IBM Plex Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
+.h1{font-family:'Fraunces',serif;font-weight:800;letter-spacing:-.025em;line-height:1.02;color:var(--ink)}
+.h2{font-family:'Fraunces',serif;font-weight:600;letter-spacing:-.02em;line-height:1.08;color:var(--ink)}
+.num{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:-.04em;line-height:.92}
+.sub{font:500 34px/1.35 'Inter';color:var(--muted)}
+.hl{background:linear-gradient(180deg,transparent 58%,var(--hlc) 58%);padding:0 6px}
+.src{position:absolute;left:0;right:0;bottom:-6px;font:500 19px/1.35 'IBM Plex Mono';color:var(--muted)}
+.chip{display:inline-flex;align-items:center;justify-content:center;background:#fff;border-radius:22px;padding:18px 26px;box-shadow:0 14px 34px rgba(0,0,0,.16)}
+.chip img{display:block;max-height:76px;max-width:260px}
+.card{border-radius:30px;padding:34px 38px;background:var(--card);box-shadow:0 18px 40px rgba(0,0,0,var(--shadow,.10))}
+.pill{display:inline-block;font:700 24px 'Space Grotesk';padding:8px 18px;border-radius:999px}
+.up{color:var(--up)} .dn{color:var(--dn)}
+/* ----- themes: bg, ink, muted, card, 4 accents (a..a4) and text-on-accent ----- */
+.t-saffron{--bg:#FBF4E6;--ink:#1D1A16;--muted:#6B5F50;--card:#FFFFFF;--a:#E8711A;--a2:#0F766E;--a3:#C2410C;--a4:#7C3AED;--on-a:#fff;--hlc:#FDD9A8;--up:#0F766E;--dn:#C2410C}
+.t-terminal{--bg:#0B0F14;--ink:#F4F4F0;--muted:#9AA4AF;--card:#151B23;--a:#FFB000;--a2:#22D3EE;--a3:#F472B6;--a4:#A3E635;--on-a:#0B0F14;--hlc:#5c4100;--up:#A3E635;--dn:#F87171;--shadow:.4;--grain:.25}
+.t-newsprint{--bg:#F3EFE6;--ink:#111111;--muted:#5E5A53;--card:#FFFFFF;--a:#D62828;--a2:#003049;--a3:#F77F00;--a4:#2A9D8F;--on-a:#fff;--hlc:#FCBF49;--up:#2A9D8F;--dn:#D62828}
+.t-emerald{--bg:#062C27;--ink:#F1F7F4;--muted:#9BC0B3;--card:#0C3B34;--a:#F5C451;--a2:#6EE7B7;--a3:#FB7185;--a4:#93C5FD;--on-a:#062C27;--hlc:#7a5b10;--up:#6EE7B7;--dn:#FB7185;--shadow:.35;--grain:.25}
+.t-sunset{--bg:linear-gradient(160deg,#2E1065 0%,#86198F 52%,#EA580C 100%);--ink:#FFFFFF;--muted:#F5D0FE;--card:rgba(255,255,255,.12);--a:#FDE047;--a2:#22D3EE;--a3:#FB923C;--a4:#A7F3D0;--on-a:#2E1065;--hlc:#a21caf;--up:#A7F3D0;--dn:#FECACA;--shadow:.25;--grain:.2}
+.t-lilac{--bg:#F5F3FF;--ink:#14112B;--muted:#5B5675;--card:#FFFFFF;--a:#7C3AED;--a2:#059669;--a3:#EA580C;--a4:#DB2777;--on-a:#fff;--hlc:#DDD6FE;--up:#059669;--dn:#DC2626}
+.t-ocean{--bg:linear-gradient(170deg,#0E7490 0%,#0C4A6E 60%,#082F49 100%);--ink:#FFFFFF;--muted:#BAE6FD;--card:rgba(255,255,255,.10);--a:#FF7F50;--a2:#FDE68A;--a3:#5EEAD4;--a4:#F9A8D4;--on-a:#082F49;--hlc:#0e7490;--up:#5EEAD4;--dn:#FDA4AF;--shadow:.3;--grain:.2}
+.t-pop{--bg:#FFFFFF;--ink:#0A0A0A;--muted:#55555C;--card:#F4F4F5;--a:#3A86FF;--a2:#FF006E;--a3:#06D6A0;--a4:#FFBE0B;--on-a:#fff;--hlc:#FFE58F;--up:#06A77D;--dn:#E5004F;--shadow:.06}
+/* per-slide accent rotation */
+.s1{--a:var(--a1x,var(--a))}
+</style></head>
+<body><div id="deck"></div>
+<script>
+const P = window.POST || {slides:[]};
+const TH = P.theme || 'saffron';
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const em = s => esc(s).replace(/\*(.+?)\*/g, '<span class="hl">$1</span>').replace(/\n/g,'<br>');
+const N = P.slides.length;
+// rotate accents per slide so each slide has its own lead colour
+const ACC = ['--a','--a2','--a3','--a4'];
+function fmt(v, dec){ if (typeof v !== 'number') return esc(v); return v.toLocaleString('en-IN',{minimumFractionDigits:dec??0,maximumFractionDigits:dec??(Math.abs(v)<10?1:0)}); }
+function deco(i, type){ // one big geometric shape per slide, position varies
+  const shapes = [
+    `<div class="deco" style="right:-220px;top:-200px;width:640px;height:640px;border-radius:50%;background:var(--a);opacity:.14"></div>`,
+    `<div class="deco" style="left:-160px;bottom:-260px;width:720px;height:720px;border-radius:50%;border:60px solid var(--a2);opacity:.16"></div>`,
+    `<div class="deco" style="right:-120px;bottom:180px;width:420px;height:420px;transform:rotate(18deg);border-radius:60px;background:var(--a3);opacity:.12"></div>`,
+    `<div class="deco" style="left:0;right:0;top:0;height:14px;background:linear-gradient(90deg,var(--a),var(--a2),var(--a3),var(--a4))"></div>`];
+  return shapes[i % shapes.length] + (i % 4 !== 3 ? shapes[3] : '');
+}
+function chrome(i, inner, opts={}){
+  const last = i === N - 1; const t=P.slides[i].type; const photoSlide=(t==='cover'&&P.slides[i].photo!==false&&!P.slides[i].image)||t==='end';
+  return `<section class="slide t-${TH}" ${opts.dark?'style="--ink:#fff;--muted:rgba(255,255,255,.75)"':''}>${deco(i)}<div class="tex"></div>
+    <div class="top"><div style="display:flex;align-items:center"><span class="tag">${esc(P.label||'')}</span>${P.date?`<span class="date">${esc(P.date)}</span>`:''}</div>
+      <span class="count">${String(i+1).padStart(2,'0')} / ${String(N).padStart(2,'0')}</span></div>
+    <div class="body">${inner}</div>
+    ${opts.noFoot?'':`<div class="foot"><div class="sig"><div class="av" style="background-image:url('${P.avatar}')"></div><div><b>CA Deep Dalal</b><span>Chartered Accountant · Fund Manager</span></div></div>
+      ${photoSlide?'':(last?'<div class="swipe">Save · Share</div>':'<div class="swipe">Swipe <i>→</i></div>')}</div>`}
+  </section>`;
+}
+const logos = (arr, size) => (arr||[]).length ? `<div style="display:flex;gap:18px;flex-wrap:wrap">${arr.map(l=>`<div class="chip"><img src="${l}" style="max-height:${size||76}px"></div>`).join('')}</div>` : '';
+const src = s => s.source ? `<div class="src">Source: ${esc(s.source)}</div>` : '';
+
+const R = {
+  cover(s,i){ if (s.image) return chrome(i, `
+    <div style="position:absolute;left:-80px;right:-80px;top:-170px;height:690px;overflow:hidden;z-index:0">
+      <img src="${s.image}" style="width:100%;height:100%;object-fit:cover;object-position:${s.focus||'50% 50%'}">
+      <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,0) 35%,rgba(0,0,0,0) 70%,var(--bgsolid,rgba(0,0,0,.25)))"></div>
+      <div style="position:absolute;right:90px;bottom:16px;font:500 16px 'IBM Plex Mono';color:rgba(255,255,255,.8)">${esc(s.credit||'')}</div></div>
+    <div style="position:absolute;left:0;right:0;top:470px;z-index:2">
+      ${logos(s.logos)}
+      ${s.big?`<div class="num" style="font-size:${s.bigSize||(String(s.big).length>8?130:170)}px;color:var(--a);margin-top:26px">${esc(s.big)}</div>
+        <div style="font:600 28px 'IBM Plex Mono';letter-spacing:.06em;color:var(--muted);margin-top:10px">${esc(s.big_label||'')}</div>`:''}
+      <div class="h1" style="font-size:${s.size||(String(s.title).length>40?66:78)}px;margin-top:28px">${em(s.title)}</div>
+      ${s.sub?`<div class="sub" style="margin-top:20px">${em(s.sub)}</div>`:''}
+    </div>`);
+    return chrome(i, `
+    <div style="position:absolute;right:-150px;bottom:-60px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle at 40% 35%,var(--a2),color-mix(in srgb,var(--a2) 55%,var(--bg)));opacity:.9;z-index:0"></div>
+    <img src="${P.cutout}" style="position:absolute;right:-90px;bottom:-170px;width:${s.photo===false?0:470}px;z-index:1;filter:drop-shadow(0 20px 40px rgba(0,0,0,.25))">
+    <div style="position:relative;z-index:2">
+      ${logos(s.logos)}
+      ${s.big?`<div class="num" style="font-size:${s.bigSize||(String(s.big).length>8?150:200)}px;color:var(--a);margin-top:${s.logos?40:30}px">${esc(s.big)}</div>
+        <div style="font:600 30px 'IBM Plex Mono';letter-spacing:.06em;color:var(--muted);margin-top:14px;max-width:620px">${esc(s.big_label||'')}</div>`:''}
+      <div class="h1" style="font-size:${s.size||(String(s.title).length>40?74:88)}px;margin-top:${s.big?44:60}px;max-width:${s.photo===false?920:640}px">${em(s.title)}</div>
+      ${s.sub?`<div class="sub" style="margin-top:28px;max-width:600px">${em(s.sub)}</div>`:''}
+    </div>`); },
+
+  stat(s,i){ return chrome(i, `
+    <div class="kick">${esc(s.kicker||'')}</div>
+    <div class="num" style="font-size:${s.size||(String(s.value).length>7?190:260)}px;color:var(--a);margin-top:60px">${esc(s.value)}</div>
+    <div class="h2" style="font-size:62px;margin-top:40px;max-width:900px">${em(s.label)}</div>
+    ${s.note?`<div class="card" style="margin-top:56px;font:500 32px/1.4 'Inter';border-left:12px solid var(--a2)">${em(s.note)}</div>`:''}
+    ${src(s)}`); },
+
+  chart(s,i){ const c=s.chart, vals=c.values, labels=c.labels, n=vals.length; const W=920, H=560, top=40;
+    const mx=Math.max(...vals.map(Math.abs))*1.15||1, hi=c.highlight ?? vals.indexOf(Math.max(...vals));
+    const cols=['var(--a)','var(--a2)','var(--a3)','var(--a4)'];
+    let svg='';
+    if (c.type==='line'){ const xs=k=>40+k*(W-80)/(n-1), mn=Math.min(...vals), rng=(Math.max(...vals)-mn)||1, ys=v=>top+H-40-(v-mn)/rng*(H-120);
+      const pts=vals.map((v,k)=>`${xs(k)},${ys(v)}`).join(' ');
+      svg=`<polygon points="${xs(0)},${top+H-40} ${pts} ${xs(n-1)},${top+H-40}" fill="var(--a)" opacity=".14"/>
+        <polyline points="${pts}" fill="none" stroke="var(--a)" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+        ${vals.map((v,k)=>`<circle cx="${xs(k)}" cy="${ys(v)}" r="${k===n-1||k===hi?14:7}" fill="${k===n-1||k===hi?'var(--a2)':'var(--a)'}" stroke="var(--bg)" stroke-width="4"/>`).join('')}
+        ${vals.map((v,k)=>(k===0||k===n-1||k===hi)?`<text x="${xs(k)}" y="${ys(v)-30}" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="40" fill="currentColor">${fmt(v,c.decimals)}${esc(c.unit||'')}</text>`:'').join('')}
+        ${labels.map((l,k)=>(n<=7||k%2===0||k===n-1)?`<text x="${xs(k)}" y="${top+H+4}" text-anchor="middle" font-family="IBM Plex Mono" font-size="24" fill="currentColor" opacity=".7">${esc(l)}</text>`:'').join('')}`;
+    } else { const bw=Math.min(150,(W-40)/n*.66), gap=(W-40)/n, base=top+H-40;
+      svg=vals.map((v,k)=>{ const h=Math.abs(v)/mx*(H-120), x=20+k*gap+(gap-bw)/2, col=k===hi?cols[0]:cols[1+(k%3)];
+        return `<rect x="${x}" y="${base-h}" width="${bw}" height="${h}" rx="18" fill="${col}" opacity="${k===hi?1:.55}"/>
+          <text x="${x+bw/2}" y="${base-h-22}" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="${n>5?34:42}" fill="currentColor">${fmt(v,c.decimals)}${esc(c.unit||'')}</text>
+          <text x="${x+bw/2}" y="${base+44}" text-anchor="middle" font-family="IBM Plex Mono" font-size="${n>5?21:25}" fill="currentColor" opacity=".75">${esc(labels[k])}</text>`; }).join('')
+        + `<line x1="10" x2="${W-10}" y1="${base}" y2="${base}" stroke="currentColor" stroke-opacity=".35" stroke-width="3"/>`; }
+    return chrome(i, `
+    <div class="kick">${esc(s.kicker||'')}</div>
+    <div class="h2" style="font-size:${s.size||66}px;margin-top:18px">${em(s.title)}</div>
+    <svg width="${W}" height="${H+60}" viewBox="0 0 ${W} ${H+60}" style="margin-top:40px;color:var(--ink);overflow:visible">${svg}</svg>
+    ${s.note?`<div class="sub" style="margin-top:10px;font-size:32px">${em(s.note)}</div>`:''}
+    ${src({source:c.source||s.source})}`); },
+
+  compare(s,i){ const side=(x,k)=>`<div class="card" style="flex:1;text-align:center;border-top:14px solid ${k?'var(--a2)':'var(--a)'};padding:44px 24px">
+      ${x.logo?`<div class="chip" style="box-shadow:none;border:2px solid rgba(0,0,0,.08)"><img src="${x.logo}" style="max-height:64px;max-width:220px"></div>`:''}
+      <div style="font:600 30px 'IBM Plex Mono';letter-spacing:.06em;color:var(--muted);margin-top:${x.logo?26:0}px;text-transform:uppercase">${esc(x.label)}</div>
+      <div class="num" style="font-size:${s.valSize||(Math.max(String(s.a.value).length,String(s.b.value).length)>7?96:124)}px;color:${k?'var(--a2)':'var(--a)'};margin-top:22px;white-space:nowrap">${esc(x.value)}</div>
+      ${x.sub?`<div style="font:500 26px 'Inter';color:var(--muted);margin-top:14px">${esc(x.sub)}</div>`:''}</div>`;
+    return chrome(i, `
+    <div class="kick">${esc(s.kicker||'')}</div>
+    <div class="h2" style="font-size:${s.size||68}px;margin-top:18px">${em(s.title)}</div>
+    <div style="display:flex;gap:28px;margin-top:64px;align-items:stretch">${side(s.a,0)}<div style="align-self:center;font:800 44px 'Fraunces';color:var(--a3)">vs</div>${side(s.b,1)}</div>
+    ${s.note?`<div class="h2" style="font-size:44px;margin-top:60px">${em(s.note)}</div>`:''}
+    ${src(s)}`); },
+
+  points(s,i){ const cols=['var(--a)','var(--a2)','var(--a3)','var(--a4)']; return chrome(i, `
+    <div class="kick">${esc(s.kicker||'')}</div>
+    <div class="h2" style="font-size:${s.size||70}px;margin-top:18px">${em(s.title)}</div>
+    <div style="margin-top:56px;display:flex;flex-direction:column;gap:26px">${s.items.map((it,k)=>`
+      <div class="card" style="display:flex;align-items:center;gap:30px;padding:30px 34px">
+        <div class="num" style="flex:none;width:92px;height:92px;border-radius:26px;background:${cols[k%4]};color:var(--on-a);font-size:48px;display:flex;align-items:center;justify-content:center">${k+1}</div>
+        <div style="font:600 38px/1.25 'Inter'">${em(it)}</div></div>`).join('')}</div>
+    ${src(s)}`); },
+
+  // fundamentals scorecard: {"title","rows":[{"metric","value","prev"?,"change"?,"good"?:true|false}],"period","note","source","logo"}
+  scorecard(s,i){ return chrome(i, `
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:24px">
+      <div><div class="kick">${esc(s.kicker||'Fundamentals')}</div><div class="h2" style="font-size:${s.size||62}px;margin-top:14px">${em(s.title)}</div></div>
+      ${s.logo?`<div class="chip" style="flex:none"><img src="${s.logo}" style="max-height:70px;max-width:220px"></div>`:''}</div>
+    ${s.period?`<div style="font:600 24px 'IBM Plex Mono';color:var(--muted);margin-top:22px">${esc(s.period)}</div>`:''}
+    <div class="card" style="margin-top:30px;padding:10px 38px">${s.rows.map((r,k)=>`
+      <div style="display:flex;align-items:center;gap:20px;padding:26px 0;${k?'border-top:2px dashed rgba(127,127,127,.28)':''}">
+        <div style="flex:1;font:600 32px 'Inter'">${esc(r.metric)}</div>
+        ${r.prev!=null?`<div style="font:500 26px 'IBM Plex Mono';color:var(--muted)">${esc(r.prev)} →</div>`:''}
+        <div class="num" style="font-size:52px;min-width:190px;text-align:right">${esc(r.value)}</div>
+        ${r.change!=null?`<div class="pill" style="min-width:150px;text-align:center;background:${r.good===false?'color-mix(in srgb,var(--dn) 18%,transparent)':'color-mix(in srgb,var(--up) 18%,transparent)'};color:${r.good===false?'var(--dn)':'var(--up)'}">${esc(r.change)}</div>`:''}
+      </div>`).join('')}</div>
+    ${s.note?`<div class="h2" style="font-size:40px;margin-top:40px">${em(s.note)}</div>`:''}
+    ${src(s)}`); },
+
+  // timeline for case studies: {"title","events":[{"date","text"}]}
+  timeline(s,i){ const cols=['var(--a)','var(--a2)','var(--a3)','var(--a4)']; return chrome(i, `
+    <div class="kick">${esc(s.kicker||'How it unfolded')}</div>
+    <div class="h2" style="font-size:${s.size||66}px;margin-top:18px">${em(s.title)}</div>
+    <div style="position:relative;margin-top:56px;padding-left:70px">
+      <div style="position:absolute;left:22px;top:10px;bottom:10px;width:6px;border-radius:3px;background:linear-gradient(var(--a),var(--a2),var(--a3))"></div>
+      ${s.events.map((e,k)=>`<div style="position:relative;margin-bottom:40px">
+        <div style="position:absolute;left:-64px;top:4px;width:38px;height:38px;border-radius:50%;background:${cols[k%4]};box-shadow:0 0 0 8px var(--bgsolid,transparent)"></div>
+        <div style="font:600 24px 'IBM Plex Mono';letter-spacing:.08em;color:${cols[k%4]};text-transform:uppercase">${esc(e.date)}</div>
+        <div style="font:600 36px/1.3 'Inter';margin-top:8px">${em(e.text)}</div></div>`).join('')}</div>
+    ${src(s)}`); },
+
+  // lesson / case-study panel: {"title","what","why","lesson"}
+  lesson(s,i){ const box=(lbl,txt,col)=>`<div class="card" style="border-left:14px solid ${col}">
+      <div style="font:600 24px 'IBM Plex Mono';letter-spacing:.14em;color:${col};text-transform:uppercase">${lbl}</div>
+      <div style="font:600 36px/1.3 'Inter';margin-top:12px">${em(txt)}</div></div>`;
+    return chrome(i, `
+    <div class="kick">${esc(s.kicker||'Case study')}</div>
+    <div class="h2" style="font-size:${s.size||66}px;margin-top:18px">${em(s.title)}</div>
+    <div style="display:flex;flex-direction:column;gap:26px;margin-top:50px">
+      ${box('What happened',s.what,'var(--a)')}${box('Why it matters',s.why,'var(--a2)')}${box('The lesson',s.lesson,'var(--a3)')}</div>
+    ${src(s)}`); },
+
+  // donut for shares/mix: {"title","parts":[{"label","value"}],"unit","center","source"}
+  donut(s,i){ const cols=['var(--a)','var(--a2)','var(--a3)','var(--a4)','var(--muted)']; const tot=s.parts.reduce((a,p)=>a+p.value,0); let acc=0; const R=210, C=2*Math.PI*R;
+    const arcs=s.parts.map((p,k)=>{ const len=p.value/tot*C, o=acc; acc+=len; return `<circle r="${R}" cx="260" cy="260" fill="none" stroke="${cols[k%5]}" stroke-width="86" stroke-dasharray="${len-4} ${C-len+4}" stroke-dashoffset="${-o}" transform="rotate(-90 260 260)"/>`; }).join('');
+    return chrome(i, `
+    <div class="kick">${esc(s.kicker||'')}</div>
+    <div class="h2" style="font-size:${s.size||64}px;margin-top:18px">${em(s.title)}</div>
+    <div style="display:flex;align-items:center;gap:40px;margin-top:50px">
+      <svg width="520" height="520" viewBox="0 0 520 520" style="flex:none">${arcs}<text x="260" y="270" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="64" fill="var(--ink)">${esc(s.center||'')}</text></svg>
+      <div style="display:flex;flex-direction:column;gap:24px">${s.parts.map((p,k)=>`<div style="display:flex;align-items:center;gap:16px"><span style="width:30px;height:30px;border-radius:8px;background:${cols[k%5]};flex:none"></span>
+        <div><div class="num" style="font-size:44px">${fmt(p.value,s.decimals)}${esc(s.unit||'')}</div><div style="font:500 26px 'Inter';color:var(--muted)">${esc(p.label)}</div></div></div>`).join('')}</div></div>
+    ${s.note?`<div class="h2" style="font-size:40px;margin-top:30px">${em(s.note)}</div>`:''}
+    ${src(s)}`); },
+
+  // visual: a real, freely licensed photo that shows the subject (gold bars, silver jewellery, a refinery, the
+  // company's plant, the exchange). {"image","credit","kicker","title","sub","focus"?,"logos"?}
+  visual(s,i){ return chrome(i, `
+    <div style="position:absolute;left:-80px;right:-80px;top:-170px;bottom:-170px;z-index:0;overflow:hidden">
+      <img src="${s.image}" style="width:100%;height:100%;object-fit:cover;object-position:${s.focus||'50% 50%'}">
+      <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.05) 30%,rgba(0,0,0,.15) 50%,rgba(0,0,0,.86) 78%,rgba(0,0,0,.94) 100%)"></div></div>
+    <div style="position:absolute;left:0;right:0;bottom:70px;z-index:2;color:#fff">
+      ${logos(s.logos,60)}
+      ${s.kicker?`<div style="margin-top:24px"><span class="tag">${esc(s.kicker)}</span></div>`:''}
+      <div class="h1" style="color:#fff;font-size:${s.size||76}px;margin-top:16px">${em(s.title)}</div>
+      ${s.sub?`<div class="sub" style="color:rgba(255,255,255,.88);margin-top:22px">${em(s.sub)}</div>`:''}
+    </div>
+    <div style="position:absolute;left:0;right:0;bottom:0;z-index:2;font:500 17px 'IBM Plex Mono';color:rgba(255,255,255,.7)">${esc(s.credit||'')}</div>`, {dark:true}); },
+
+  end(s,i){ return chrome(i, `
+    <div style="position:absolute;right:-130px;bottom:-60px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle at 40% 35%,var(--a),color-mix(in srgb,var(--a) 55%,var(--bg)));opacity:.9;z-index:0"></div>
+    <img src="${P.cutout}" style="position:absolute;right:-60px;bottom:-170px;width:400px;z-index:1;opacity:.98">
+    <div style="position:relative;z-index:2;max-width:640px">
+      <div class="kick">${esc(s.kicker||'The takeaway')}</div>
+      <div class="h1" style="font-size:${s.size||(String(s.title).length>70?64:76)}px;margin-top:26px">${em(s.title)}</div>
+      ${s.sub?`<div class="sub" style="margin-top:34px">${em(s.sub)}</div>`:''}
+      ${s.question?`<div class="card" style="margin-top:44px;font:600 32px/1.35 'Inter';border-left:12px solid var(--a2)">${em(s.question)}</div>`:''}
+      <div style="font:500 20px/1.4 'IBM Plex Mono';color:var(--muted);margin-top:44px">Views are personal and for education only. Not investment advice.</div>
+    </div>`); }
+};
+const deck=document.getElementById('deck');
+deck.innerHTML = P.slides.map((s,i)=>(R[s.type]||R.points)(s,i)).join('');
+// resolve the rotation: copy theme accents into *-base vars on each slide, then apply the per-slide order
+document.querySelectorAll('.slide').forEach((el,i)=>{ const cs=getComputedStyle(el);
+  const base=ACC.map(v=>cs.getPropertyValue(v).trim()); const k=i%4; if(!k) return;
+  const order=[base[k],...base.filter((_,j)=>j!==k)]; ACC.forEach((v,j)=>el.style.setProperty(v,order[j])); });
+window.READY = true;
+</script></body></html>

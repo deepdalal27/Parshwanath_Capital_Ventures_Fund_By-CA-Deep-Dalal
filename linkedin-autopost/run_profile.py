@@ -23,7 +23,7 @@ CONFIG = os.path.join(HERE, "config_profile.json")
 HISTORY = os.path.join(HERE, "data", "history_profile.json")
 OUT = os.path.join(HERE, "out")
 KEYS = ["format", "label", "headline", "slides", "caption", "hashtags", "alt_text", "sources"]
-SLIDE_TYPES = {"cover", "stat", "chart", "compare", "points", "end"}
+SLIDE_TYPES = {"cover", "stat", "chart", "compare", "points", "end", "scorecard", "timeline", "lesson", "donut", "visual"}
 
 
 def load(path, default=None):
@@ -45,6 +45,14 @@ def next_format(cfg, history):
         return cfg["formats"][0]
     i = (ids.index(used[-1]) + 1) % len(ids)
     return cfg["formats"][i]
+
+
+def next_theme(cfg, history):
+    """First theme in the list that was not used by either of the last 2 posts (themes rotate)."""
+    recent = [p.get("theme") for p in history["posts"][-2:]]
+    used = [p.get("theme") for p in history["posts"]]
+    free = [t for t in cfg["themes"] if t not in recent]
+    return min(free, key=lambda t: (used.count(t), cfg["themes"].index(t)))
 
 
 def caption_and_tags(post, cfg):
@@ -94,7 +102,8 @@ def main():
         print(json.dumps({
             "date": today, "weekday": now.strftime("%A"),
             "post_today": is_post_day(cfg, now.date()), "already_posted_today": posted_today,
-            "format": fmt, "post_time": cfg["post_time"],
+            "format": fmt, "theme": next_theme(cfg, history), "post_time": cfg["post_time"],
+            "recent_themes": [p.get("theme") for p in history["posts"][-2:]],
             "recent_headlines_do_not_repeat": [p["headline"] for p in history["posts"] if p["date"] >= cutoff][-20:],
         }, indent=2, ensure_ascii=False))
         return
@@ -119,6 +128,10 @@ def main():
 
     from autopost.render_profile import render_post
     os.makedirs(OUT, exist_ok=True)
+    post.setdefault("theme", next_theme(cfg, history))
+    post.setdefault("date", now.strftime("%-d %b %Y"))
+    if post["theme"] not in cfg["themes"]:
+        sys.exit(f"Unknown theme {post['theme']!r}; use one of {cfg['themes']}")
     cover, pdf, pngs = render_post(post, cfg, os.path.join(OUT, f"profile-{today}"),
                                    os.path.join(HERE, cfg["presenter"]["photo"]))
     caption, tags = caption_and_tags(post, cfg)
@@ -152,7 +165,7 @@ def main():
     print(f"Posted: {urn}  https://www.linkedin.com/feed/update/{urn}/")
 
     history["posts"].append({"date": today, "format": post["format"], "urn": urn, "headline": post["headline"],
-                             "type": kind, "slides": len(post["slides"]),
+                             "type": kind, "slides": len(post["slides"]), "theme": post["theme"],
                              "sources": post.get("sources", [])})
     os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
     with open(HISTORY, "w", encoding="utf-8") as f:
