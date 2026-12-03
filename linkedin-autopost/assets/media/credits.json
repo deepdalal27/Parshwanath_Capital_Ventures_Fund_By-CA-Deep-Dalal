@@ -1,0 +1,30 @@
+{
+ "zee": {
+  "file": "assets/media/zee.png",
+  "title": "File:Zee entertainment enterprises logo.svg",
+  "licence": "Public domain",
+  "artist": "Zee Entertainment Enterprises",
+  "url": "https://commons.wikimedia.org/wiki/File:Zee_entertainment_enterprises_logo.svg"
+ },
+ "bse": {
+  "file": "assets/media/bse.png",
+  "title": "File:Bombay Stock Exchange logo.svg",
+  "licence": "Public domain",
+  "artist": "DANISH AHMED KM=Bombay Stock Exchange",
+  "url": "https://commons.wikimedia.org/wiki/File:Bombay_Stock_Exchange_logo.svg"
+ },
+ "bse_building": {
+  "file": "assets/media/bse_building.jpg",
+  "title": "File:BSE - Bombay Stock Exchange Building.jpg",
+  "licence": "CC BY 2.0",
+  "artist": "Niyantha Shekhar",
+  "url": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg"
+ },
+ "gold_bars": {
+  "file": "assets/media/gold_bars.jpg",
+  "title": "File:Gold bullion bars.jpg",
+  "licence": "CC0",
+  "artist": "Stevebidmead",
+  "url": "https://commons.wikimedia.org/wiki/File:Gold_bullion_bars.jpg"
+ }
+}

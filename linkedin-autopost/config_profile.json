@@ -1,5 +1,5 @@
 {
-  "_comment": "CA Deep Dalal's personal LinkedIn profile. Posts on odd dates (Instagram @findeependence posts on even dates). Rules: PROFILE_RULES.md. Steps: ROUTINE_PROFILE.md.",
+  "_comment": "CA Deep Dalal's personal LinkedIn profile. Posts on odd dates (Instagram @findeependence posts on even dates). Rules: PROFILE_RULES.md. Steps: ROUTINE_PROFILE.md. v2 (3 Dec 2026): current-news formats, HTML carousels in rotating multi-colour themes.",
   "presenter": {
     "photo": "assets/deep-dalal-fund-manager.jpg",
     "name": "CA Deep Dalal",
@@ -11,19 +11,86 @@
   "post_time": "09:10",
   "post_on": "odd_dates",
   "formats": [
-    {"id": "ipo", "label": "IPO Decoded", "brief": "Decode a live, upcoming or recently listed mainboard IPO from its RHP: offer structure (fresh issue vs OFS), objects, promoter holding, cash flows, peer valuation, key risks. Education only, no apply/avoid view."},
-    {"id": "markets", "label": "Market Structure", "brief": "One data-led insight on Indian capital markets from the last 1-2 weeks: flows (FII/DII, SIP, primary market fund-raising), valuations, breadth, regulation. Use a chart when verified data allows."},
-    {"id": "founders", "label": "Founder's Desk", "brief": "Capital markets for company founders and CFOs: IPO readiness, SME vs mainboard listing, pre-IPO rounds, anchor book, QIP, valuation, governance. Practical, drawn from SEBI rules and real recent issues."},
-    {"id": "playbook", "label": "Investor Playbook", "brief": "A clear investing framework for young investors and Gen Z: risk, position sizing, asset allocation, behaviour, compounding, reading a company's numbers. Grounded in data, never hype."},
-    {"id": "regulation", "label": "Regulatory Lens", "brief": "What a recent SEBI, RBI or tax change means for investors, issuers and intermediaries (merchant bankers, brokers, AIFs, PMS). Cite the circular or press release."}
+    {
+      "id": "pulse",
+      "label": "Market Pulse",
+      "brief": "The single biggest Indian stock market story of the last 7 days, told with data: index or sector move, FII/DII flows, IPO/buyback/fund-raising activity, a record or a reversal. What happened, why, and what an investor should read from it."
+    },
+    {
+      "id": "casestudy",
+      "label": "Company Case Study",
+      "brief": "A listed Indian company in the news this week (results, deal, fund-raise, management change, sharp rally or fall, regulatory action without allegations of fraud): what happened, the fundamentals behind it, and 2-3 learnings for investors and founders. Use a timeline or lesson slide."
+    },
+    {
+      "id": "fundamentals",
+      "label": "Fundamentals Decoded",
+      "brief": "One listed Indian company that is popular or in the news now: its latest reported quarter or year as a scorecard (revenue, EBITDA margin, PAT, debt, ROE/ROCE, cash flow, valuation multiple) from its filings, versus the prior period or a peer, and what a careful investor reads from it. No buy/sell view."
+    },
+    {
+      "id": "ipo",
+      "label": "IPO Watch",
+      "brief": "A mainboard IPO open now, opening this week or listed in the last 7 days: size, fresh issue vs OFS, use of money, valuation vs listed peers, subscription by category or listing-day facts. From the RHP and exchange data. No apply/avoid view, no GMP."
+    },
+    {
+      "id": "policy",
+      "label": "Policy & Regulation",
+      "brief": "A SEBI, RBI, tax or Budget change announced in the last 7-10 days: what changed, who it affects (investors, issuers, merchant bankers, brokers, AIF/PMS), with the circular or press release cited."
+    },
+    {
+      "id": "global",
+      "label": "Global → India",
+      "brief": "A world event of the last 7 days (Fed or other central bank, crude oil, US tariffs/trade, dollar, China, global sell-off or rally) and how it transmits to Indian markets: rupee, FPI flows, sectors, companies. Real numbers both sides."
+    }
   ],
   "hashtags": {
-    "ipo": ["IPO", "CapitalMarkets", "IndianStockMarket", "Investing"],
-    "markets": ["CapitalMarkets", "IndianEconomy", "StockMarket", "Investing"],
-    "founders": ["Startups", "Founders", "IPO", "Fundraising", "CapitalMarkets"],
-    "playbook": ["Investing", "PersonalFinance", "WealthCreation", "GenZ"],
-    "regulation": ["SEBI", "CapitalMarkets", "Regulation", "Investing"]
+    "pulse": [
+      "StockMarketIndia",
+      "Investing",
+      "CapitalMarkets",
+      "Nifty"
+    ],
+    "casestudy": [
+      "CaseStudy",
+      "Investing",
+      "Business",
+      "StockMarketIndia"
+    ],
+    "fundamentals": [
+      "Fundamentals",
+      "FinancialAnalysis",
+      "Investing",
+      "StockMarketIndia"
+    ],
+    "ipo": [
+      "IPO",
+      "CapitalMarkets",
+      "IndianStockMarket",
+      "Investing"
+    ],
+    "policy": [
+      "SEBI",
+      "RBI",
+      "Regulation",
+      "CapitalMarkets"
+    ],
+    "global": [
+      "GlobalMarkets",
+      "IndianEconomy",
+      "Investing",
+      "Markets"
+    ]
   },
   "linkedin_api_version": "202608",
-  "history_days_to_avoid_repeats": 120
+  "history_days_to_avoid_repeats": 120,
+  "themes": [
+    "saffron",
+    "terminal",
+    "newsprint",
+    "emerald",
+    "sunset",
+    "lilac",
+    "ocean",
+    "pop"
+  ],
+  "freshness_days": 7
 }

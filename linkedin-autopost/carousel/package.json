@@ -1,0 +1,11 @@
+{
+  "name": "deep-dalal-linkedin-carousel",
+  "private": true,
+  "description": "Fonts for the LinkedIn carousel renderer (render.js uses the pre-installed Playwright)",
+  "dependencies": {
+    "@fontsource/fraunces": "^5.1.0",
+    "@fontsource/inter": "^5.1.0",
+    "@fontsource/space-grotesk": "^5.1.0",
+    "@fontsource/ibm-plex-mono": "^5.1.0"
+  }
+}

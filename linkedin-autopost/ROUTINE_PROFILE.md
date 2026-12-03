@@ -1,79 +1,88 @@
-# Personal LinkedIn post - routine instructions
+# Personal LinkedIn post - routine instructions (v2, 3 Dec 2026)
 
 A scheduled Claude routine reads this file on odd dates at about 08:20 IST and follows it, together with
 `PROFILE_RULES.md`. Instagram @findeependence posts on even dates, so the two never share a day.
+
+**Post history lives in a Claude artifact, not in git** (the routine's git pushes are refused):
+"LinkedIn Post Log" https://claude.ai/artifact/D9X3kURcHfRGcjeqEuKMLY, file `history_profile.json`.
+Do not run `history.sh` and do not commit anything; never open a pull request.
 
 ## 0. Setup and plan
 ```bash
 cd linkedin-autopost
 pip install -q pillow requests
-(apt-get install -y -q fonts-dejavu-core fonts-liberation >/dev/null 2>&1 || true)
-./history.sh pull
+(cd carousel && npm install --silent)            # fonts for the HTML carousel renderer
+```
+Artifact `read` the log URL once, then Artifact `read` with path `history_profile.json` and
+out_dir `<repo>/linkedin-autopost/data` (it lands as data/history_profile.json). Then:
+```bash
 python run_profile.py --plan
 ```
 If `post_today` is false or `already_posted_today` is true, stop and report that in one line.
-The plan gives today's `format` (id, label, brief) and recent headlines that must not be repeated.
+The plan gives today's `format`, the `theme` to use (never the same as the last 2 posts) and recent headlines that
+must not be repeated.
 
-## 1. Research
-Read `PROFILE_RULES.md` first. Pick ONE strong subject for the format's brief from the last 1-2 weeks
-of Indian capital markets news, and research it with web search from primary or established sources.
-Note every figure with its date and source. For a chart, collect one complete set of 3-8 comparable
-figures or 4-12 points over time; otherwise use no chart.
+## 1. Find today's story (cap: ~10 searches, ~4 page fetches)
+Read `PROFILE_RULES.md` first (especially "What to post" and "Visual first"). Then:
+- `python3 tools/fetch_media.py trends IN` and web search for the **last 7 days** of Indian stock market news:
+  biggest index/sector moves, results, deals, fund-raises, buybacks, IPOs open or listing this week, SEBI/RBI moves,
+  global events hitting India. Business Standard and official sources (NSE, BSE, SEBI, RBI, PIB, AMFI, filings) open
+  directly; Economic Times, Financial Express, Mint and Moneycontrol block Claude's crawler, so use them from search
+  results and confirm numbers on a source you can open.
+- Choose the story for the planned format that people are talking about now and that teaches something. If nothing
+  strong fits the format this week, take the next format and say so in the report.
+- Research it like an analyst: collect the numbers with dates and sources, then work out what the articles do not
+  say (per share, % of market cap, vs last year, vs peers, the mechanism, what to watch next). Do the maths in code.
+- Check overlap with Instagram: `curl -sS "https://graph.facebook.com/v23.0/17841472800395651/media?fields=caption,timestamp&limit=10"`
+  (token added by the proxy; skip if it fails) and pick a different subject or angle.
 
-Check overlap with Instagram: fetch the last 10 @findeependence captions with
-`curl -sS "https://graph.facebook.com/v23.0/17841472800395651/media?fields=caption,timestamp&limit=10"`
-(the token is added by the network proxy; skip this check if it fails) and choose a different subject or angle.
+## 2. Visuals
+- Logos: `python3 tools/fetch_media.py search "<company>" logo` -> look at the candidates ->
+  `python3 tools/fetch_media.py file "File:<exact title>" <name>` -> `assets/media/<name>.png`.
+- 1-2 subject photos: `python3 tools/fetch_media.py search "<what the reader should picture>" photo`, compare the
+  candidates, then `file "File:<title>" <name>` (free licences only). Note the credit line it prints.
+- Look at every downloaded image once (right logo, current version, clear, relevant). Never a wrong logo.
 
-## 2. Write `out/profile.json`
-Visual first (see `PROFILE_RULES.md`): a 4-7 slide carousel, or 1 slide when one number or chart says it all.
+## 3. Write `out/profile.json`
 ```json
 {
-  "format": "<format id from the plan>",
-  "label": "<format label from the plan>",
-  "headline": "max 70 chars, the post's title (used as the carousel title on LinkedIn)",
-  "slides": [
-    {"type": "cover", "big": "₹1.2L cr", "big_label": "max 8 words", "title": "max 8 words", "sub": "max 10 words"},
-    {"type": "stat", "value": "56%", "label": "max 8 words", "note": "max 10 words"},
-    {"type": "chart", "title": "max 8 words", "note": "max 10 words",
-     "chart": {"type": "bar", "labels": ["max 12 chars"], "values": [1.2], "unit": "%", "source": "named source"}},
-    {"type": "compare", "title": "max 8 words", "a": {"value": "₹500 cr", "label": "max 6 words"},
-     "b": {"value": "₹1,800 cr", "label": "max 6 words"}, "note": "max 10 words"},
-    {"type": "points", "title": "max 8 words", "items": ["max 6 words", "max 6 words", "max 6 words"]},
-    {"type": "end", "title": "the takeaway in one sentence", "sub": "max 10 words"}
-  ],
+  "format": "<format id from the plan>", "label": "<format label>", "theme": "<theme from the plan>",
+  "headline": "max 70 chars, the carousel title on LinkedIn",
+  "slides": [ 6-8 slides, mixed types from PROFILE_RULES.md: cover, stat, chart, compare, scorecard, donut,
+              timeline, lesson, visual, points, end ],
   "caption": "60-120 words, per PROFILE_RULES.md, no hashtags, no disclaimer",
   "hashtags": ["3-5 words without #"],
   "alt_text": "max 250 chars describing the visuals",
-  "sources": ["source names or URLs"]
+  "sources": ["source names or URLs with dates"]
 }
 ```
-Rules for slides: start with `cover`, end with `end` (carousel); use only verified figures; `big`, `value`
-and chart values come from your notes. Charts: bar for 3-6 comparable figures, line for 5-12 points over
-time, values as plain numbers in label order. Mix slide types so the carousel has rhythm (number, chart,
-comparison, points). A single-slide post uses one `cover` (with `big`) or one `chart` slide.
+Image paths are relative to `linkedin-autopost/` (e.g. `assets/media/zee.png`). Every data slide has `"source"`;
+every photo has `"credit"`. Highlight one key phrase per slide with `*...*`.
 
-## 3. Preview and check
+## 4. Preview and check (cap: 2 preview rounds)
 ```bash
 python run_profile.py --post-file out/profile.json --dry-run
+python3 -c "from PIL import Image;import glob;f=sorted(glob.glob('out/profile-*-0*.png'));im=[Image.open(x).resize((360,450)) for x in f];c=Image.new('RGB',(364*4,454*((len(im)+3)//4)),'#222');[c.paste(m,((i%4)*364,(i//4)*454)) for i,m in enumerate(im)];c.save('out/sheet.png')"
 ```
-Open every `out/profile-<date>-NN.png` and look at it: nothing cut off or overlapping, every number matches
-your notes, each slide is understood in 3 seconds on a phone. Too much text on a slide means split or cut it. Re-read the caption against every hard rule and the "fund-manager grade"
-standard in `PROFILE_RULES.md`. Fix and preview again if anything is off.
+Look at `out/sheet.png` (one image; open a single slide only if something looks wrong): nothing cut off or
+overlapping, every number matches your notes, logos and photos right, each slide understood in 3 seconds.
+Re-read the caption against the hard rules. Fix and preview once more if needed.
 
-## 4. Post
+## 5. Post and record
 ```bash
 LINKEDIN_ACCESS_TOKEN=${LINKEDIN_ACCESS_TOKEN:-proxy-injected} python run_profile.py --post-file out/profile.json
-./history.sh push-profile
 ```
-It uploads the carousel (PDF document) or the single image, waits until 09:10 IST, publishes on the profile
-and records the post. If LinkedIn refuses the carousel, it posts the cover slide as an image instead. The token is
-added by the environment's network proxy for api.linkedin.com and www.linkedin.com; never add or print it.
-Do not open a pull request.
+It uploads the carousel (PDF document) or a single image, waits until 09:10 IST, publishes and appends the post to
+`data/history_profile.json`. Then publish the log: Artifact publish with url = the log URL, file_path = the saved
+log page (Artifact `read` of the URL saves it; if not, `read` path "index.html" into data/), and
+`files` = {"history_profile.json": "<repo>/linkedin-autopost/data/history_profile.json"}. On a conflict, merge the
+newer entries and publish once more. The token is added by the environment's network proxy for api.linkedin.com and
+www.linkedin.com; never add or print it.
 
 If `LINKEDIN_PERSON_ID` is missing, or LinkedIn refuses (401/403, "no rule allows host", expired token),
-do not retry repeatedly: send the image (SendUserFile) and the full caption so it can be posted by hand,
+do not retry repeatedly: send the slides (SendUserFile) and the full caption so it can be posted by hand,
 and say exactly what is missing.
 
-## 5. Report
-End with the format, headline, sources, and a last line that is either
+## 6. Report
+End with the format, theme, headline, sources, and a last line that is either
 "Posted on LinkedIn (profile): <headline> <link>" or "LinkedIn profile post ready but NOT posted: <reason>".
