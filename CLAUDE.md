@@ -16,6 +16,10 @@ chat, without Deep repeating them. Set 3-5 Dec 2026.
   the subject (plants, offices, stores, products, BSE/NSE, RBI, gold bars for gold, silver for silver, refinery for
   crude), chosen thoughtfully from several candidates and credited. No AI images, no news-agency photos.
 - Education only: no tips, targets or predictions; no PCVF/AIF mention on these pages.
+- **IPO Decoded reels (approved 5 Dec 2026, automatic, no approval needed):** every mainboard and SME IPO gets a 60-90 s
+  reel the day before it opens (company, logo, business, fundamentals, sector, moat, SWOT, valuation context, SEBI
+  general disclaimer, Deep's English cloned voice). Never the IPO Desk's call or fair values. Kit `IPO_ROUTINE.md`,
+  `scripts/ipo_reel.txt` + `scripts/ipo_build.sh`; two daily scheduled tasks (10:41 and 15:37 IST).
 
 Where the detail lives:
 - Instagram: Claude artifact "FinDeependence Studio" https://claude.ai/artifact/6m26Vv2ykoS6irWvrR2ocm
