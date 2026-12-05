@@ -1,0 +1,136 @@
+{
+  "slug": "milestone-gears-ltd",
+  "company": "Milestone Gears Limited",
+  "platform": "Mainboard",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-12-01",
+  "doc_date": "2026-12-01",
+  "doc_url": "https://nsearchives.nseindia.com/content/ipo/RHP_MILEGEARS.zip",
+  "sector": "Precision transmission components (bull gears, transmission gears and shafts, rear axles, internal ring gears) for tractors, construction equipment, EVs and heavy industry (Parwanoo, Himachal Pradesh)",
+  "brlm": "JM Financial; Axis Capital; Motilal Oswal Investment Advisors",
+  "issue_size_cr": 975.0,
+  "price_band": "Rs 211-222",
+  "open_date": "2026-12-08",
+  "close_date": "2026-12-10",
+  "allotment_date": "2026-12-11",
+  "listing_date": "2026-12-15",
+  "lot_size": 67,
+  "exchange": "NSE, BSE",
+  "depth": "Full",
+  "exit_route": "2-3 year hold (assumed)",
+  "status": "analysed",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 33.51,
+    "pat_basis": "restated standalone",
+    "eps_basic": 3.72,
+    "eps_diluted": 3.72,
+    "industry_pe": {
+      "high": 198.16,
+      "low": 48.34,
+      "avg": 95.13
+    },
+    "source": "RHP pp. 143-145 (Basis for Offer Price); PAT p. 84",
+    "note": "EPS is on 9.0 crore shares after the 1:5 split and 5:1 bonus (Sep-2025). Industry P/E is the RHP's five listed peers (Bharat Forge, Sona BLW, Happy Forgings, Ramkrishna Forgings, Shanthi Gears) at the NSE close of 30-Nov-2026. Band as announced by the company and reported (BusinessToday, IPO Guru); the RHP prints [●].",
+    "pe_floor_basic": 56.72,
+    "pe_cap_basic": 59.68,
+    "pe_floor_diluted": 56.72,
+    "pe_cap_diluted": 59.68,
+    "floor": 211.0,
+    "cap": 222.0
+  },
+  "call": "Neutral",
+  "headline": "A Punjab-Himachal maker of tractor and EV transmission gears growing fast (FY26 revenue Rs 728 cr, +37%; operating EBITDA margin 18.3%), priced at 120x adjusted FY26 earnings on post-issue shares (company's own P/E 59.7x on pre-issue shares), with net debt of 3.2x net worth before the issue repays Rs 375 cr; fair value Rs 159 (Neutral), 28.6% below the cap.",
+  "red_flags": [
+    "Revenue Rs 533.3 / 530.2 / 728.1 cr FY24-26 (-0.6%, +37.3%); Q1 FY27 Rs 229.1 cr (+36.4%); EV components 4.1% to 19.9% of sales (pp. 84, 146)",
+    "Operating EBITDA margin 12.7% / 15.0% / 18.3% FY24-26 and 21.0% in Q1 FY27, helped from FY25 by capitalising development cost (Rs 35.5 cr FY25, Rs 18.8 cr FY26) (pp. 146, 354)",
+    "Adjusted FY26 PAT Rs 23.3 cr vs reported Rs 33.5 cr (-31%); FY25 includes a Rs 13.5 cr gain on asset sale, 51% of PBT (pp. 84-85)",
+    "Net debt about Rs 508 cr incl. leases at Mar-26 (3.2x net worth); issue repays Rs 375 cr, saving about Rs 21 cr a year after tax (p. 122)",
+    "Top 10 customers 92.4% of revenue (M&M 27.5%); tractors 74% of FY26 sales; one supplier 52.5-56.8% of purchases",
+    "Cumulative CFO Rs 150.7 cr vs PAT Rs 62.3 cr FY24-26 (242%), but working capital 37% of revenue and a 205-day cash cycle (pp. 85, 146)"
+  ],
+  "swot": {
+    "strengths": [
+      "30-43% share in tractor bull gears, ring gears and rockshafts (1Lattice, commissioned)",
+      "Revenue +37.3% in FY26 and +36.4% in Q1 FY27 (p. 84)",
+      "CFO 242% of PAT over FY24-26 (p. 85)",
+      "No auditor qualifications"
+    ],
+    "weaknesses": [
+      "Top 10 customers 92.4% of revenue; tractors 74% of sales",
+      "Net debt Rs 508 cr incl. leases, 3.2x net worth at Mar-26",
+      "Working capital 37% of revenue; 205-day cash cycle (p. 146)",
+      "Profit lifted by capitalised development cost; adjusted FY26 PAT Rs 23.3 cr (pp. 340, 354)"
+    ],
+    "opportunities": [
+      "EV gears 4% to 20% of sales in two years (p. 146)",
+      "Rs 317.9 cr Baddi greenfield for high-speed and heavy gears from FY28",
+      "Exports 9.4% to 19.2% of sales",
+      "About Rs 21 cr a year after-tax interest saving on Rs 375 cr repaid (p. 122)"
+    ],
+    "threats": [
+      "Tractor down-cycle on a weak monsoon",
+      "Customer in-sourcing or price pressure",
+      "Single-supplier dependence for castings and forgings",
+      "Greenfield delay or slow ramp-up"
+    ]
+  },
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor bidding 7-Dec-2026; allocation not yet published at writing"
+  },
+  "files": {
+    "screening": "MILESTONE_GEARS_LTD_01_Screening.xlsx",
+    "anchor": "MILESTONE_GEARS_LTD_02_Anchor_QIB.xlsx",
+    "valuation": "MILESTONE_GEARS_LTD_03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "MILESTONE_GEARS_LTD_Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 4.4145,
+      "relative": 298.2868,
+      "blended": 151.3506,
+      "upside_floor": -0.2827,
+      "upside_cap": -0.3182
+    },
+    "neutral": {
+      "dcf": 18.9346,
+      "relative": 298.2868,
+      "blended": 158.6107,
+      "upside_floor": -0.2483,
+      "upside_cap": -0.2855
+    },
+    "flags": [
+      "AMBER: DCF and relative diverge by -93.7% - the divergence is the finding; name its cause",
+      "AMBER: TV above 75% of EV - DCF is mostly a terminal guess"
+    ],
+    "reverse_dcf": "The price asks the business to deliver 138.2 times its current free cash flow, in perpetuity.",
+    "objects_floor": null,
+    "bull": {
+      "dcf": 52.0971,
+      "relative": 298.2868,
+      "blended": 175.1919,
+      "upside_floor": -0.1697,
+      "upside_cap": -0.2108
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 4,
+    "pass": 10,
+    "open": 2
+  },
+  "focus_top": [
+    "Goodwill vs tangible equity",
+    "Customer / supplier / geographic concentration",
+    "CARO / audit trail"
+  ],
+  "analysed_on": "2026-12-05",
+  "business_stage": "Scaling (revenue +37.3% in FY26 and +36.4% in Q1 FY27; plants at 80-87% utilisation; Rs 317.9 cr Baddi greenfield adds capacity from FY28)",
+  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the upper band of Rs 222 (as announced by the company and reported): Neutral fair value Rs 158.6 (DCF Rs 18.9 and relative Rs 298.3 blended 50:50) is 28.6% below the price, between -10% and -30%, so the Neutral limb applies; the Bull value Rs 175.2 is also below the price (-21.1%). At the Rs 211 floor the Neutral value is 24.8% below. It would read Subscribe at about Rs 176 or below and Avoid above about Rs 227; the relative value leans on a P/B leg inflated by issue cash (on P/E alone the fair value is about Rs 74). No material issue under the Fund's rules.",
+  "reference_note": "Band Rs 211-222, lot 67 (company announcement as reported; RHP prints [●]). At Rs 222: 12.60 crore shares after the issue (9.00 crore pre-issue + 3.60 crore fresh), market cap Rs 2,798 cr; P/E 83.5x FY26 PAT (120.2x adjusted); company's own P/E 59.7x (pre-issue shares, EPS Rs 3.72); P/B 3.1x post-issue net worth; EV/EBITDA 24.9x FY26 on pre-issue net debt."
+}

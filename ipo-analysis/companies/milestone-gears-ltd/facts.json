@@ -1,0 +1,524 @@
+{
+ "_source": "RHP dated 01-Dec-2026 (NSE archive RHP_MILEGEARS.zip). Restated standalone financials FY24, FY25, FY26 and Q1 FY27 (three months to 30-Jun-2026), Rs million converted to Rs crore; printed page numbers cited (printed = PDF page). Price band Rs 211-222 and lot 67 from the company's announcement as reported (BusinessToday, IPO Guru, 3-Dec-2026); the RHP prints [\u25cf]. Fresh issue up to Rs 800 cr and an offer for sale up to Rs 175 cr by five selling shareholders (promoters, promoter group and one other).",
+ "screening": {
+  "basis": {
+   "name": "Milestone Gears Limited",
+   "platform": "Mainboard",
+   "stage": "RHP",
+   "doc_date": "2026-12-01",
+   "aud_to": "2026-06-30",
+   "band": "No",
+   "brlm": "JM Financial; Axis Capital; Motilal Oswal Investment Advisors",
+   "outside": "Price band Rs 211-222 and lot 67 from the company's announcement as reported (BusinessToday, IPO Guru); RHP prints [\u25cf]",
+   "bid_cat": "Anchor",
+   "exit": "2-3 year hold (assumed)"
+  },
+  "items": {
+   "rev": [
+    533.32,
+    530.17,
+    728.1,
+    229.12
+   ],
+   "oth": [
+    2.67,
+    16.72,
+    6.04,
+    2.07
+   ],
+   "pbt": [
+    10.36,
+    26.55,
+    43.39,
+    22.25
+   ],
+   "ctax": [
+    4.32,
+    5.17,
+    12.31,
+    6.71
+   ],
+   "dtax": [
+    -0.68,
+    -0.68,
+    -2.43,
+    -1.06
+   ],
+   "pat": [
+    6.72,
+    22.06,
+    33.51,
+    16.6
+   ],
+   "cfo": [
+    79.98,
+    32.08,
+    38.62,
+    7.58
+   ],
+   "rpt_s": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "rpt_p": [
+    0.11,
+    0.02,
+    0,
+    0
+   ],
+   "nw": [
+    104.1,
+    126.26,
+    160.21,
+    176.84
+   ],
+   "recv": [
+    137.8,
+    143.62,
+    157.17,
+    179.28
+   ],
+   "inv": [
+    132.67,
+    166.91,
+    225.58,
+    217.32
+   ],
+   "pay": [
+    73.3,
+    75.74,
+    111.93,
+    92.15
+   ],
+   "cl": [
+    null,
+    null,
+    null,
+    4.33
+   ],
+   "gw": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reval": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cites": {
+   "rev": "p. 84",
+   "oth": "p. 84 (FY25 incl. Rs 13.46 cr gain on sale of PPE, p. 85)",
+   "pbt": "p. 84 (FY26 after Rs 0.23 cr exceptional loss)",
+   "ctax": "p. 84 (FY26 current tax Rs 13.70 cr less Rs 1.39 cr earlier-year credit)",
+   "dtax": "p. 84",
+   "pat": "p. 84",
+   "cfo": "p. 85",
+   "rpt_s": "pp. 88-89 (no related-party sales)",
+   "rpt_p": "pp. 88-89 (Polycycl, Chhoti si Asha; immaterial)",
+   "nw": "p. 83 (total equity)",
+   "recv": "p. 83",
+   "inv": "p. 83",
+   "pay": "pp. 83-84 (MSE + others)",
+   "cl": "p. 87 (only Jun-26 disclosed)",
+   "gw": "p. 83 (no goodwill)",
+   "reval": "p. 106 (no shares out of revaluation reserves)"
+  },
+  "single": {
+   "top1c": 0.1698,
+   "top10c": 0.9243,
+   "top1s": 0.5254,
+   "geo": 0.8078,
+   "fresh_net": 752.0,
+   "waca": 0.01,
+   "offer": 222
+  },
+  "checks": {
+   "1": {
+    "status": "PASS",
+    "page": "pp. 101-109, 143",
+    "finding": "Split of Rs 10 shares into Rs 2 and bonus 5:1 (Sep-2025), restated in every year's EPS. FY26 PAT Rs 33.51 cr / EPS Rs 3.72 = 9.0 crore shares = pre-issue capital of 9,00,00,000 shares. No pre-IPO placement; the family holds 100% before the issue."
+   },
+   "2": {
+    "status": "PASS",
+    "page": "p. 85",
+    "finding": "CFO Rs 80.0 / 32.1 / 38.6 cr FY24-26 against PAT Rs 6.7 / 22.1 / 33.5 cr: cumulative CFO 242% of PAT (FY24 helped by a Rs 22 cr fall in receivables). Q1 FY27 CFO Rs 7.6 cr against PAT Rs 16.6 cr as payables fell Rs 19.7 cr. Inventory rose Rs 58.7 cr in FY26; the cash conversion cycle is 205 days (p. 146)."
+   },
+   "3": {
+    "status": "PASS",
+    "page": "pp. 84-85",
+    "finding": "Current tax Rs 4.3 / 5.2 / 13.7 cr (FY26 before a Rs 1.39 cr earlier-year credit) = 42% / 19% / 32% of PBT; tax paid in cash Rs 5.1 / 4.6 / 11.9 cr. FY25's low rate reflects the capital gain on the PPE sale."
+   },
+   "4": {
+    "status": "PASS",
+    "page": "pp. 88-89",
+    "finding": "No subsidiaries and no related-party capex. Promoters lent Rs 6.0 cr (Ashok Kumar Tandon) and Rs 11.4 cr (Aman Tandon, Rs 1.0 cr repaid) as interest-bearing unsecured loans in FY25-26; interest Rs 0.44 cr in FY26. Related-party purchases and sales are negligible. Promoter pay Rs 2.5 cr in FY26 (Rs 3.1 cr in FY24)."
+   },
+   "5": {
+    "status": "PASS",
+    "page": "pp. 120-122",
+    "finding": "Fresh issue Rs 800 cr: repayment of borrowings Rs 375.0 cr (79% of Rs 474.3 cr outstanding at 31-Aug-26) and a greenfield plant at Baddi (HP) Rs 317.9 cr of a Rs 326.4 cr cost (EV high-speed gears and 500-1,000 mm heavy gears; FY27 Rs 125.8 cr, FY28 Rs 160.6 cr, FY29 Rs 31.6 cr); GCP up to 25%. At 6% expenses the residual GCP is about Rs 59 cr. Amount-based issue, so no objects floor. Not appraised by a bank; monitoring agency Infomerics."
+   },
+   "6": {
+    "status": "PASS",
+    "page": "p. 106",
+    "finding": "No shares issued out of revaluation reserves."
+   },
+   "7": {
+    "status": "WATCH",
+    "page": "pp. 340, 354",
+    "finding": "No goodwill. Intangible assets Rs 40.7 cr and intangibles under development Rs 7.9 cr at Mar-26 (Rs 38.4 cr and Rs 13.1 cr at Jun-26) are capitalised product-development costs, a policy started in FY25 (Rs 35.5 cr capitalised in FY25, Rs 18.8 cr in FY26, Rs 5.2 cr in Q1 FY27; amortised over five years). Together 32% of FY26 net worth. See the earnings-quality test."
+   },
+   "8": {
+    "status": "WATCH",
+    "page": "pp. 25-31",
+    "finding": "Top 10 customers 96.4% / 94.4% / 92.4% of product sales FY24-26 and 91.5% in Q1 FY27; Mahindra & Mahindra (incl. Swaraj) 27.5% of FY26; United Gear and Assembly (US) 13.5% of FY26 and 18.7% of Q1 FY27. Tractors 74.2% of FY26 sales. Top supplier Jayaswal Neco 52.5% of FY26 raw-material purchases (56.8% in Q1 FY27); top three 78%. Exports 19.2% of FY26."
+   },
+   "9": {
+    "status": "PASS",
+    "page": "p. 87",
+    "finding": "Contingent liabilities Rs 4.33 cr at Jun-26 (income tax Rs 2.96 cr, GST Rs 0.97 cr, customs Rs 0.27 cr, CSR penalty Rs 0.13 cr) = 2.45% of net worth."
+   },
+   "10": {
+    "status": "N.A.",
+    "page": "",
+    "finding": "No investor presentation reviewed."
+   },
+   "R1": {
+    "status": "PASS",
+    "page": "pp. 35-36",
+    "finding": "J. R. Khanna & Co.: emphasis of matter on the IGAAP-to-Ind AS transition and on special-purpose statements; CARO remarks on delayed PF and labour-welfare dues of under Rs 0.01 cr, since paid. No qualification."
+   },
+   "R2": {
+    "status": "WATCH",
+    "page": "pp. 34, 36, 48, 66",
+    "finding": "RoC penalty of Rs 0.13 cr for delayed transfer of unspent CSR (FY21-22), upheld on appeal in Oct-2026; one fatal incident at a project site; a promoter-group member (Geetika Saigal) is in personal loan default with a restraint order on her property (not connected to the company). Litigation: Rs 0.79 cr by and Rs 3.93 cr against the company, Rs 1.40 cr tax matters against promoters."
+   },
+   "R3": {
+    "status": "PASS",
+    "page": "p. 11",
+    "finding": "Monitoring agency Infomerics Valuation and Rating appointed (agreement 1-Dec-2026)."
+   },
+   "R4": {
+    "status": "PASS",
+    "page": "p. 1",
+    "finding": "Issue under Regulation 6(1): up to 50% QIB, at least 15% NII and at least 35% retail."
+   },
+   "R5": {
+    "status": "WATCH",
+    "page": "pp. 55-57",
+    "finding": "Certain RoC filings since 1984 are not traceable; AOC-4 and MGT-7 for FY23-24 were refiled in Dec-2025 after errors (wrong subsidiary details, director pay omitted)."
+   },
+   "R6": {
+    "status": "OPEN",
+    "page": "",
+    "finding": "Track record of JM Financial, Axis Capital and Motilal Oswal not compiled this run."
+   }
+  },
+  "gaps": [
+   {
+    "item": "Issue expenses and final GCP amount (RHP prints [\u25cf])",
+    "severity": "Low",
+    "source": "Prospectus"
+   },
+   {
+    "item": "Anchor book (bids 7-Dec-2026)",
+    "severity": "Medium",
+    "source": "NSE / BSE anchor allocation"
+   },
+   {
+    "item": "Names of suppliers 2, 4 and 6 (consent not received)",
+    "severity": "Low",
+    "source": "Company"
+   },
+   {
+    "item": "Contingent liabilities at Mar-24, Mar-25 and Mar-26",
+    "severity": "Low",
+    "source": "Restated notes"
+   },
+   {
+    "item": "Interest rate on the Rs 375 cr of loans to be repaid",
+    "severity": "Medium",
+    "source": "RHP Financial Indebtedness / company"
+   },
+   {
+    "item": "H1 FY27 results (six months to Sep-26)",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Lead-manager track record",
+    "severity": "Low",
+    "source": "Exchange data"
+   }
+  ]
+ },
+ "anchor": {
+  "inputs": {
+   "name": "Milestone Gears Limited",
+   "board": "Mainboard",
+   "offer": 222,
+   "anchor_px": 222,
+   "issue": 975.0,
+   "emp": 0,
+   "shr": 0,
+   "qib_pct": 0.5,
+   "nii_pct": 0.15,
+   "rii_pct": 0.35,
+   "anc_pct": 0.6,
+   "mf_anc": 0.3333,
+   "ins_anc": 0.0667,
+   "bid_date": "2026-12-07",
+   "allot_date": "2026-12-11",
+   "list_date": "2026-12-15"
+  },
+  "total_shares_lakh": 1260.36,
+  "overhang": [
+   [
+    "Promoters' minimum contribution (20% of post-issue capital)",
+    252.072,
+    1095,
+    "p. 113; three years"
+   ],
+   [
+    "Promoter shares above minimum contribution (after the OFS)",
+    372.111,
+    365,
+    "p. 113; one year"
+   ],
+   [
+    "Promoter group and other pre-issue holders (after the OFS)",
+    196.988,
+    180,
+    "pp. 112-113; six months"
+   ]
+  ]
+ },
+ "valuation": {
+  "inputs": {
+   "name": "Milestone Gears Limited",
+   "basis": "Standalone",
+   "pre_sh": 9.0,
+   "esop": 0,
+   "fresh": 800,
+   "fresh_sh_fixed": 0,
+   "ofs_sh": 0.7883,
+   "floor": 211,
+   "cap": 222,
+   "obj_net": 692.91,
+   "exp_pct": 0.06,
+   "gcp_pct": 0.0,
+   "ipo_capex": 0,
+   "rev0": 728.1,
+   "rev_prev": 530.17,
+   "ebitda0": 132.92,
+   "da0": 60.33,
+   "pat0": 23.28,
+   "nw0": 160.21,
+   "nd0": 826.2,
+   "nwc0": 270.82,
+   "nwc_prev": 234.79,
+   "capex0": 57.84,
+   "kd": 0.09
+  },
+  "drivers": {
+   "g1": [
+    0.08,
+    0.22,
+    0.3
+   ],
+   "g2": [
+    0.07,
+    0.18,
+    0.25
+   ],
+   "g3": [
+    0.06,
+    0.15,
+    0.2
+   ],
+   "g4": [
+    0.05,
+    0.12,
+    0.15
+   ],
+   "g5": [
+    0.05,
+    0.1,
+    0.12
+   ],
+   "m": [
+    0.127,
+    0.153,
+    0.19
+   ],
+   "nwc": [
+    0.395,
+    0.37,
+    0.34
+   ],
+   "roic": [
+    0.13,
+    0.15,
+    0.18
+   ]
+  },
+  "rationale": {
+   "g1": "Revenue from operations Rs 533.3 / 530.2 / 728.1 cr FY24-26 (-0.6%, +37.3%) and Rs 229.1 cr in Q1 FY27 (+36.4% on Q1 FY26) (pp. 45, 84). Growth came from new parts (25% of FY26 product sales, 32% of Q1 FY27; 350+ parts commercialised since Apr-2023, p. 247), EV components (4.1% to 14.0% to 19.9% of sales) and exports (9.4% to 19.2%) (p. 146). Tractors are still 74% of FY26 sales; the Indian tractor market is projected at 8.2% a year in volume FY26-31 (1Lattice, commissioned and paid for by the company, p. 183). Existing plants run at 80-87% (p. 126); the greenfield adds capacity from FY28. Neutral 22% in FY27 (Q1 run-rate x4 = Rs 916 cr, +26%) fading to 10% by year 5; Bear 8% fading to 5% (tractor cycle, EV ramp slips); Bull 30% fading to 12%.",
+   "m": "Operating EBITDA (KPI EBITDA less other income) Rs 67.9 / 79.6 / 132.9 cr = 12.7% / 15.0% / 18.3% FY24-26 and 21.0% in Q1 FY27 (pp. 84, 146). From FY25 the margin is lifted by capitalising product-development cost (Rs 35.5 cr in FY25, Rs 18.8 cr in FY26) instead of expensing it; the DCF counts those additions as capex, so the cash effect is captured. Neutral 15.3% (FY24-26 average, house rule); Bear 12.7% (FY24); Bull 19% (between FY26 and Q1 FY27).",
+   "nwc": "Working capital = trade receivables + inventories - trade payables: Rs 197.2 / 234.8 / 270.8 cr = 37.0% / 44.3% / 37.2% of revenue FY24-26; Rs 304.5 cr at Jun-26; cash conversion cycle 173 / 223 / 205 days (pp. 83, 146). FY25's 44% came in a year of flat revenue with inventory built ahead of FY26 growth; FY24 and FY26 are both 37%, and incremental working capital per rupee of incremental revenue FY24-26 was 37.8%. Neutral 37%; Bear 39.5% (three-year average, the stress); Bull 34%. At the first-build Neutral of 39.5% (and Bear 44%) the explicit-period cash flow was negative and the DCF degenerate (terminal value above 100% of EV).",
+   "roic": "RoCE (issuer) 9.0% / 12.2% / 14.5% FY24-26 (p. 146), rising as utilisation and mix improved. Terminal ROIC 15% Neutral (just above the 14.3% WACC), 13% Bear, 18% Bull.",
+   "capex": "D&A Rs 60.3 cr FY26 incl. Rs 4.9 cr amortisation of capitalised development (pp. 84, 354). Capex (PPE + intangibles) Rs 44.6 / 74.5 / 57.8 cr FY24-26 (p. 85; KPI capex Rs 46.8 / 75.6 / 59.5 cr, p. 146). IPO capex: the Rs 317.9 cr committed for the Baddi greenfield (FY27-29) is deducted up front with net debt rather than run through years 1-2 of the DCF, i.e. the project is valued at its cost (NPV zero) and its revenue sits inside the growth drivers. Run through the explicit years, the Rs 318 cr spend (44% of FY26 revenue) made explicit-period cash flow negative in every scenario and the DCF degenerate; deducting it undiscounted is about Rs 5 a share more conservative than spending it over FY27-28. Net debt input Rs 826.2 cr = Mar-26 borrowings Rs 441.8 cr + lease liabilities Rs 66.6 cr - cash Rs 0.1 cr (Rs 508.3 cr) + the Rs 317.9 cr greenfield spend funded from the issue (lease liabilities included because EBITDA is before lease charges under Ind AS 116); Rs 375 cr of debt is repaid from the issue (p. 122). PAT for relative value is FY26 PAT less the after-tax effect of product-development cost capitalised in excess of its amortisation (earnings-quality test); the interest saved on the Rs 375 cr repaid (about Rs 21 cr a year after tax at the FY26 average cost of about 7.5%) is not added to it, and is shown in part 7. GCP (up to 25% of gross) is the residual after expenses and the two named objects, set at 0% here."
+  },
+  "peers": [
+   [
+    "Happy Forgings Ltd (per share)",
+    "Y",
+    "Precision forgings and machined components for tractors, CV and industrial OEMs; closest match, p. 145",
+    "Consolidated",
+    1876.3,
+    1,
+    null,
+    null,
+    null,
+    31.92,
+    225.56,
+    null
+   ],
+   [
+    "Shanthi Gears Ltd (per share)",
+    "Y",
+    "Industrial gears and gearboxes, p. 145",
+    "Standalone",
+    482.95,
+    1,
+    null,
+    null,
+    null,
+    9.99,
+    57.36,
+    null
+   ],
+   [
+    "Sona BLW Precision Forgings Ltd (per share)",
+    "Y",
+    "Driveline gears and EV traction motors, p. 145",
+    "Consolidated",
+    918.9,
+    1,
+    null,
+    null,
+    null,
+    10.3,
+    98.61,
+    null
+   ],
+   [
+    "Bharat Forge Ltd (per share)",
+    "Y",
+    "Large diversified forgings and components, p. 145",
+    "Consolidated",
+    1832.3,
+    1,
+    null,
+    null,
+    null,
+    22.58,
+    199.9,
+    null
+   ],
+   [
+    "Ramkrishna Forgings Ltd (per share)",
+    "N",
+    "Forgings; excluded: FY26 EPS Rs 3.95 is depressed (RoNW 2.75%), P/E 198x is not a usable multiple, p. 145",
+    "Consolidated",
+    782.75,
+    1,
+    null,
+    null,
+    null,
+    3.95,
+    181.34,
+    null
+   ]
+  ]
+ },
+ "kpi": {
+  "ebitda": [
+   67.89,
+   79.59,
+   132.92
+  ],
+  "_cite": "Issuer KPI table (p. 146): KPI EBITDA Rs 70.56 / 96.31 / 138.96 cr includes other income; shown here excluding other income."
+ },
+ "earnings_quality": {
+  "_note": "Pre-tax Rs crore by year [FY24, FY25, FY26]; negative reduces profit.",
+  "adjustments": [
+   {
+    "item": "Product-development cost capitalised in excess of its amortisation",
+    "short": "capitalised development",
+    "pre_tax": [
+     0,
+     -34.59,
+     -13.89
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "pp. 340, 354",
+    "reason": "From FY25 the company capitalises development cost (materials, direct overheads) for new product lines with confirmed orders and amortises it over five years. Additions Rs 35.52 cr in FY25 and Rs 18.79 cr in FY26 against amortisation of Rs 0.94 cr and Rs 4.90 cr; before FY25 such cost went through profit. Ind AS 38 permits it, but it moves expense out of the years shown, so the net amount is taken back to compare like with like."
+   },
+   {
+    "item": "Gain on sale of property, plant and equipment",
+    "short": "gain on asset sale",
+    "pre_tax": [
+     -0.32,
+     -13.46,
+     0
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "p. 85",
+    "reason": "Other income in FY25 includes a Rs 13.46 cr gain on disposal of PPE (proceeds Rs 23.3 cr); a one-off."
+   },
+   {
+    "item": "Exceptional loss",
+    "short": "exceptional loss",
+    "pre_tax": [
+     0,
+     0,
+     0.23
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "p. 84",
+    "reason": "Exceptional item of Rs 0.23 cr charged in FY26; non-recurring, so added back."
+   },
+   {
+    "item": "Unrealised foreign-exchange gains",
+    "short": "unrealised FX",
+    "pre_tax": [
+     0.78,
+     0,
+     0.83
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "p. 85",
+    "reason": "Unrealised FX gain Rs 0.83 cr in FY26 and Rs 0.78 cr in FY24 on export receivables; small and recurring for an exporter; shown for information."
+   }
+  ],
+  "checked": [
+   "Current tax 19-42% of PBT; tax paid in cash Rs 11.9 cr in FY26; FY26 PAT includes a Rs 1.39 cr earlier-year tax credit (pp. 84-85)",
+   "Bad debts of Rs 0.97 cr written off in FY26; allowance not released (p. 85)",
+   "No goodwill, no subsidiaries, no revaluation (pp. 83, 107)",
+   "Borrowing costs capitalised are small (Rs 0.06 cr in Q1 FY27, p. 354)",
+   "No auditor qualifications (pp. 35-36)",
+   "Q1 FY27 is not annualised"
+  ]
+ }
+}

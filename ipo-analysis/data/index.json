@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:03Z",
+  "updated": "2026-12-05T13:17Z",
   "issuers": [
     {
       "slug": "mehta-hitech-industries-ltd",
@@ -42,8 +42,15 @@
       },
       "call": "Neutral",
       "business_stage": "Scaling (revenue +28.5% in FY26 on 2,678 machines; Sanand plant under construction, Rs 110.5 cr)",
-      "headline": "placeholder",
-      "red_flags": [],
+      "headline": "An Ahmedabad maker of laser cutting, CNC router and digital printing machines growing about 30% a year (FY26 revenue Rs 329 cr, 2,678 machines) on a thin and falling margin (EBITDA 6.0% in FY26, PAT down 35%), with profits locked in inventory (cumulative CFO 32% of PAT FY24-26), priced at 34.7x the company's own FY26 EPS and 50x adjusted post-issue earnings; fair value Rs 209 (Neutral), 12.8% below the Rs 240 cap.",
+      "red_flags": [
+        "Revenue Rs 195.0 / 256.1 / 329.1 cr FY24-26 (+31.3%, +28.5%); Q1 FY27 Rs 86.8 cr; machines sold 1,686 / 2,091 / 2,678 (pp. 94, 215)",
+        "EBITDA margin 7.9% / 11.5% / 6.0% FY24-26 and 7.0% in Q1 FY27; FY26 PAT down 35% to Rs 12.0 cr as staff cost rose 32%, other expenses 48% and rent Rs 2.0 to Rs 6.3 cr (pp. 94, 215, 476)",
+        "CFO Rs 10.4 / -1.3 / 2.8 cr against PAT Rs 6.6 / 18.5 / 12.0 cr; Q1 FY27 CFO -Rs 3.5 cr; inventory Rs 113.9 cr at Mar-26 (199 days of material cost), Rs 135.1 cr at Jun-26 (pp. 92, 96)",
+        "Imports 36.4% of raw-material purchases, 86.5% of them from China, including laser sources and electronics (pp. 37-38)",
+        "Fresh issue Rs 153.5 cr at the cap: Rs 75.0 cr for the Rs 110.5 cr Sanand plant, Rs 30.0 cr working capital, GCP up to 25%; promoter group 95.2% to 69.9%, at a cost of about Rs 0.68 a share (pp. 147-150, 140)",
+        "Band Rs 225-240 = 34.7x the company's FY26 EPS of Rs 6.91, 50.2x adjusted post-issue; peers 61.9x and 70.4x on 16-25% EBITDA margins against Mehta's 6.0%; fair value Rs 189 / 209 / 235 (pp. 213-214)"
+      ],
       "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
       "status": "analysed",
       "counts": {
@@ -70,6 +77,83 @@
       "pe_reported": 48.19,
       "pe_adjusted": 50.22,
       "eq_material": false
+    },
+    {
+      "slug": "milestone-gears-ltd",
+      "company": "Milestone Gears Limited",
+      "platform": "Mainboard",
+      "stage": "RHP",
+      "filed_on": "2026-12-01",
+      "analysed_on": "2026-12-05",
+      "sector": "Precision transmission components (bull gears, transmission gears and shafts, rear axles, internal ring gears) for tractors, construction equipment, EVs and heavy industry (Parwanoo, Himachal Pradesh)",
+      "brlm": "JM Financial; Axis Capital; Motilal Oswal Investment Advisors",
+      "issue_size_cr": 975.0,
+      "price_band": "Rs 211-222",
+      "open_date": "2026-12-08",
+      "close_date": "2026-12-10",
+      "allotment_date": "2026-12-11",
+      "listing_date": "2026-12-15",
+      "lot_size": 67,
+      "exchange": "NSE, BSE",
+      "depth": "Full",
+      "rhp_read": true,
+      "company_pe": {
+        "period": "FY26",
+        "pat_cr": 33.51,
+        "pat_basis": "restated standalone",
+        "eps_basic": 3.72,
+        "eps_diluted": 3.72,
+        "industry_pe": {
+          "high": 198.16,
+          "low": 48.34,
+          "avg": 95.13
+        },
+        "source": "RHP pp. 143-145 (Basis for Offer Price); PAT p. 84",
+        "note": "EPS is on 9.0 crore shares after the 1:5 split and 5:1 bonus (Sep-2025). Industry P/E is the RHP's five listed peers (Bharat Forge, Sona BLW, Happy Forgings, Ramkrishna Forgings, Shanthi Gears) at the NSE close of 30-Nov-2026. Band as announced by the company and reported (BusinessToday, IPO Guru); the RHP prints [●].",
+        "pe_floor_basic": 56.72,
+        "pe_cap_basic": 59.68,
+        "pe_floor_diluted": 56.72,
+        "pe_cap_diluted": 59.68,
+        "floor": 211.0,
+        "cap": 222.0
+      },
+      "call": "Neutral",
+      "business_stage": "Scaling (revenue +37.3% in FY26 and +36.4% in Q1 FY27; plants at 80-87% utilisation; Rs 317.9 cr Baddi greenfield adds capacity from FY28)",
+      "headline": "A Punjab-Himachal maker of tractor and EV transmission gears growing fast (FY26 revenue Rs 728 cr, +37%; operating EBITDA margin 18.3%), priced at 120x adjusted FY26 earnings on post-issue shares (company's own P/E 59.7x on pre-issue shares), with net debt of 3.2x net worth before the issue repays Rs 375 cr; fair value Rs 159 (Neutral), 28.6% below the cap.",
+      "red_flags": [
+        "Revenue Rs 533.3 / 530.2 / 728.1 cr FY24-26 (-0.6%, +37.3%); Q1 FY27 Rs 229.1 cr (+36.4%); EV components 4.1% to 19.9% of sales (pp. 84, 146)",
+        "Operating EBITDA margin 12.7% / 15.0% / 18.3% FY24-26 and 21.0% in Q1 FY27, helped from FY25 by capitalising development cost (Rs 35.5 cr FY25, Rs 18.8 cr FY26) (pp. 146, 354)",
+        "Adjusted FY26 PAT Rs 23.3 cr vs reported Rs 33.5 cr (-31%); FY25 includes a Rs 13.5 cr gain on asset sale, 51% of PBT (pp. 84-85)",
+        "Net debt about Rs 508 cr incl. leases at Mar-26 (3.2x net worth); issue repays Rs 375 cr, saving about Rs 21 cr a year after tax (p. 122)",
+        "Top 10 customers 92.4% of revenue (M&M 27.5%); tractors 74% of FY26 sales; one supplier 52.5-56.8% of purchases",
+        "Cumulative CFO Rs 150.7 cr vs PAT Rs 62.3 cr FY24-26 (242%), but working capital 37% of revenue and a 205-day cash cycle (pp. 85, 146)"
+      ],
+      "doc_url": "https://nsearchives.nseindia.com/content/ipo/RHP_MILEGEARS.zip",
+      "status": "analysed",
+      "counts": {
+        "fail": 0,
+        "watch": 4,
+        "pass": 10,
+        "open": 2
+      },
+      "focus_top": [
+        "Goodwill vs tangible equity",
+        "Customer / supplier / geographic concentration",
+        "CARO / audit trail"
+      ],
+      "neutral": {
+        "dcf": 18.9346,
+        "relative": 298.2868,
+        "blended": 158.6107,
+        "upside_floor": -0.2483,
+        "upside_cap": -0.2855
+      },
+      "bear": 151.3506,
+      "bull": 175.1919,
+      "pdf": "MILESTONE_GEARS_LTD_Report.pdf",
+      "pe_reported": 83.5,
+      "pe_adjusted": 120.15,
+      "eq_material": true
     },
     {
       "slug": "gujarat-victory-forgings-ltd",
