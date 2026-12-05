@@ -1,0 +1,465 @@
+{
+ "_source": "RHP dated 01-Dec-2026 (SEBI filing 82713). Restated consolidated financials FY24, FY25, FY26 and Q1 FY27 (three months to 30-Jun-2026), Rs million converted to Rs crore; printed page numbers cited. Price band Rs 225-240 and lot 60 from the company's announcement as reported (Upstox, Groww); the RHP prints [●]. Pure fresh issue of 63,96,000 shares; no offer for sale.",
+ "screening": {
+  "basis": {
+   "name": "Mehta Hitech Industries Limited",
+   "platform": "Mainboard",
+   "stage": "RHP",
+   "doc_date": "2026-12-01",
+   "aud_to": "2026-06-30",
+   "band": "No",
+   "brlm": "Beeline Capital Advisors",
+   "outside": "Price band Rs 225-240 and lot 60 from the company's announcement as reported (Upstox, Groww); RHP prints [●]",
+   "bid_cat": "Anchor",
+   "exit": "2-3 year hold (assumed)"
+  },
+  "items": {
+   "rev": [
+    195.03,
+    256.118,
+    329.145,
+    86.792
+   ],
+   "oth": [
+    0.549,
+    1.404,
+    1.129,
+    0.737
+   ],
+   "pbt": [
+    9.668,
+    23.2,
+    15.944,
+    5.501
+   ],
+   "ctax": [
+    3.125,
+    4.844,
+    4.169,
+    1.446
+   ],
+   "dtax": [
+    -0.071,
+    -0.173,
+    -0.203,
+    -0.261
+   ],
+   "pat": [
+    6.614,
+    18.529,
+    11.978,
+    4.316
+   ],
+   "cfo": [
+    10.362,
+    -1.339,
+    2.807,
+    -3.47
+   ],
+   "rpt_s": [
+    0.558,
+    0.811,
+    0.767,
+    0.332
+   ],
+   "rpt_p": [
+    0.921,
+    1.335,
+    1.742,
+    0.507
+   ],
+   "nw": [
+    22.796,
+    41.353,
+    68.982,
+    72.982
+   ],
+   "recv": [
+    17.871,
+    24.084,
+    26.489,
+    25.423
+   ],
+   "inv": [
+    55.629,
+    74.385,
+    113.886,
+    135.135
+   ],
+   "pay": [
+    24.931,
+    23.838,
+    38.091,
+    48.499
+   ],
+   "cl": [
+    null,
+    null,
+    null,
+    1.223
+   ],
+   "gw": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reval": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cites": {
+   "rev": "p. 94",
+   "oth": "p. 94; other income break-up p. 442",
+   "pbt": "p. 94",
+   "ctax": "p. 94 (incl. earlier-year tax)",
+   "dtax": "p. 94",
+   "pat": "pp. 94-95",
+   "cfo": "p. 96",
+   "rpt_s": "pp. 34, 455 (sales to Mehta Expai Technologies and Mehta Softech)",
+   "rpt_p": "pp. 34, 455 (purchases from Mehta Expai Technologies)",
+   "nw": "p. 92",
+   "recv": "p. 92",
+   "inv": "p. 92",
+   "pay": "p. 92 (MSE + others)",
+   "cl": "p. 98 (claims not acknowledged as debt at Jun-26; Rs 1.32 cr of bank guarantees and Rs 10.32 cr of capital commitments shown separately)",
+   "gw": "p. 92 (no goodwill)",
+   "reval": "p. 127 (no shares issued out of revaluation reserves)"
+  },
+  "single": {
+   "top1c": null,
+   "top10c": 0.1616,
+   "top1s": null,
+   "geo": 0.9708,
+   "fresh_net": 141.22,
+   "waca": 0.68,
+   "offer": 240
+  },
+  "checks": {
+   "1": {
+    "status": "PASS",
+    "page": "pp. 95, 119, 212",
+    "finding": "Bonus 3:1 (Feb-2019) and 13:1 (5-Feb-2025) restated in every year's EPS. FY26 PAT Rs 11.98 cr / EPS Rs 6.91 = 1.73 crore weighted shares (the Aug-Sep 2025 placement of 8.56 lakh shares at Rs 190 counts for part of the year); 1,76,56,000 shares at Mar-26 and pre-issue; 2,40,52,000 after the 63,96,000 fresh shares."
+   },
+   "2": {
+    "status": "WATCH",
+    "page": "pp. 28, 96",
+    "finding": "CFO Rs 10.4 / -1.3 / 2.8 cr FY24-26 against PAT Rs 6.6 / 18.5 / 12.0 cr: cumulative CFO 32% of PAT; Q1 FY27 CFO -Rs 3.5 cr. Inventory rose Rs 55.6 cr to Rs 113.9 cr over FY24-26 (126 days of FY26 revenue) and to Rs 135.1 cr at Jun-26; trade payables and customer advances (Rs 30.0 cr at Mar-26) fund part of it. Working capital is the issue's second object (Rs 30 cr)."
+   },
+   "3": {
+    "status": "PASS",
+    "page": "pp. 94, 96",
+    "finding": "Current tax Rs 3.1 / 4.8 / 4.2 cr = 32% / 21% / 26% of PBT; income tax paid in cash Rs 1.5 / 4.9 / 4.7 cr."
+   },
+   "4": {
+    "status": "PASS",
+    "page": "pp. 34, 454-456",
+    "finding": "Related-party sales (Mehta Expai Technologies, Mehta Softech) Rs 0.8 cr and purchases Rs 1.7 cr in FY26, about 0.5% of revenue each; reimbursements to Mehta Expai Rs 3.0 / 3.3 / 1.0 cr FY24-26. Unsecured loans from the promoter family (Shailesh N. Mehta HUF and others) carry interest of Rs 0.2 cr in FY26. One wholly owned subsidiary, Mehta Mechatronix (since Feb-2024). All disclosed."
+   },
+   "5": {
+    "status": "PASS",
+    "page": "pp. 147-148, 207",
+    "finding": "Fresh issue Rs 153.5 cr at the cap: Sanand plant capex Rs 75.0 cr from the issue (total cost Rs 110.5 cr, Rs 32.1 cr already spent by 30-Sep-2026 from internal accruals and borrowings, Rs 3.5 cr more from those sources), working capital Rs 30.0 cr, general corporate purposes up to 25% of gross. Issue expenses [●]; at 8% about Rs 12.3 cr, leaving about Rs 36 cr for GCP. Cost vetted by Infomerics; not appraised by a bank. Monitoring agency Crisil Ratings."
+   },
+   "6": {
+    "status": "PASS",
+    "page": "p. 127",
+    "finding": "No shares issued out of revaluation reserves since incorporation."
+   },
+   "7": {
+    "status": "PASS",
+    "page": "p. 92",
+    "finding": "No goodwill; intangibles Rs 0.2 cr."
+   },
+   "8": {
+    "status": "PASS",
+    "page": "pp. 28, 37-38, 43, 45-46",
+    "finding": "Customers are dispersed (over 4,400 served; top 10 = 16.2% of FY26 revenue, 21.5% in Q1 FY27). Supply is concentrated by country: imports are 36.4% of raw-material purchases and China is 86.5% of imports (31.5% of all raw-material purchases) in FY26, including fiber laser sources, electronics and print heads. Top 10 suppliers 43.9% of purchases. Exports 2.9% of revenue; Gujarat 22.7% of domestic revenue."
+   },
+   "9": {
+    "status": "PASS",
+    "page": "p. 98",
+    "finding": "Claims not acknowledged as debt Rs 1.2 cr at Jun-26 (sales tax, customs, civil) = 1.7% of net worth; bank guarantees Rs 1.3 cr and capital commitments Rs 10.3 cr disclosed separately."
+   },
+   "10": {
+    "status": "N.A.",
+    "page": "",
+    "finding": "No investor presentation reviewed."
+   },
+   "R1": {
+    "status": "PASS",
+    "page": "pp. 65, 68-69",
+    "finding": "Talati and Talati LLP (statutory auditor from FY26; predecessor Shah Sanghvi & Associates). Emphases of matter relate only to the basis of preparation of the special-purpose Ind AS statements; opinions unmodified."
+   },
+   "R2": {
+    "status": "PASS",
+    "page": "p. 51",
+    "finding": "20 small criminal cases filed by the company (Rs 0.2 cr, cheque bounce and similar) and 4 tax matters against it (Rs 0.3 cr); no regulatory actions. Statutory dues paid late: 31 / 20 / 17 instances FY24-26 (Rs 2.5 / 1.2 / 0.1 cr), all since paid."
+   },
+   "R3": {
+    "status": "PASS",
+    "page": "p. 111",
+    "finding": "Monitoring agency Crisil Ratings appointed (agreement 1-Dec-2026)."
+   },
+   "R4": {
+    "status": "PASS",
+    "page": "p. 1",
+    "finding": "Issue under Regulation 6(1): up to 50% QIB, at least 15% NII and at least 35% retail; employee reservation up to 1,20,000 shares."
+   },
+   "R5": {
+    "status": "WATCH",
+    "page": "p. 65",
+    "finding": "Statutory auditor changed in the last three years (Shah Sanghvi & Associates to Talati and Talati LLP); FY25 comparatives were first prepared under Indian GAAP and converted to Ind AS."
+   },
+   "R6": {
+    "status": "OPEN",
+    "page": "",
+    "finding": "Track record of Beeline Capital Advisors not compiled this run."
+   }
+  },
+  "gaps": [
+   {
+    "item": "Issue expenses and final GCP amount (RHP prints [●])",
+    "severity": "Low",
+    "source": "Prospectus"
+   },
+   {
+    "item": "Anchor book (bids 7-Dec-2026)",
+    "severity": "Medium",
+    "source": "NSE / BSE anchor allocation"
+   },
+   {
+    "item": "Largest single customer and supplier shares (only top 3/5/10 disclosed)",
+    "severity": "Low",
+    "source": "Company"
+   },
+   {
+    "item": "Contingent liabilities at each year-end (only Jun-26 in the summary)",
+    "severity": "Low",
+    "source": "Restated notes"
+   },
+   {
+    "item": "H1 FY27 results (six months to Sep-26)",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Lead-manager track record",
+    "severity": "Low",
+    "source": "Exchange data"
+   },
+   {
+    "item": "Jyoti CNC net debt (peer EV uses market cap only)",
+    "severity": "Low",
+    "source": "Peer annual report"
+   }
+  ]
+ },
+ "anchor": {
+  "inputs": {
+   "name": "Mehta Hitech Industries Limited",
+   "board": "Mainboard",
+   "offer": 240,
+   "anchor_px": 240,
+   "issue": 153.504,
+   "emp": 2.88,
+   "shr": 0,
+   "qib_pct": 0.5,
+   "nii_pct": 0.15,
+   "rii_pct": 0.35,
+   "anc_pct": 0.6,
+   "mf_anc": 0.3333,
+   "ins_anc": 0.0667,
+   "bid_date": "2026-12-07",
+   "allot_date": "2026-12-11",
+   "list_date": "2026-12-15"
+  },
+  "total_shares_lakh": 240.52,
+  "overhang": [
+   [
+    "Promoters' shares above minimum contribution",
+    115.694,
+    365,
+    "p. 140; one year (capex object)"
+   ],
+   [
+    "Promoters' minimum contribution (20% of post-issue capital)",
+    48.104,
+    1095,
+    "p. 140; three years"
+   ],
+   [
+    "Promoter group (Shailesh N Mehta HUF and others)",
+    4.202,
+    180,
+    "pp. 140-142; six months"
+   ],
+   [
+    "Other pre-issue holders incl. Aug-Sep 2025 placement at Rs 190",
+    8.56,
+    180,
+    "pp. 142, 220-221; six months"
+   ]
+  ]
+ },
+ "valuation": {
+  "inputs": {
+   "name": "Mehta Hitech Industries Limited",
+   "basis": "Consolidated",
+   "pre_sh": 1.7656,
+   "esop": 0,
+   "fresh": 153.504,
+   "fresh_sh_fixed": 0.6396,
+   "ofs_sh": 0,
+   "floor": 225,
+   "cap": 240,
+   "obj_net": 105.0,
+   "exp_pct": 0.08,
+   "gcp_pct": 0.0,
+   "ipo_capex": 0.0,
+   "rev0": 329.145,
+   "rev_prev": 256.118,
+   "ebitda0": 19.893,
+   "da0": 1.903,
+   "pat0": 11.495,
+   "nw0": 68.982,
+   "nd0": 117.88,
+   "nwc0": 72.279,
+   "nwc_prev": 56.831,
+   "capex0": 5.3,
+   "kd": 0.09,
+   "w_pe": 0.5,
+   "w_eve": 0.5,
+   "w_pb": 0.0
+  },
+  "drivers": {
+   "g1": [
+    0.12,
+    0.22,
+    0.28
+   ],
+   "g2": [
+    0.1,
+    0.18,
+    0.24
+   ],
+   "g3": [
+    0.08,
+    0.15,
+    0.2
+   ],
+   "g4": [
+    0.07,
+    0.12,
+    0.15
+   ],
+   "g5": [
+    0.06,
+    0.1,
+    0.12
+   ],
+   "m": [
+    0.055,
+    0.076,
+    0.095
+   ],
+   "nwc": [
+    0.28,
+    0.21,
+    0.18
+   ],
+   "roic": [
+    0.14,
+    0.16,
+    0.2
+   ]
+  },
+  "rationale": {
+   "g1": "Revenue from operations Rs 195.0 / 256.1 / 329.1 cr FY24-26 (+31.3%, +28.5%) and Rs 86.8 cr in Q1 FY27; machines sold 1,686 / 2,091 / 2,678 and 666 in Q1 (pp. 94, 215). Growth is volume-led across fiber laser (45% of FY26 revenue), CO2 laser, CNC routers, digital printers and consumables (25%) (p. 47). The Sanand unit (Rs 110.5 cr) adds capacity from FY28. Neutral 22% in FY27 fading to 10% by year 5; Bear 12% fading to 6% (capital-goods slowdown, Chinese competition); Bull 28% fading to 12%. Industry data from a D&B report commissioned and paid for by the company (p. 24): Indian CNC machine market about USD 2.0 bn in FY25, 15% CAGR FY21-25 (p. 277).",
+   "m": "Operating EBITDA (excludes other income) Rs 15.3 / 29.6 / 19.9 cr = 7.9% / 11.5% / 6.0% FY24-26 and 7.0% in Q1 FY27 (p. 215). FY24-25 margins are flattered by lease accounting: premises were on long leases (right-of-use depreciation, below EBITDA) until FY25, and on short-term rent (in other expenses) in FY26, when rent rose to Rs 6.3 cr from Rs 2.0 cr (pp. 96, 476). Deducting lease payments (Rs 3.2 / 3.4 cr) puts FY24-25 at about 6.4% and 10.4%, and FY26 at 5.9%; the three-year average on that rent-inclusive basis is about 7.6%. Neutral 7.6% (house rule: three-year average); Bear 5.5%; Bull 9.5% (back towards FY25).",
+   "nwc": "Working capital = trade receivables + inventories - trade payables - advances from customers: Rs 35.3 / 56.8 / 72.3 cr = 18.1% / 22.2% / 22.0% of revenue FY24-26 (three-year average 20.8%); Rs 81.4 cr at Jun-26 (pp. 92, 441). Inventory alone is Rs 113.9 cr (199 days of material cost in FY26, 226 days at Jun-26). The company's own working-capital plan in the Objects chapter rises to Rs 119.7 cr (FY27) and Rs 173.1 cr (FY28) on 213-218 inventory days, about 28-30% of the revenue its receivable days imply (pp. 203-205). Neutral 21% (three-year average, house rule); Bear 28% (the company's own FY27-28 plan); Bull 18%.",
+   "roic": "RoCE (issuer) 22.9% / 36.0% / 18.2% FY24-26 (p. 215). Terminal ROIC 16% Neutral, 14% Bear (about WACC), 20% Bull.",
+   "capex": "D&A Rs 1.9 cr in FY26 after right-of-use assets were derecognised (p. 476); all premises are rented on leases of under a year (p. 27). Capex Rs 7.2 / 1.7 / 15.7 cr FY24-26 (p. 96); FY26 includes about Rs 10.5 cr of Sanand work-in-progress (CWIP Rs 1.9 cr to Rs 12.3 cr, p. 92), which belongs to the IPO project, so organic FY26 capex is taken as Rs 5.3 cr. Sanand plant: Rs 110.5 cr in all, Rs 32.1 cr spent by 30-Sep-2026 (land Rs 16.7 cr), Rs 75.0 cr from the issue in FY27-28 (pp. 148, 150). Because the plant costs almost four times FY26 EBITDA, spreading its Rs 75 cr over years 1-2 makes the five-year cash flow negative in every case and the DCF meaningless (terminal value above 100% of EV). The Rs 75 cr is therefore deducted at once, as a commitment added to net debt, and left out of the explicit-period cash flow; the full net proceeds are credited. This is the same as the tool's Bear treatment (capex and its funding both excluded) and slightly more conservative than discounting the spend. Net debt at Mar-26: borrowings Rs 43.1 cr + lease Rs 0.4 cr - cash and bank Rs 0.6 cr = Rs 42.9 cr (p. 92); with the commitment, Rs 117.9 cr. PAT for relative value is FY26 PAT less the after-tax exchange gain (earnings-quality test). GCP (up to 25% of gross) is the residual, set at 0% in the objects-floor arithmetic.",
+   "relative": "Peers named by the RHP: MacPower CNC Machines and Jyoti CNC Automation, at the NSE close of 30-Sep-2026 (p. 214). Relative weights set to P/E 50% and EV/EBITDA 50%; P/B is left out because two-thirds of post-issue book would be issue cash (Rs 141 cr of about Rs 210 cr), which a peer P/B of 12x would capitalise as if it earned peer returns. No discount to the peer median is applied (house default), but the peers earn far higher margins: EBITDA 16.2% (MacPower) and 25.2% (Jyoti) against Mehta's 6.0% in FY26 (p. 218)."
+  },
+  "peers": [
+   [
+    "MacPower CNC Machines Ltd",
+    "Y",
+    "CNC machine tools (turning, machining centres) for SMEs; similar revenue (Rs 333 cr FY26), p. 214",
+    "Standalone",
+    2096.0,
+    1.0003,
+    0,
+    333.176,
+    53.819,
+    33.871,
+    175.22,
+    0.2726
+   ],
+   [
+    "Jyoti CNC Automation Ltd",
+    "Y",
+    "CNC machine tools, larger (Rs 2,093 cr FY26 revenue) with aerospace and defence customers, p. 214",
+    "Consolidated",
+    1039.85,
+    22.733,
+    null,
+    2093.13,
+    526.75,
+    336.0,
+    2000.73,
+    0.1515
+   ]
+  ]
+ },
+ "kpi": {
+  "ebitda": [
+   15.329,
+   29.561,
+   19.893
+  ],
+  "_cite": "Issuer KPI table (p. 215): EBITDA excludes other income and includes interest on lease liabilities."
+ },
+ "earnings_quality": {
+  "_note": "Pre-tax Rs crore by year [FY24, FY25, FY26]; negative reduces profit.",
+  "adjustments": [
+   {
+    "item": "Foreign-exchange gains in other income",
+    "short": "FX gains",
+    "pre_tax": [
+     -0.24,
+     -0.156,
+     -0.645
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "p. 442",
+    "reason": "Exchange fluctuation gains of Rs 0.24 / 0.16 / 0.65 cr FY24-26 (Rs 0.34 cr in Q1 FY27 alone) sit in other income; they follow the rupee, not operations, and the company is a net importer."
+   },
+   {
+    "item": "Expected credit loss charged",
+    "short": "ECL charge",
+    "pre_tax": [
+     0.159,
+     -0.194,
+     -0.848
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "p. 96",
+    "reason": "Expected credit loss of Rs 0.85 cr charged in FY26 (Rs 0.19 cr in FY25, a Rs 0.16 cr release in FY24); a real cost of selling on credit, shown for information and not adjusted."
+   }
+  ],
+  "checked": [
+   "Current tax 21-32% of PBT; tax paid in cash Rs 4.7 cr in FY26 (pp. 94, 96)",
+   "No development cost capitalised; intangibles Rs 0.2 cr (p. 92)",
+   "No exceptional items in any period (p. 94)",
+   "Warranty provision moves are small (Rs 0.06 cr in FY26, p. 96)",
+   "Q1 FY27 is not annualised"
+  ]
+ }
+}

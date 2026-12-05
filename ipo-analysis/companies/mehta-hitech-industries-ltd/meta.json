@@ -1,0 +1,107 @@
+{
+  "slug": "mehta-hitech-industries-ltd",
+  "company": "Mehta Hitech Industries Limited",
+  "platform": "Mainboard",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-12-01",
+  "doc_date": "2026-12-01",
+  "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
+  "sector": "Laser and CNC machinery: fiber and CO2 laser cutting and marking machines, CNC routers and digital printers, with consumables and service (Ahmedabad, Gujarat)",
+  "brlm": "Beeline Capital Advisors",
+  "issue_size_cr": 153.5,
+  "price_band": "Rs 225-240",
+  "open_date": "2026-12-08",
+  "close_date": "2026-12-10",
+  "allotment_date": "2026-12-11",
+  "listing_date": "2026-12-15",
+  "lot_size": 60,
+  "exchange": "NSE, BSE",
+  "depth": "Full",
+  "exit_route": "2-3 year hold (assumed)",
+  "status": "analysed",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 11.98,
+    "pat_basis": "restated consolidated, attributable to owners",
+    "eps_basic": 6.91,
+    "eps_diluted": 6.91,
+    "industry_pe": {
+      "high": 70.36,
+      "low": 61.9,
+      "avg": 66.13
+    },
+    "source": "RHP pp. 212-214 (Basis of Issue Price); PAT p. 94",
+    "note": "EPS is on weighted shares after the 13:1 bonus of Feb-2025 (1.73 crore weighted; 1.77 crore at year-end, after the Aug-Sep 2025 placement at Rs 190). FY26 PAT fell 35% from Rs 18.53 cr. The industry P/E is the two peers named by the RHP, MacPower CNC Machines (61.90x) and Jyoti CNC Automation (70.36x), at the NSE close of 30-Sep-2026 (p. 213). Band as announced by the company and reported (Upstox, Groww); the RHP prints [●].",
+    "pe_floor_basic": 32.56,
+    "pe_cap_basic": 34.73,
+    "pe_floor_diluted": 32.56,
+    "pe_cap_diluted": 34.73,
+    "floor": 225.0,
+    "cap": 240.0
+  },
+  "call": "Neutral",
+  "business_stage": "Scaling (revenue +28.5% in FY26 on 2,678 machines; Sanand plant under construction, Rs 110.5 cr)",
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor bidding 7-Dec-2026; allocation not yet published at writing"
+  },
+  "headline": "placeholder",
+  "red_flags": [],
+  "swot": {
+    "strengths": [],
+    "weaknesses": [],
+    "opportunities": [],
+    "threats": []
+  },
+  "files": {
+    "screening": "MEHTA_HITECH_INDUSTRIES__01_Screening.xlsx",
+    "anchor": "MEHTA_HITECH_INDUSTRIES__02_Anchor_QIB.xlsx",
+    "valuation": "MEHTA_HITECH_INDUSTRIES__03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "MEHTA_HITECH_INDUSTRIES__Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 37.0746,
+      "relative": 336.2152,
+      "blended": 186.6449,
+      "upside_floor": -0.1705,
+      "upside_cap": -0.2223
+    },
+    "neutral": {
+      "dcf": 82.1537,
+      "relative": 336.2152,
+      "blended": 209.1844,
+      "upside_floor": -0.0703,
+      "upside_cap": -0.1284
+    },
+    "flags": [
+      "AMBER: DCF and relative diverge by -75.6% - the divergence is the finding; name its cause",
+      "AMBER: TV above 75% of EV - DCF is mostly a terminal guess"
+    ],
+    "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
+    "objects_floor": 178.4403,
+    "bull": {
+      "dcf": 134.6456,
+      "relative": 336.2152,
+      "blended": 235.4304,
+      "upside_floor": 0.0464,
+      "upside_cap": -0.019
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 2,
+    "pass": 12,
+    "open": 2
+  },
+  "focus_top": [
+    "Cash flow vs profit",
+    "SME conditions",
+    "Valuation model guard"
+  ],
+  "analysed_on": "2026-12-05"
+}
