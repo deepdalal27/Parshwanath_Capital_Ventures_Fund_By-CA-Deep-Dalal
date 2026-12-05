@@ -370,10 +370,11 @@
       "listing_date": "2026-12-15",
       "price_band": "Rs 211-222",
       "lot_size": 67,
-      "source": "Price band Rs 211-222, lot 67, fresh Rs 800 cr + OFS Rs 175 cr per company announcement (as reported by BusinessToday/IPO Guru, 3-Dec-2026); RHP not yet located on SEBI or NSE archive",
+      "source": "NSE archive RHP (RHP_MILEGEARS.zip); price band Rs 211-222, lot 67, fresh Rs 800 cr + OFS Rs 175 cr per company announcement (as reported by BusinessToday/IPO Guru, 3-Dec-2026)",
       "status": "Upcoming",
       "slug": "milestone-gears-ltd",
-      "report": "to_do"
+      "report": "to_do",
+      "rhp_zip": "https://nsearchives.nseindia.com/content/ipo/RHP_MILEGEARS.zip"
     },
     {
       "company": "InCred Holdings Limited",
