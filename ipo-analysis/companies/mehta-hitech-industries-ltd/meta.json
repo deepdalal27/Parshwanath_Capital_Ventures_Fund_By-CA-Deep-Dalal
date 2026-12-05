@@ -1,136 +1,136 @@
 {
- "slug": "mehta-hitech-industries-ltd",
- "company": "Mehta Hitech Industries Limited",
- "platform": "Mainboard",
- "stage": "RHP",
- "rhp_read": true,
- "filed_on": "2026-12-01",
- "doc_date": "2026-12-01",
- "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
- "sector": "Laser and CNC machinery: fiber and CO2 laser cutting and marking machines, CNC routers and digital printers, with consumables and service (Ahmedabad, Gujarat)",
- "brlm": "Beeline Capital Advisors",
- "issue_size_cr": 153.5,
- "price_band": "Rs 225-240",
- "open_date": "2026-12-08",
- "close_date": "2026-12-10",
- "allotment_date": "2026-12-11",
- "listing_date": "2026-12-15",
- "lot_size": 60,
- "exchange": "NSE, BSE",
- "depth": "Full",
- "exit_route": "2-3 year hold (assumed)",
- "status": "analysed",
- "company_pe": {
-  "period": "FY26",
-  "pat_cr": 11.98,
-  "pat_basis": "restated consolidated, attributable to owners",
-  "eps_basic": 6.91,
-  "eps_diluted": 6.91,
-  "industry_pe": {
-   "high": 70.36,
-   "low": 61.9,
-   "avg": 66.13
+  "slug": "mehta-hitech-industries-ltd",
+  "company": "Mehta Hitech Industries Limited",
+  "platform": "Mainboard",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-12-01",
+  "doc_date": "2026-12-01",
+  "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
+  "sector": "Laser and CNC machinery: fiber and CO2 laser cutting and marking machines, CNC routers and digital printers, with consumables and service (Ahmedabad, Gujarat)",
+  "brlm": "Beeline Capital Advisors",
+  "issue_size_cr": 153.5,
+  "price_band": "Rs 225-240",
+  "open_date": "2026-12-08",
+  "close_date": "2026-12-10",
+  "allotment_date": "2026-12-11",
+  "listing_date": "2026-12-15",
+  "lot_size": 60,
+  "exchange": "NSE, BSE",
+  "depth": "Full",
+  "exit_route": "2-3 year hold (assumed)",
+  "status": "analysed",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 11.98,
+    "pat_basis": "restated consolidated, attributable to owners",
+    "eps_basic": 6.91,
+    "eps_diluted": 6.91,
+    "industry_pe": {
+      "high": 70.36,
+      "low": 61.9,
+      "avg": 66.13
+    },
+    "source": "RHP pp. 212-214 (Basis of Issue Price); PAT p. 94",
+    "note": "EPS is on weighted shares after the 13:1 bonus of Feb-2025 (1.73 crore weighted; 1.77 crore at year-end, after the Aug-Sep 2025 placement at Rs 190). FY26 PAT fell 35% from Rs 18.53 cr. The industry P/E is the two peers named by the RHP, MacPower CNC Machines (61.90x) and Jyoti CNC Automation (70.36x), at the NSE close of 30-Sep-2026 (p. 213). Band as announced by the company and reported (Upstox, Groww); the RHP prints [●].",
+    "pe_floor_basic": 32.56,
+    "pe_cap_basic": 34.73,
+    "pe_floor_diluted": 32.56,
+    "pe_cap_diluted": 34.73,
+    "floor": 225.0,
+    "cap": 240.0
   },
-  "source": "RHP pp. 212-214 (Basis of Issue Price); PAT p. 94",
-  "note": "EPS is on weighted shares after the 13:1 bonus of Feb-2025 (1.73 crore weighted; 1.77 crore at year-end, after the Aug-Sep 2025 placement at Rs 190). FY26 PAT fell 35% from Rs 18.53 cr. The industry P/E is the two peers named by the RHP, MacPower CNC Machines (61.90x) and Jyoti CNC Automation (70.36x), at the NSE close of 30-Sep-2026 (p. 213). Band as announced by the company and reported (Upstox, Groww); the RHP prints [●].",
-  "pe_floor_basic": 32.56,
-  "pe_cap_basic": 34.73,
-  "pe_floor_diluted": 32.56,
-  "pe_cap_diluted": 34.73,
-  "floor": 225.0,
-  "cap": 240.0
- },
- "call": "Neutral",
- "business_stage": "Scaling (revenue +28.5% in FY26 on 2,678 machines; Sanand plant under construction, Rs 110.5 cr)",
- "anchor": {
-  "amount_cr": null,
-  "investors": null,
-  "mf_share": null,
-  "source": "Anchor bidding 7-Dec-2026; allocation not yet published at writing"
- },
- "headline": "An Ahmedabad maker of laser cutting, CNC router and digital printing machines growing about 30% a year (FY26 revenue Rs 329 cr, 2,678 machines) on a thin and falling margin (EBITDA 6.0% in FY26, PAT down 35%), with profits locked in inventory (cumulative CFO 32% of PAT FY24-26), priced at 34.7x the company's own FY26 EPS and 50x adjusted post-issue earnings; fair value Rs 209 (Neutral), 12.8% below the Rs 240 cap.",
- "red_flags": [
-  "Revenue Rs 195.0 / 256.1 / 329.1 cr FY24-26 (+31.3%, +28.5%); Q1 FY27 Rs 86.8 cr; machines sold 1,686 / 2,091 / 2,678 (pp. 94, 215)",
-  "EBITDA margin 7.9% / 11.5% / 6.0% FY24-26 and 7.0% in Q1 FY27; FY26 PAT down 35% to Rs 12.0 cr as staff cost rose 32%, other expenses 48% and rent Rs 2.0 to Rs 6.3 cr (pp. 94, 215, 476)",
-  "CFO Rs 10.4 / -1.3 / 2.8 cr against PAT Rs 6.6 / 18.5 / 12.0 cr; Q1 FY27 CFO -Rs 3.5 cr; inventory Rs 113.9 cr at Mar-26 (199 days of material cost), Rs 135.1 cr at Jun-26 (pp. 92, 96)",
-  "Imports 36.4% of raw-material purchases, 86.5% of them from China, including laser sources and electronics (pp. 37-38)",
-  "Fresh issue Rs 153.5 cr at the cap: Rs 75.0 cr for the Rs 110.5 cr Sanand plant, Rs 30.0 cr working capital, GCP up to 25%; promoter group 95.2% to 69.9%, at a cost of about Rs 0.68 a share (pp. 147-150, 140)",
-  "Band Rs 225-240 = 34.7x the company's FY26 EPS of Rs 6.91, 50.2x adjusted post-issue; peers 61.9x and 70.4x on 16-25% EBITDA margins against Mehta's 6.0%; fair value Rs 189 / 209 / 235 (pp. 213-214)"
- ],
- "swot": {
-  "strengths": [
-   "Revenue CAGR 30% FY24-26 on volume: machines sold 1,686 to 2,678 (p. 215)",
-   "Broad range (fiber and CO2 laser, CNC routers, printers) with over 4,400 customers; top 10 only 16.2% of revenue (p. 28)",
-   "Consumables and service 25% of revenue, recurring (p. 47)",
-   "Customer advances Rs 30.0 cr fund part of working capital (p. 441)"
-  ],
-  "weaknesses": [
-   "EBITDA margin 6.0% in FY26, far below listed peers' 16-25% (pp. 215, 218)",
-   "Cumulative CFO 32% of PAT FY24-26; inventory 199-226 days of material cost (pp. 96, 204)",
-   "Employee attrition about 45% in FY26",
-   "Governance lapses: no independent directors or audit committee Aug-2024 to Jan-2025, compounding filed (p. 40)"
-  ],
-  "opportunities": [
-   "Sanand plant (Rs 110.5 cr) adds owned capacity from FY28 (p. 148)",
-   "Indian CNC machine market about USD 2.0 bn, 15% CAGR FY21-25 (D&B, commissioned by the company, p. 277)",
-   "Exports only 2.9% of revenue (p. 28)",
-   "Localising imported components"
-  ],
-  "threats": [
-   "86.5% of imports from China; tariff or supply disruption (p. 38)",
-   "Cheaper Chinese machines sold directly in India",
-   "Capital-goods cycle: SME customers defer purchases in a slowdown",
-   "Project delay or overrun at Sanand; Rs 75 cr is almost four years of FY26 EBITDA"
-  ]
- },
- "files": {
-  "screening": "MEHTA_HITECH_INDUSTRIES__01_Screening.xlsx",
-  "anchor": "MEHTA_HITECH_INDUSTRIES__02_Anchor_QIB.xlsx",
-  "valuation": "MEHTA_HITECH_INDUSTRIES__03_Valuation.xlsx",
-  "note": "note.md",
-  "pdf": "MEHTA_HITECH_INDUSTRIES__Report.pdf"
- },
- "model": {
-  "bear": {
-   "dcf": 42.1237,
-   "relative": 336.2152,
-   "blended": 189.1695,
-   "upside_floor": -0.1592,
-   "upside_cap": -0.2118
+  "call": "Neutral",
+  "business_stage": "Scaling (revenue +28.5% in FY26 on 2,678 machines; Sanand plant under construction, Rs 110.5 cr)",
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor bidding 7-Dec-2026; allocation not yet published at writing"
   },
-  "neutral": {
-   "dcf": 82.1537,
-   "relative": 336.2152,
-   "blended": 209.1844,
-   "upside_floor": -0.0703,
-   "upside_cap": -0.1284
-  },
-  "flags": [
-   "AMBER: DCF and relative diverge by -75.6% - the divergence is the finding; name its cause",
-   "AMBER: TV above 75% of EV - DCF is mostly a terminal guess"
+  "headline": "An Ahmedabad maker of laser cutting, CNC router and digital printing machines growing about 30% a year (FY26 revenue Rs 329 cr, 2,678 machines) on a thin and falling margin (EBITDA 6.0% in FY26, PAT down 35%), with profits locked in inventory (cumulative CFO 32% of PAT FY24-26), priced at 34.7x the company's own FY26 EPS and 50x adjusted post-issue earnings; fair value Rs 209 (Neutral), 12.8% below the Rs 240 cap.",
+  "red_flags": [
+    "Revenue Rs 195.0 / 256.1 / 329.1 cr FY24-26 (+31.3%, +28.5%); Q1 FY27 Rs 86.8 cr; machines sold 1,686 / 2,091 / 2,678 (pp. 94, 215)",
+    "EBITDA margin 7.9% / 11.5% / 6.0% FY24-26 and 7.0% in Q1 FY27; FY26 PAT down 35% to Rs 12.0 cr as staff cost rose 32%, other expenses 48% and rent Rs 2.0 to Rs 6.3 cr (pp. 94, 215, 476)",
+    "CFO Rs 10.4 / -1.3 / 2.8 cr against PAT Rs 6.6 / 18.5 / 12.0 cr; Q1 FY27 CFO -Rs 3.5 cr; inventory Rs 113.9 cr at Mar-26 (199 days of material cost), Rs 135.1 cr at Jun-26 (pp. 92, 96)",
+    "Imports 36.4% of raw-material purchases, 86.5% of them from China, including laser sources and electronics (pp. 37-38)",
+    "Fresh issue Rs 153.5 cr at the cap: Rs 75.0 cr for the Rs 110.5 cr Sanand plant, Rs 30.0 cr working capital, GCP up to 25%; promoter group 95.2% to 69.9%, at a cost of about Rs 0.68 a share (pp. 147-150, 140)",
+    "Band Rs 225-240 = 34.7x the company's FY26 EPS of Rs 6.91, 50.2x adjusted post-issue; peers 61.9x and 70.4x on 16-25% EBITDA margins against Mehta's 6.0%; fair value Rs 189 / 209 / 235 (pp. 213-214)"
   ],
-  "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
-  "objects_floor": 178.4403,
-  "bull": {
-   "dcf": 134.6456,
-   "relative": 336.2152,
-   "blended": 235.4304,
-   "upside_floor": 0.0464,
-   "upside_cap": -0.019
-  }
- },
- "counts": {
-  "fail": 0,
-  "watch": 2,
-  "pass": 12,
-  "open": 2
- },
- "focus_top": [
-  "Cash flow vs profit",
-  "SME conditions",
-  "Valuation model guard"
- ],
- "analysed_on": "2026-12-05",
- "call_basis": "At the Rs 240 upper band the Neutral fair value is Rs 209 (DCF Rs 82, relative Rs 336, blended 50:50), 12.8% below the price, inside the -10% to -30% Neutral limb; Bull Rs 235 is 1.9% below. At the Rs 225 floor Neutral is 7.0% below. Subscribe at about Rs 232 or below; Avoid above about Rs 299.",
- "reference_note": "Fair value Rs 189 / 209 / 235 (Bear / Neutral / Bull) against the Rs 240 cap (-21.2% / -12.8% / -1.9%)."
+  "swot": {
+    "strengths": [
+      "Revenue CAGR 30% FY24-26 on volume: machines sold 1,686 to 2,678 (p. 215)",
+      "Broad range (fiber and CO2 laser, CNC routers, printers) with over 4,400 customers; top 10 only 16.2% of revenue (p. 28)",
+      "Consumables and service 25% of revenue, recurring (p. 47)",
+      "Customer advances Rs 30.0 cr fund part of working capital (p. 441)"
+    ],
+    "weaknesses": [
+      "EBITDA margin 6.0% in FY26, far below listed peers' 16-25% (pp. 215, 218)",
+      "Cumulative CFO 32% of PAT FY24-26; inventory 199-226 days of material cost (pp. 96, 204)",
+      "Employee attrition about 45% in FY26",
+      "Governance lapses: no independent directors or audit committee Aug-2024 to Jan-2025, compounding filed (p. 40)"
+    ],
+    "opportunities": [
+      "Sanand plant (Rs 110.5 cr) adds owned capacity from FY28 (p. 148)",
+      "Indian CNC machine market about USD 2.0 bn, 15% CAGR FY21-25 (D&B, commissioned by the company, p. 277)",
+      "Exports only 2.9% of revenue (p. 28)",
+      "Localising imported components"
+    ],
+    "threats": [
+      "86.5% of imports from China; tariff or supply disruption (p. 38)",
+      "Cheaper Chinese machines sold directly in India",
+      "Capital-goods cycle: SME customers defer purchases in a slowdown",
+      "Project delay or overrun at Sanand; Rs 75 cr is almost four years of FY26 EBITDA"
+    ]
+  },
+  "files": {
+    "screening": "MEHTA_HITECH_INDUSTRIES__01_Screening.xlsx",
+    "anchor": "MEHTA_HITECH_INDUSTRIES__02_Anchor_QIB.xlsx",
+    "valuation": "MEHTA_HITECH_INDUSTRIES__03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "MEHTA_HITECH_INDUSTRIES__Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 42.1237,
+      "relative": 336.2152,
+      "blended": 189.1695,
+      "upside_floor": -0.1592,
+      "upside_cap": -0.2118
+    },
+    "neutral": {
+      "dcf": 82.1537,
+      "relative": 336.2152,
+      "blended": 209.1844,
+      "upside_floor": -0.0703,
+      "upside_cap": -0.1284
+    },
+    "flags": [
+      "AMBER: DCF and relative diverge by -75.6% - the divergence is the finding; name its cause",
+      "AMBER: TV above 75% of EV - DCF is mostly a terminal guess"
+    ],
+    "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
+    "objects_floor": 178.4403,
+    "bull": {
+      "dcf": 134.6456,
+      "relative": 336.2152,
+      "blended": 235.4304,
+      "upside_floor": 0.0464,
+      "upside_cap": -0.019
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 2,
+    "pass": 12,
+    "open": 2
+  },
+  "focus_top": [
+    "Cash flow vs profit",
+    "SME conditions",
+    "Valuation model guard"
+  ],
+  "analysed_on": "2026-12-05",
+  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the upper band of Rs 240 (as announced by the company and reported): Neutral fair value Rs 209.2 (DCF Rs 82.2 and relative Rs 336.2 blended 50:50) is 12.8% below the price, between -10% and -30%, so the Neutral limb applies; the Bull value Rs 235.4 is also below the price (-1.9%). At the Rs 225 floor the Neutral value is 7.0% below. It would read Subscribe at about Rs 232 or below and Avoid above about Rs 299. No material issue under the Fund's rules; the Aug-2024 to Jan-2025 board-composition lapse is being compounded and is a WATCH.",
+  "reference_note": "Band Rs 225-240, lot 60 (company announcement as reported; RHP prints [●]). At Rs 240: 2.41 crore shares after the issue (1.77 crore pre-issue + 0.64 crore fresh), market cap Rs 577 cr; P/E 48.2x FY26 PAT (50.2x adjusted); company's own P/E 34.7x (weighted pre-issue shares); P/B 2.75x post-issue net worth; EV/EBITDA 27.8x FY26."
 }

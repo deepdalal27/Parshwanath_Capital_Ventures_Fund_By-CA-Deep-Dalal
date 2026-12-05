@@ -1,7 +1,7 @@
 {
  "slug": "mehta-hitech-industries-ltd",
  "company": "Mehta Hitech Industries Limited",
- "generated": "2026-12-05T13:03Z",
+ "generated": "2026-12-05T13:05Z",
  "kpis": [
   {
    "label": "Revenue FY26",
@@ -67,7 +67,7 @@
    "label": "Reference price",
    "value": 240.0,
    "fmt": "rs",
-   "sub": "Rs 225-240"
+   "sub": "Band Rs 225-240, lot 60 (company announcement as reported; RHP prints [●]). At Rs 240: 2.41 crore shares after the issue (1.77 crore pre-issue + 0.64 crore fresh), market cap Rs 577 cr; P/E 48.2x FY26 PAT (50.2x adjusted); company's own P/E 34.7x (weighted pre-issue shares); P/B 2.75x post-issue net worth; EV/EBITDA 27.8x FY26."
   }
  ],
  "focus": [
@@ -358,7 +358,7 @@
   "reference": 240.0,
   "floor": 225.0,
   "cap": 240.0,
-  "reference_note": "Rs 225-240",
+  "reference_note": "Band Rs 225-240, lot 60 (company announcement as reported; RHP prints [●]). At Rs 240: 2.41 crore shares after the issue (1.77 crore pre-issue + 0.64 crore fresh), market cap Rs 577 cr; P/E 48.2x FY26 PAT (50.2x adjusted); company's own P/E 34.7x (weighted pre-issue shares); P/B 2.75x post-issue net worth; EV/EBITDA 27.8x FY26.",
   "scenarios": {
    "bear": {
     "dcf": 42.1237,
@@ -653,10 +653,30 @@
   "issues": []
  },
  "swot": {
-  "strengths": [],
-  "weaknesses": [],
-  "opportunities": [],
-  "threats": []
+  "strengths": [
+   "Revenue CAGR 30% FY24-26 on volume: machines sold 1,686 to 2,678 (p. 215)",
+   "Broad range (fiber and CO2 laser, CNC routers, printers) with over 4,400 customers; top 10 only 16.2% of revenue (p. 28)",
+   "Consumables and service 25% of revenue, recurring (p. 47)",
+   "Customer advances Rs 30.0 cr fund part of working capital (p. 441)"
+  ],
+  "weaknesses": [
+   "EBITDA margin 6.0% in FY26, far below listed peers' 16-25% (pp. 215, 218)",
+   "Cumulative CFO 32% of PAT FY24-26; inventory 199-226 days of material cost (pp. 96, 204)",
+   "Employee attrition about 45% in FY26",
+   "Governance lapses: no independent directors or audit committee Aug-2024 to Jan-2025, compounding filed (p. 40)"
+  ],
+  "opportunities": [
+   "Sanand plant (Rs 110.5 cr) adds owned capacity from FY28 (p. 148)",
+   "Indian CNC machine market about USD 2.0 bn, 15% CAGR FY21-25 (D&B, commissioned by the company, p. 277)",
+   "Exports only 2.9% of revenue (p. 28)",
+   "Localising imported components"
+  ],
+  "threats": [
+   "86.5% of imports from China; tariff or supply disruption (p. 38)",
+   "Cheaper Chinese machines sold directly in India",
+   "Capital-goods cycle: SME customers defer purchases in a slowdown",
+   "Project delay or overrun at Sanand; Rs 75 cr is almost four years of FY26 EBITDA"
+  ]
  },
  "earnings_quality": {
   "years": [
