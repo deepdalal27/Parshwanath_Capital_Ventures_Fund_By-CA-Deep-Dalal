@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-05T04:25Z",
+  "updated": "2026-12-05T13:03Z",
   "issuers": [
+    {
+      "slug": "mehta-hitech-industries-ltd",
+      "company": "Mehta Hitech Industries Limited",
+      "platform": "Mainboard",
+      "stage": "RHP",
+      "filed_on": "2026-12-01",
+      "analysed_on": "2026-12-05",
+      "sector": "Laser and CNC machinery: fiber and CO2 laser cutting and marking machines, CNC routers and digital printers, with consumables and service (Ahmedabad, Gujarat)",
+      "brlm": "Beeline Capital Advisors",
+      "issue_size_cr": 153.5,
+      "price_band": "Rs 225-240",
+      "open_date": "2026-12-08",
+      "close_date": "2026-12-10",
+      "allotment_date": "2026-12-11",
+      "listing_date": "2026-12-15",
+      "lot_size": 60,
+      "exchange": "NSE, BSE",
+      "depth": "Full",
+      "rhp_read": true,
+      "company_pe": {
+        "period": "FY26",
+        "pat_cr": 11.98,
+        "pat_basis": "restated consolidated, attributable to owners",
+        "eps_basic": 6.91,
+        "eps_diluted": 6.91,
+        "industry_pe": {
+          "high": 70.36,
+          "low": 61.9,
+          "avg": 66.13
+        },
+        "source": "RHP pp. 212-214 (Basis of Issue Price); PAT p. 94",
+        "note": "EPS is on weighted shares after the 13:1 bonus of Feb-2025 (1.73 crore weighted; 1.77 crore at year-end, after the Aug-Sep 2025 placement at Rs 190). FY26 PAT fell 35% from Rs 18.53 cr. The industry P/E is the two peers named by the RHP, MacPower CNC Machines (61.90x) and Jyoti CNC Automation (70.36x), at the NSE close of 30-Sep-2026 (p. 213). Band as announced by the company and reported (Upstox, Groww); the RHP prints [●].",
+        "pe_floor_basic": 32.56,
+        "pe_cap_basic": 34.73,
+        "pe_floor_diluted": 32.56,
+        "pe_cap_diluted": 34.73,
+        "floor": 225.0,
+        "cap": 240.0
+      },
+      "call": "Neutral",
+      "business_stage": "Scaling (revenue +28.5% in FY26 on 2,678 machines; Sanand plant under construction, Rs 110.5 cr)",
+      "headline": "placeholder",
+      "red_flags": [],
+      "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
+      "status": "analysed",
+      "counts": {
+        "fail": 0,
+        "watch": 2,
+        "pass": 12,
+        "open": 2
+      },
+      "focus_top": [
+        "Cash flow vs profit",
+        "SME conditions",
+        "Valuation model guard"
+      ],
+      "neutral": {
+        "dcf": 82.1537,
+        "relative": 336.2152,
+        "blended": 209.1844,
+        "upside_floor": -0.0703,
+        "upside_cap": -0.1284
+      },
+      "bear": 189.1695,
+      "bull": 235.4304,
+      "pdf": "MEHTA_HITECH_INDUSTRIES__Report.pdf",
+      "pe_reported": 48.19,
+      "pe_adjusted": 50.22,
+      "eq_material": false
+    },
     {
       "slug": "gujarat-victory-forgings-ltd",
       "company": "Gujarat Victory Forgings Limited",

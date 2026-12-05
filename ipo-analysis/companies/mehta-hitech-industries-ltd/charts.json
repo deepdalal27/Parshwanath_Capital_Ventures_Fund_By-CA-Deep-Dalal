@@ -1,7 +1,7 @@
 {
  "slug": "mehta-hitech-industries-ltd",
  "company": "Mehta Hitech Industries Limited",
- "generated": "2026-12-05T04:22Z",
+ "generated": "2026-12-05T13:03Z",
  "kpis": [
   {
    "label": "Revenue FY26",
@@ -74,14 +74,14 @@
   {
    "level": "WATCH",
    "title": "Cash flow vs profit",
-   "detail": "CFO Rs 10.4 / -1.3 / 2.8 cr FY24-26 against PAT Rs 6.6 / 18.5 / 12.0 cr: cumulative CFO 32% of PAT; Q1 FY27 CFO -Rs 3.5 cr. Inventory rose Rs 55.6 cr to Rs 113.9 cr over FY24-26 (126 days of FY26 revenue) and to Rs 135.1 cr at Jun-26; trade payables and customer advances (Rs 30.0 cr at Mar-26) fund part of it. Working capital is the issue's second object (Rs 30 cr).",
-   "page": "pp. 28, 96"
+   "detail": "CFO Rs 10.4 / -1.3 / 2.8 cr FY24-26 against PAT Rs 6.6 / 18.5 / 12.0 cr: cumulative CFO 32% of PAT; Q1 FY27 CFO -Rs 3.5 cr. Inventory rose from Rs 55.6 cr to Rs 113.9 cr over FY24-26 (159 to 199 days of material cost) and to Rs 135.1 cr (226 days) at Jun-26; trade payables and customer advances (Rs 30.0 cr at Mar-26) fund part of it. The stated reason is growth and a 450-SKU range; working capital is the issue's second object (Rs 30 cr).",
+   "page": "pp. 28, 96, 204"
   },
   {
    "level": "WATCH",
    "title": "SME conditions",
-   "detail": "Statutory auditor changed in the last three years (Shah Sanghvi & Associates to Talati and Talati LLP); FY25 comparatives were first prepared under Indian GAAP and converted to Ind AS.",
-   "page": "p. 65"
+   "detail": "Statutory auditor changed in the last three years (Shah Sanghvi & Associates to Talati and Talati LLP); FY25 comparatives first prepared under Indian GAAP. Suo moto compounding applications filed with the RoC for not appointing independent directors and not forming the audit and nomination committees between Aug-2024 and Jan-2025, and for an FY24 CSR shortfall; some MCA forms filed late.",
+   "page": "pp. 40, 65"
   },
   {
    "level": "GUARD",
@@ -126,8 +126,8 @@
   },
   {
    "title": "Objects arithmetic as price floor",
-   "detail": "Fresh issue Rs 153.5 cr at the cap: Sanand plant capex Rs 75.0 cr from the issue (total cost Rs 110.5 cr, Rs 32.1 cr already spent by 30-Sep-2026 from internal accruals and borrowings, Rs 3.5 cr more from those sources), working capital Rs 30.0 cr, general corporate purposes up to 25% of gross. Issue expenses [●]; at 8% about Rs 12.3 cr, leaving about Rs 36 cr for GCP. Cost vetted by Infomerics; not appraised by a bank. Monitoring agency Crisil Ratings.",
-   "page": "pp. 147-148, 207"
+   "detail": "Fresh issue Rs 153.5 cr at the cap: Sanand plant capex Rs 75.0 cr from the issue (total cost Rs 110.5 cr; Rs 32.1 cr incl. land already spent by 30-Sep-2026 from internal accruals and borrowings; Rs 3.5 cr more from those sources), working capital Rs 30.0 cr, general corporate purposes up to 25% of gross. Issue expenses [●]; at 8% about Rs 12.3 cr, leaving about Rs 36 cr for GCP. Cost vetted by Infomerics; not appraised by a bank. Monitoring agency Crisil Ratings.",
+   "page": "pp. 147-150, 207"
   },
   {
    "title": "Revaluation reserve",
@@ -182,8 +182,8 @@
    "id": "2",
    "check": "Cash flow vs profit",
    "status": "WATCH",
-   "page": "pp. 28, 96",
-   "finding": "CFO Rs 10.4 / -1.3 / 2.8 cr FY24-26 against PAT Rs 6.6 / 18.5 / 12.0 cr: cumulative CFO 32% of PAT; Q1 FY27 CFO -Rs 3.5 cr. Inventory rose Rs 55.6 cr to Rs 113.9 cr over FY24-26 (126 days of FY26 revenue) and to Rs 135.1 cr at Jun-26; trade payables and customer advances (Rs 30.0 cr at Mar-26) fund part of it. Working capital is the issue's second object (Rs 30 cr)."
+   "page": "pp. 28, 96, 204",
+   "finding": "CFO Rs 10.4 / -1.3 / 2.8 cr FY24-26 against PAT Rs 6.6 / 18.5 / 12.0 cr: cumulative CFO 32% of PAT; Q1 FY27 CFO -Rs 3.5 cr. Inventory rose from Rs 55.6 cr to Rs 113.9 cr over FY24-26 (159 to 199 days of material cost) and to Rs 135.1 cr (226 days) at Jun-26; trade payables and customer advances (Rs 30.0 cr at Mar-26) fund part of it. The stated reason is growth and a 450-SKU range; working capital is the issue's second object (Rs 30 cr)."
   },
   {
    "id": "3",
@@ -203,8 +203,8 @@
    "id": "5",
    "check": "Objects arithmetic as price floor",
    "status": "PASS",
-   "page": "pp. 147-148, 207",
-   "finding": "Fresh issue Rs 153.5 cr at the cap: Sanand plant capex Rs 75.0 cr from the issue (total cost Rs 110.5 cr, Rs 32.1 cr already spent by 30-Sep-2026 from internal accruals and borrowings, Rs 3.5 cr more from those sources), working capital Rs 30.0 cr, general corporate purposes up to 25% of gross. Issue expenses [●]; at 8% about Rs 12.3 cr, leaving about Rs 36 cr for GCP. Cost vetted by Infomerics; not appraised by a bank. Monitoring agency Crisil Ratings."
+   "page": "pp. 147-150, 207",
+   "finding": "Fresh issue Rs 153.5 cr at the cap: Sanand plant capex Rs 75.0 cr from the issue (total cost Rs 110.5 cr; Rs 32.1 cr incl. land already spent by 30-Sep-2026 from internal accruals and borrowings; Rs 3.5 cr more from those sources), working capital Rs 30.0 cr, general corporate purposes up to 25% of gross. Issue expenses [●]; at 8% about Rs 12.3 cr, leaving about Rs 36 cr for GCP. Cost vetted by Infomerics; not appraised by a bank. Monitoring agency Crisil Ratings."
   },
   {
    "id": "6",
@@ -273,8 +273,8 @@
    "id": "R5",
    "check": "SME conditions",
    "status": "WATCH",
-   "page": "p. 65",
-   "finding": "Statutory auditor changed in the last three years (Shah Sanghvi & Associates to Talati and Talati LLP); FY25 comparatives were first prepared under Indian GAAP and converted to Ind AS."
+   "page": "pp. 40, 65",
+   "finding": "Statutory auditor changed in the last three years (Shah Sanghvi & Associates to Talati and Talati LLP); FY25 comparatives first prepared under Indian GAAP. Suo moto compounding applications filed with the RoC for not appointing independent directors and not forming the audit and nomination committees between Aug-2024 and Jan-2025, and for an FY24 CSR shortfall; some MCA forms filed late."
   },
   {
    "id": "R6",
@@ -361,11 +361,11 @@
   "reference_note": "Rs 225-240",
   "scenarios": {
    "bear": {
-    "dcf": 37.0746,
+    "dcf": 42.1237,
     "relative": 336.2152,
-    "blended": 186.6449,
-    "upside_floor": -0.1705,
-    "upside_cap": -0.2223
+    "blended": 189.1695,
+    "upside_floor": -0.1592,
+    "upside_cap": -0.2118
    },
    "neutral": {
     "dcf": 82.1537,

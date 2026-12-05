@@ -146,8 +146,8 @@
    },
    "2": {
     "status": "WATCH",
-    "page": "pp. 28, 96",
-    "finding": "CFO Rs 10.4 / -1.3 / 2.8 cr FY24-26 against PAT Rs 6.6 / 18.5 / 12.0 cr: cumulative CFO 32% of PAT; Q1 FY27 CFO -Rs 3.5 cr. Inventory rose Rs 55.6 cr to Rs 113.9 cr over FY24-26 (126 days of FY26 revenue) and to Rs 135.1 cr at Jun-26; trade payables and customer advances (Rs 30.0 cr at Mar-26) fund part of it. Working capital is the issue's second object (Rs 30 cr)."
+    "page": "pp. 28, 96, 204",
+    "finding": "CFO Rs 10.4 / -1.3 / 2.8 cr FY24-26 against PAT Rs 6.6 / 18.5 / 12.0 cr: cumulative CFO 32% of PAT; Q1 FY27 CFO -Rs 3.5 cr. Inventory rose from Rs 55.6 cr to Rs 113.9 cr over FY24-26 (159 to 199 days of material cost) and to Rs 135.1 cr (226 days) at Jun-26; trade payables and customer advances (Rs 30.0 cr at Mar-26) fund part of it. The stated reason is growth and a 450-SKU range; working capital is the issue's second object (Rs 30 cr)."
    },
    "3": {
     "status": "PASS",
@@ -161,8 +161,8 @@
    },
    "5": {
     "status": "PASS",
-    "page": "pp. 147-148, 207",
-    "finding": "Fresh issue Rs 153.5 cr at the cap: Sanand plant capex Rs 75.0 cr from the issue (total cost Rs 110.5 cr, Rs 32.1 cr already spent by 30-Sep-2026 from internal accruals and borrowings, Rs 3.5 cr more from those sources), working capital Rs 30.0 cr, general corporate purposes up to 25% of gross. Issue expenses [●]; at 8% about Rs 12.3 cr, leaving about Rs 36 cr for GCP. Cost vetted by Infomerics; not appraised by a bank. Monitoring agency Crisil Ratings."
+    "page": "pp. 147-150, 207",
+    "finding": "Fresh issue Rs 153.5 cr at the cap: Sanand plant capex Rs 75.0 cr from the issue (total cost Rs 110.5 cr; Rs 32.1 cr incl. land already spent by 30-Sep-2026 from internal accruals and borrowings; Rs 3.5 cr more from those sources), working capital Rs 30.0 cr, general corporate purposes up to 25% of gross. Issue expenses [●]; at 8% about Rs 12.3 cr, leaving about Rs 36 cr for GCP. Cost vetted by Infomerics; not appraised by a bank. Monitoring agency Crisil Ratings."
    },
    "6": {
     "status": "PASS",
@@ -211,8 +211,8 @@
    },
    "R5": {
     "status": "WATCH",
-    "page": "p. 65",
-    "finding": "Statutory auditor changed in the last three years (Shah Sanghvi & Associates to Talati and Talati LLP); FY25 comparatives were first prepared under Indian GAAP and converted to Ind AS."
+    "page": "pp. 40, 65",
+    "finding": "Statutory auditor changed in the last three years (Shah Sanghvi & Associates to Talati and Talati LLP); FY25 comparatives first prepared under Indian GAAP. Suo moto compounding applications filed with the RoC for not appointing independent directors and not forming the audit and nomination committees between Aug-2024 and Jan-2025, and for an FY24 CSR shortfall; some MCA forms filed late."
    },
    "R6": {
     "status": "OPEN",
@@ -367,7 +367,7 @@
     0.095
    ],
    "nwc": [
-    0.28,
+    0.25,
     0.21,
     0.18
    ],
@@ -378,12 +378,12 @@
    ]
   },
   "rationale": {
-   "g1": "Revenue from operations Rs 195.0 / 256.1 / 329.1 cr FY24-26 (+31.3%, +28.5%) and Rs 86.8 cr in Q1 FY27; machines sold 1,686 / 2,091 / 2,678 and 666 in Q1 (pp. 94, 215). Growth is volume-led across fiber laser (45% of FY26 revenue), CO2 laser, CNC routers, digital printers and consumables (25%) (p. 47). The Sanand unit (Rs 110.5 cr) adds capacity from FY28. Neutral 22% in FY27 fading to 10% by year 5; Bear 12% fading to 6% (capital-goods slowdown, Chinese competition); Bull 28% fading to 12%. Industry data from a D&B report commissioned and paid for by the company (p. 24): Indian CNC machine market about USD 2.0 bn in FY25, 15% CAGR FY21-25 (p. 277).",
+   "g1": "Revenue from operations Rs 195.0 / 256.1 / 329.1 cr FY24-26 (+31.3%, +28.5%) and Rs 86.8 cr in Q1 FY27; machines sold 1,686 / 2,091 / 2,678 and 666 in Q1 (pp. 94, 215). Growth is volume-led across fiber laser (45% of FY26 revenue), CO2 laser, CNC routers, digital printers and consumables (25%) (p. 47). The Sanand unit (Rs 110.5 cr) adds capacity from FY28; the company's working-capital plan implies about 30% growth in FY27 (pp. 203-204). Neutral 22% in FY27 fading to 10% by year 5; Bear 12% fading to 6% (capital-goods slowdown, Chinese competition); Bull 28% fading to 12%. Industry data from a D&B report commissioned and paid for by the company (p. 24): Indian CNC machine market about USD 2.0 bn in FY25, 15% CAGR FY21-25 (p. 277).",
    "m": "Operating EBITDA (excludes other income) Rs 15.3 / 29.6 / 19.9 cr = 7.9% / 11.5% / 6.0% FY24-26 and 7.0% in Q1 FY27 (p. 215). FY24-25 margins are flattered by lease accounting: premises were on long leases (right-of-use depreciation, below EBITDA) until FY25, and on short-term rent (in other expenses) in FY26, when rent rose to Rs 6.3 cr from Rs 2.0 cr (pp. 96, 476). Deducting lease payments (Rs 3.2 / 3.4 cr) puts FY24-25 at about 6.4% and 10.4%, and FY26 at 5.9%; the three-year average on that rent-inclusive basis is about 7.6%. Neutral 7.6% (house rule: three-year average); Bear 5.5%; Bull 9.5% (back towards FY25).",
-   "nwc": "Working capital = trade receivables + inventories - trade payables - advances from customers: Rs 35.3 / 56.8 / 72.3 cr = 18.1% / 22.2% / 22.0% of revenue FY24-26 (three-year average 20.8%); Rs 81.4 cr at Jun-26 (pp. 92, 441). Inventory alone is Rs 113.9 cr (199 days of material cost in FY26, 226 days at Jun-26). The company's own working-capital plan in the Objects chapter rises to Rs 119.7 cr (FY27) and Rs 173.1 cr (FY28) on 213-218 inventory days, about 28-30% of the revenue its receivable days imply (pp. 203-205). Neutral 21% (three-year average, house rule); Bear 28% (the company's own FY27-28 plan); Bull 18%.",
+   "nwc": "Working capital = trade receivables + inventories - trade payables - advances from customers: Rs 35.3 / 56.8 / 72.3 cr = 18.1% / 22.2% / 22.0% of revenue FY24-26 (three-year average 20.8%); Rs 81.4 cr at Jun-26, 23.5% of annualised Q1 revenue (pp. 92, 441). Inventory alone is Rs 113.9 cr (199 days of material cost in FY26, 226 days at Jun-26). The company's own working-capital plan in the Objects chapter rises to Rs 119.7 cr (FY27) and Rs 173.1 cr (FY28) on 213-218 inventory days, about 28-30% of the revenue its receivable days imply (pp. 203-205). Neutral 21% (three-year average, house rule); Bear 25% (above every actual year and the Jun-26 run-rate); Bull 18%. At the company's own 28-30% the Bear DCF has negative five-year cash flow and is not meaningful; the sensitivity grid shows the value at 27%.",
    "roic": "RoCE (issuer) 22.9% / 36.0% / 18.2% FY24-26 (p. 215). Terminal ROIC 16% Neutral, 14% Bear (about WACC), 20% Bull.",
    "capex": "D&A Rs 1.9 cr in FY26 after right-of-use assets were derecognised (p. 476); all premises are rented on leases of under a year (p. 27). Capex Rs 7.2 / 1.7 / 15.7 cr FY24-26 (p. 96); FY26 includes about Rs 10.5 cr of Sanand work-in-progress (CWIP Rs 1.9 cr to Rs 12.3 cr, p. 92), which belongs to the IPO project, so organic FY26 capex is taken as Rs 5.3 cr. Sanand plant: Rs 110.5 cr in all, Rs 32.1 cr spent by 30-Sep-2026 (land Rs 16.7 cr), Rs 75.0 cr from the issue in FY27-28 (pp. 148, 150). Because the plant costs almost four times FY26 EBITDA, spreading its Rs 75 cr over years 1-2 makes the five-year cash flow negative in every case and the DCF meaningless (terminal value above 100% of EV). The Rs 75 cr is therefore deducted at once, as a commitment added to net debt, and left out of the explicit-period cash flow; the full net proceeds are credited. This is the same as the tool's Bear treatment (capex and its funding both excluded) and slightly more conservative than discounting the spend. Net debt at Mar-26: borrowings Rs 43.1 cr + lease Rs 0.4 cr - cash and bank Rs 0.6 cr = Rs 42.9 cr (p. 92); with the commitment, Rs 117.9 cr. PAT for relative value is FY26 PAT less the after-tax exchange gain (earnings-quality test). GCP (up to 25% of gross) is the residual, set at 0% in the objects-floor arithmetic.",
-   "relative": "Peers named by the RHP: MacPower CNC Machines and Jyoti CNC Automation, at the NSE close of 30-Sep-2026 (p. 214). Relative weights set to P/E 50% and EV/EBITDA 50%; P/B is left out because two-thirds of post-issue book would be issue cash (Rs 141 cr of about Rs 210 cr), which a peer P/B of 12x would capitalise as if it earned peer returns. No discount to the peer median is applied (house default), but the peers earn far higher margins: EBITDA 16.2% (MacPower) and 25.2% (Jyoti) against Mehta's 6.0% in FY26 (p. 218)."
+   "relative": "Peers named by the RHP: MacPower CNC Machines and Jyoti CNC Automation, at the NSE close of 30-Sep-2026 (p. 214). Relative weights set to P/E 50% and EV/EBITDA 50%; P/B is left out because two-thirds of post-issue book would be issue cash (Rs 141 cr of about Rs 210 cr), which a peer P/B of 12x would capitalise as if it earned peer returns (that leg alone would give about Rs 1,039 a share). No discount to the peer median is applied (house default), but the peers earn far higher margins: EBITDA 16.2% (MacPower) and 25.2% (Jyoti) against Mehta's 6.0% in FY26 (p. 218)."
   },
   "peers": [
    [
