@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:14Z",
+  "updated": "2026-12-05T04:25Z",
   "issuers": [
     {
       "slug": "gujarat-victory-forgings-ltd",
@@ -154,6 +154,79 @@
       "pe_reported": 53.28,
       "pe_adjusted": 53.59,
       "eq_material": false
+    },
+    {
+      "slug": "travelstack-tech-ltd",
+      "company": "Travelstack Tech Limited",
+      "platform": "Mainboard",
+      "stage": "RHP",
+      "filed_on": "2026-11-27",
+      "analysed_on": "2026-12-05",
+      "sector": "Corporate travel management platform (TravelPlus, hotels-focused) and private-label economy hotel brands FabHotels and Via (Gurugram)",
+      "brlm": "Motilal Oswal Investment Advisors; IIFL Capital Services; Nuvama Wealth Management",
+      "issue_size_cr": 662.65,
+      "price_band": "Rs 166-175",
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "allotment_date": "2026-12-09",
+      "listing_date": "2026-12-11",
+      "lot_size": 85,
+      "exchange": "NSE, BSE",
+      "depth": "Full",
+      "rhp_read": true,
+      "company_pe": {
+        "period": "FY26",
+        "pat_cr": 43.16,
+        "pat_basis": "restated standalone; includes a Rs 37.54 cr deferred tax credit",
+        "eps_basic": 3.05,
+        "eps_diluted": 2.86,
+        "industry_pe": null,
+        "source": "RHP pp. 158-159 (Basis for Offer Price); PAT p. 72",
+        "note": "The RHP states there are no listed companies in India or globally with a comparable business model, so no industry P/E is given (p. 159). FY26 PAT of Rs 43.16 cr includes a one-off Rs 37.54 cr deferred tax credit; pre-tax profit was Rs 5.61 cr. Band as announced by the company and reported (Business Standard, IPO Guru); the RHP prints [●].",
+        "pe_floor_basic": 54.43,
+        "pe_cap_basic": 57.38,
+        "pe_floor_diluted": 58.04,
+        "pe_cap_diluted": 61.19,
+        "floor": 166.0,
+        "cap": 175.0
+      },
+      "call": "Avoid",
+      "business_stage": "Early profitability (first pre-tax profit FY26: Rs 5.6 cr on Rs 968 cr revenue; operating EBITDA 1.1% of revenue; cash flow from operations negative every year)",
+      "headline": "A hotels-focused corporate travel platform (TravelPlus) plus the FabHotels and Via private-label brands, growing about 30% a year but earning a 1-2% operating margin on gross revenue and consuming cash as it grows; at Rs 175 it is priced at Rs 2,755 cr, 65x FY26 PAT that is mostly a one-off deferred tax credit (569x adjusted), so the DCF value of Rs 16 is 91% below the cap.",
+      "red_flags": [
+        "Revenue Rs 547.8 / 716.4 / 968.1 cr FY24-26 (+31%, +35%), booked gross; take rate Rs 177.5 cr (17.0% of GTV) in FY26, falling to 16.0% in Q1 FY27; Q1 FY27 revenue Rs 233.3 cr, below the FY26 quarterly average (pp. 72, 210)",
+        "FY26 PAT Rs 43.2 cr includes a one-off Rs 37.5 cr deferred tax credit; pre-tax profit Rs 5.6 cr; adjusted PAT Rs 4.9 cr (p. 72)",
+        "Cash flow from operations Rs -55.1 / -14.3 / -35.9 cr FY24-26 and Rs -5.2 cr in Q1 FY27; receivables Rs 58 cr to Rs 111 cr (FY24 to Jun-26); short-term borrowings Rs 16 cr to Rs 99 cr (pp. 70, 74)",
+        "Offer Rs 662.65 cr at the cap: 70% is OFS (Rs 462.65 cr) by two promoters (cost Rs 0.18 a share) and nine investors (cost Rs 14.71-75.67 a share); fresh Rs 200 cr for working capital Rs 108 cr and debt Rs 36 cr (pp. 1, 144)",
+        "Issue under Regulation 6(2) (no profit track record): at least 75% to QIBs, retail at most 10%; promoters about 17% after the issue (pp. 1, 127)",
+        "Band Rs 166-175 = company's own P/E 57.4x basic / 61.2x diluted; 65.0x on post-issue diluted shares; no listed peer per the RHP; DCF fair value Rs 11 / 16 / 24"
+      ],
+      "doc_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html",
+      "status": "analysed",
+      "counts": {
+        "fail": 0,
+        "watch": 7,
+        "pass": 7,
+        "open": 2
+      },
+      "focus_top": [
+        "Cash flow vs profit",
+        "Current vs deferred tax",
+        "Customer / supplier / geographic concentration"
+      ],
+      "neutral": {
+        "dcf": 16.3236,
+        "relative": null,
+        "blended": 16.3236,
+        "upside_floor": -0.9017,
+        "upside_cap": -0.9067
+      },
+      "bear": 10.8369,
+      "bull": 24.0431,
+      "pdf": "TRAVELSTACK_TECH_LTD_Report.pdf",
+      "pe_reported": 65.0,
+      "pe_adjusted": 569.01,
+      "eq_material": true
     },
     {
       "slug": "encube-ethicals-ltd",

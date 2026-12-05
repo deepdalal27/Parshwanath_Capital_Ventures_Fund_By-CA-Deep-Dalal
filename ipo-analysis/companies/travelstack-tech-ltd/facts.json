@@ -1,0 +1,449 @@
+{
+ "_source": "RHP dated 27-Nov-2026 (SEBI filing 103325). Restated standalone financial information FY24, FY25, FY26 and Q1 FY27 (three months to 30-Jun-2026), Rs million converted to Rs crore; printed page numbers cited (printed page = PDF page - 6). Price band Rs 166-175 and lot 85 from the company's announcement as reported (Business Standard, IPO Guru, 1-Dec-2026); the RHP prints [●]. Fresh issue of Rs 200 cr and an offer for sale of 2,64,37,236 shares by two promoters and nine investors. This report was published on 5-Dec-2026, after the issue opened on 4-Dec-2026.",
+ "screening": {
+  "basis": {
+   "name": "Travelstack Tech Limited",
+   "platform": "Mainboard",
+   "stage": "RHP",
+   "doc_date": "2026-11-27",
+   "aud_to": "2026-06-30",
+   "band": "No",
+   "brlm": "Motilal Oswal Investment Advisors; IIFL Capital Services; Nuvama Wealth Management",
+   "outside": "Price band Rs 166-175 and lot 85 from the company's announcement as reported (Business Standard, IPO Guru); RHP prints [●]. Report published after the issue opened (4-Dec-2026)",
+   "bid_cat": "Anchor",
+   "exit": "2-3 year hold (assumed)"
+  },
+  "items": {
+   "rev": [
+    547.77,
+    716.35,
+    968.12,
+    233.35
+   ],
+   "oth": [
+    11.31,
+    8.87,
+    6.95,
+    2.72
+   ],
+   "pbt": [
+    -114.07,
+    -6.27,
+    5.61,
+    2.97
+   ],
+   "ctax": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "dtax": [
+    0,
+    0,
+    -37.54,
+    0
+   ],
+   "pat": [
+    -114.07,
+    -6.27,
+    43.16,
+    2.97
+   ],
+   "cfo": [
+    -55.09,
+    -14.3,
+    -35.88,
+    -5.16
+   ],
+   "rpt_s": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "rpt_p": [
+    2.4,
+    2.4,
+    2.65,
+    0.76
+   ],
+   "nw": [
+    -572.81,
+    130.74,
+    193.45,
+    198.23
+   ],
+   "recv": [
+    57.95,
+    71.29,
+    95.55,
+    111.21
+   ],
+   "inv": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pay": [
+    23.76,
+    18.14,
+    16.38,
+    19.02
+   ],
+   "cl": [
+    null,
+    null,
+    null,
+    24.95
+   ],
+   "gw": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reval": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cites": {
+   "rev": "p. 72",
+   "oth": "p. 72",
+   "pbt": "p. 72 (after exceptional loss on CCPS remeasurement Rs 89.50 cr FY24, Rs 1.53 cr FY25)",
+   "ctax": "p. 72 (no current tax: brought-forward losses)",
+   "dtax": "p. 72 (FY26 deferred tax credit Rs 37.54 cr on recognising a deferred tax asset)",
+   "pat": "p. 72",
+   "cfo": "p. 74",
+   "rpt_s": "p. 53 (split of related-party transactions by type not summarised)",
+   "rpt_p": "p. 53 (aggregate related-party transactions Rs 2.40 / 2.40 / 2.65 cr, 0.27-0.44% of revenue; entered here in full)",
+   "nw": "p. 70 (total equity; negative in FY24 before CCPS were reclassified)",
+   "recv": "p. 70",
+   "inv": "p. 70 (no inventory)",
+   "pay": "p. 70",
+   "cl": "p. 76 (Jun-26: GST Rs 2.42 cr, income tax Rs 14.77 cr, civil Rs 7.76 cr)",
+   "gw": "p. 70 (no goodwill)",
+   "reval": "p. 70"
+  },
+  "single": {
+   "top1c": null,
+   "top10c": null,
+   "top1s": null,
+   "geo": 1.0,
+   "fresh_net": 188.0,
+   "waca": 0.18,
+   "offer": 175
+  },
+  "checks": {
+   "1": {
+    "status": "PASS",
+    "page": "pp. 72, 67, 123",
+    "finding": "Bonus 3:1 (3-Oct-2025) and split of Rs 10 shares into Rs 1 restated in every year's EPS. FY26 PAT Rs 43.16 cr / basic EPS Rs 3.05 = 14.15 crore weighted shares. Pre-issue 14,60,19,175 shares (p. 67); fully diluted with vested options about 14.89 crore (promoter-group 3,72,02,720 = 24.99%, p. 123); 58,83,056 options outstanding (p. 56). Post-issue at the cap 15.74 crore shares (1.14 crore fresh)."
+   },
+   "2": {
+    "status": "WATCH",
+    "page": "pp. 73-74, 146",
+    "finding": "CFO Rs -55.1 / -14.3 / -35.9 cr FY24-26 and Rs -5.2 cr in Q1 FY27: negative in every period, including FY26 when PAT was Rs 43.2 cr. Receivables rose from Rs 58.0 cr to Rs 95.5 cr (FY24-26) and Rs 111.2 cr at Jun-26; other current assets from Rs 12.5 cr to Rs 42.7 cr. The company's own working-capital requirement rose from Rs 39.7 cr to Rs 102.1 cr (7.2% to 10.5% of revenue) and is projected at Rs 271.7 cr by FY29 (pp. 146-147). Clients expect credit; hotels want advance payment. Short-term borrowings rose from Rs 16.3 cr to Rs 80.0 cr (Rs 98.6 cr at Jun-26)."
+   },
+   "3": {
+    "status": "WATCH",
+    "page": "pp. 70, 72",
+    "finding": "No current tax in any period (brought-forward losses). FY26 PAT of Rs 43.16 cr includes a Rs 37.54 cr deferred tax credit from recognising a deferred tax asset of Rs 37.51 cr on past losses; pre-tax profit was Rs 5.61 cr. The company's own Adjusted PAT (Rs 21.26 cr) removes this credit but adds back Rs 15.65 cr of share-based payment expense."
+   },
+   "4": {
+    "status": "PASS",
+    "page": "p. 53",
+    "finding": "Aggregate related-party transactions Rs 2.40 / 2.40 / 2.65 cr FY24-26 and Rs 0.76 cr in Q1 FY27 = 0.27-0.44% of revenue (p. 53). Registered and corporate offices leased from third parties."
+   },
+   "5": {
+    "status": "PASS",
+    "page": "pp. 144-147",
+    "finding": "Fresh issue Rs 200 cr: long-term working capital Rs 108.0 cr (Rs 40 / 50 / 18 cr in FY27-29), repayment of borrowings Rs 36.0 cr, general corporate purposes up to 25% of gross; issue expenses [●]. At 6% the company's share of expenses is about Rs 12 cr, leaving about Rs 44 cr for GCP. Not appraised. Monitoring agency CARE Ratings. The company receives nothing from the OFS (Rs 462.65 cr at the cap, 70% of the offer)."
+   },
+   "6": {
+    "status": "PASS",
+    "page": "p. 70",
+    "finding": "No revaluation reserve."
+   },
+   "7": {
+    "status": "PASS",
+    "page": "p. 70",
+    "finding": "No goodwill; intangibles Rs 0.03 cr at Mar-26."
+   },
+   "8": {
+    "status": "WATCH",
+    "page": "pp. 157, 210",
+    "finding": "Top 50 enterprise clients 26.6% / 32.1% / 29.5% of GTV FY24-26 and 32.5% in Q1 FY27; 528 active enterprise clients; no sector above 10% of GTV (p. 157). The largest-client and top-10 shares are not disclosed. All revenue is in India. Hotels are 90.6% of Q1 FY27 GTV, and the take rate fell from 18.7% to 16.0% of GTV (FY24 to Q1 FY27)."
+   },
+   "9": {
+    "status": "WATCH",
+    "page": "pp. 54-55, 76",
+    "finding": "Contingent liabilities Rs 24.95 cr at Jun-26 = 12.6% of net worth: income tax Rs 14.77 cr (AY 2017-18 and 2021-22, including 'unexplained credit' disallowances), GST Rs 2.42 cr, two arbitration awards Rs 7.76 cr (one award of Rs 4.48 cr plus 15% interest under execution in the Delhi and Bombay High Courts; Rs 1 cr deposited for a stay in the other)."
+   },
+   "10": {
+    "status": "N.A.",
+    "page": "",
+    "finding": "No investor presentation reviewed."
+   },
+   "R1": {
+    "status": "WATCH",
+    "page": "p. 31",
+    "finding": "Statutory auditor Deloitte Haskins & Sells LLP. CARO observations in FY24, FY25 and FY26 on irregular deposit of undisputed statutory dues; in FY26 some dues were in arrears for more than six months. No qualification of the restated financial information."
+   },
+   "R2": {
+    "status": "WATCH",
+    "page": "pp. 376-379",
+    "finding": "A criminal complaint (cheating, criminal breach of trust) by supplier VLCC Health Care pending since 2021 at the C.R. Park police station; an arbitral award in a hotel-contract dispute naming the company and both promoters is under execution for Rs 6.53 cr; 25 tax proceedings totalling Rs 23.5 cr. The company is a complainant in the CCI case against MMT-Go and OYO (NCLAT appeal pending)."
+   },
+   "R3": {
+    "status": "PASS",
+    "page": "p. 7",
+    "finding": "Monitoring agency CARE Ratings appointed."
+   },
+   "R4": {
+    "status": "WATCH",
+    "page": "p. 1",
+    "finding": "Issue under Regulation 6(2) (the company does not meet the profit track-record tests of 6(1)): at least 75% to QIBs, up to 15% NII, up to 10% retail. Promoters hold 24.5% before the issue and about 17% after; Accel India IV (Mauritius), a non-promoter, makes up the shortfall in the minimum promoters' contribution (p. 127)."
+   },
+   "R5": {
+    "status": "PASS",
+    "page": "p. 384",
+    "finding": "Name-change applications pending in certain approvals; trademark 'TRAVELSTACK' pending registration."
+   },
+   "R6": {
+    "status": "OPEN",
+    "page": "pp. 396-400",
+    "finding": "Track record of Motilal Oswal, IIFL Capital and Nuvama not compiled this run."
+   }
+  },
+  "gaps": [
+   {
+    "item": "Issue expenses and final GCP amount (RHP prints [●])",
+    "severity": "Low",
+    "source": "Prospectus"
+   },
+   {
+    "item": "Anchor allocation (reported Rs 298.2 cr on 3-Dec-2026) and investor list",
+    "severity": "Medium",
+    "source": "NSE / BSE anchor allocation"
+   },
+   {
+    "item": "Largest-client and top-10 client shares (only the top-50 share is disclosed)",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Whether bank deposits of Rs 94.0 cr (Mar-26) are under lien against borrowings or guarantees",
+    "severity": "Medium",
+    "source": "Restated financial information, notes"
+   },
+   {
+    "item": "Q1 FY26 comparatives (to judge growth in Q1 FY27)",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Lead-manager track record",
+    "severity": "Low",
+    "source": "Exchange data"
+   }
+  ]
+ },
+ "anchor": {
+  "inputs": {
+   "name": "Travelstack Tech Limited",
+   "board": "Mainboard",
+   "offer": 175,
+   "anchor_px": 175,
+   "issue": 662.65,
+   "emp": 0,
+   "shr": 0,
+   "qib_pct": 0.75,
+   "nii_pct": 0.15,
+   "rii_pct": 0.1,
+   "anc_pct": 0.6,
+   "mf_anc": 0.3333,
+   "ins_anc": 0.0667,
+   "bid_date": "2026-12-03",
+   "allot_date": "2026-12-09",
+   "list_date": "2026-12-11"
+  },
+  "total_shares_lakh": 1574.48,
+  "overhang": [
+   [
+    "Promoters' shares after the OFS (all within the minimum promoters' contribution)",
+    178.03,
+    548,
+    "pp. 127-128; eighteen months"
+   ],
+   [
+    "Accel India IV (Mauritius) shares contributed to the promoters' contribution shortfall (estimate at the cap)",
+    142.6,
+    548,
+    "pp. 127-128; eighteen months; count set in the Prospectus"
+   ],
+   [
+    "Other pre-issue shareholders after the OFS",
+    775.19,
+    180,
+    "p. 67; six months"
+   ]
+  ]
+ },
+ "valuation": {
+  "inputs": {
+   "name": "Travelstack Tech Limited",
+   "basis": "Standalone",
+   "pre_sh": 14.6019175,
+   "esop": 0.2851,
+   "fresh": 200.0,
+   "fresh_sh_fixed": 0,
+   "ofs_sh": 2.6437236,
+   "floor": 166,
+   "cap": 175,
+   "obj_net": 144.0,
+   "exp_pct": 0.06,
+   "gcp_pct": 0.0,
+   "ipo_capex": 0.0,
+   "rev0": 968.12,
+   "rev_prev": 716.35,
+   "ebitda0": 10.69,
+   "da0": 4.36,
+   "pat0": 4.93,
+   "nw0": 193.45,
+   "nd0": -10.13,
+   "nwc0": 79.17,
+   "nwc_prev": 53.15,
+   "capex0": 0.4,
+   "kd": 0.1,
+   "w_dcf": 1.0,
+   "capex_y1": 0.0
+  },
+  "drivers": {
+   "g1": [
+    0.08,
+    0.15,
+    0.3
+   ],
+   "g2": [
+    0.07,
+    0.14,
+    0.25
+   ],
+   "g3": [
+    0.06,
+    0.12,
+    0.2
+   ],
+   "g4": [
+    0.05,
+    0.1,
+    0.15
+   ],
+   "g5": [
+    0.05,
+    0.08,
+    0.12
+   ],
+   "m": [
+    0.01,
+    0.017,
+    0.025
+   ],
+   "nwc": [
+    0.12,
+    0.082,
+    0.07
+   ],
+   "roic": [
+    0.145,
+    0.16,
+    0.2
+   ]
+  },
+  "rationale": {
+   "g1": "Revenue from operations Rs 547.8 / 716.4 / 968.1 cr FY24-26 (+30.8%, +35.1%), but Rs 233.3 cr in Q1 FY27, 3.6% below the FY26 quarterly average of Rs 242 cr (no Q1 FY26 comparative is given), and the take rate fell from 18.7% of GTV in FY24 to 16.0% in Q1 FY27 (p. 210). Revenue is booked gross: Total GTV ex-GST Rs 1,042 cr in FY26, take rate Rs 177.5 cr. Neutral 15% in FY27 fading to 8% by year 5 (below the FY25-26 pace, given the flat Q1); Bear 8% fading to 5%; Bull 30% fading to 12% (FY24-26 pace sustained). At Neutral 20% growth the model's working-capital need exceeds operating cash in every year and the DCF is degenerate (terminal value above 100% of EV); that is itself the finding: at a 1-2% margin this business cannot fund fast growth from its own cash.",
+   "m": "Operating EBITDA = profit before exceptional items and tax + finance costs + D&A - other income, with share-based payment kept as a cost: Rs -31.7 / -4.0 / 10.7 cr = -5.8% / -0.6% / 1.1% of revenue FY24-26 and Rs 3.6 cr (1.5%) in Q1 FY27 (p. 72). The house rule (three-year average) gives a negative margin and a degenerate DCF; the business turned profitable only in FY26, so the trajectory is used: Neutral 1.7% (Q1 FY27 level plus modest operating leverage); Bear 1.0% (FY26); Bull 2.5% (close to the company's Adjusted EBITDA of 3.4% of revenue, which adds back Rs 15.6 cr of share-based payment and includes other income).",
+   "nwc": "Trade working capital = receivables - payables: Rs 34.2 / 53.2 / 79.2 cr = 6.2% / 7.4% / 8.2% of revenue FY24-26 (Rs 92.2 cr at Jun-26, p. 70). The company's broader measure, adding GST receivable, vendor advances and other current items, is Rs 39.7 / 63.3 / 102.1 cr (7.2% / 8.8% / 10.5%) and the board projects it at Rs 271.7 cr by FY29 (pp. 146-147), so trade working capital understates the need. Neutral 8.2% (FY26 trade level, held flat); Bear 12% (near the company's broader measure and rising); Bull 7%.",
+   "roic": "Thin-margin, asset-light model whose capital is working capital. Terminal ROIC 16% Neutral, 14.5% Bear (about WACC), 20% Bull.",
+   "capex": "D&A Rs 4.36 cr FY26, mostly right-of-use assets (p. 72). Capex Rs 0.76 / 1.49 / 0.05 cr FY24-26 plus right-of-use additions; set at Rs 0.4 cr. Net debt at Mar-26: borrowings Rs 80.03 cr + lease liabilities Rs 9.74 cr - cash Rs 3.33 cr - other bank balances Rs 94.03 cr - mutual funds Rs 2.54 cr = Rs -10.13 cr (net cash); whether the bank deposits are under lien is not established (data gap). No listed peer (RHP p. 159), so the valuation is DCF only (w_dcf = 1). PAT for reference is FY26 PAT less the deferred tax credit and liability write-backs (earnings-quality test), Rs 4.93 cr. GCP is the residual of the fresh issue, so it is set at 0% in the objects-floor arithmetic. Issue expenses taken at 6% (RHP prints [●])."
+  },
+  "peers": []
+ },
+ "kpi": {
+  "ebitda": [
+   -31.68,
+   -3.99,
+   10.69
+  ],
+  "_cite": "Computed from p. 72: profit before exceptional items and tax + finance costs + D&A - other income (share-based payment kept as a cost). The company's Adjusted EBITDA (Rs -5.1 / 17.0 / 33.3 cr, p. 210) adds back share-based payment and includes other income."
+ },
+ "earnings_quality": {
+  "_note": "Pre-tax Rs crore by year [FY24, FY25, FY26]; negative reduces profit. Tax set at 0% because the company pays no current tax on brought-forward losses, so each adjustment moves PAT by its full amount.",
+  "tax": 0.0,
+  "adjustments": [
+   {
+    "item": "Deferred tax credit on recognising a deferred tax asset for past losses",
+    "short": "deferred tax credit",
+    "pre_tax": [
+     0,
+     0,
+     -37.54
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "pp. 70, 72",
+    "reason": "FY26 PAT includes a Rs 37.54 cr deferred tax credit (deferred tax asset of Rs 37.51 cr recognised at Mar-26); pre-tax profit was Rs 5.61 cr. A one-off, non-cash accounting gain that will not recur; the company's own Adjusted PAT also removes it."
+   },
+   {
+    "item": "Exceptional loss on remeasurement of CCPS",
+    "short": "CCPS remeasurement loss",
+    "pre_tax": [
+     89.5,
+     1.53,
+     0
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "pp. 72, 74",
+    "reason": "Non-cash fair-value loss on compulsorily convertible preference shares before their conversion: Rs 89.50 cr in FY24, Rs 1.53 cr in FY25. Added back; it does not affect FY26."
+   },
+   {
+    "item": "Liabilities no longer required written back",
+    "short": "liability write-backs",
+    "pre_tax": [
+     -5.18,
+     -1.77,
+     -0.69
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "p. 73",
+    "reason": "Old payables written back to other income: Rs 5.18 / 1.77 / 0.69 cr FY24-26 (Rs 0.40 cr in Q1 FY27). Not earned from operations."
+   },
+   {
+    "item": "Share-based payment expense",
+    "short": "share-based payment",
+    "pre_tax": [
+     15.31,
+     12.09,
+     15.65
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "p. 73",
+    "reason": "The company adds back ESOP cost (Rs 15.65 cr in FY26) in its Adjusted PAT. We keep it as a cost: it is recurring and paid in shares (58.8 lakh options outstanding, 43.2 lakh shares allotted at Rs 1 in Oct-2026). Shown for information only."
+   }
+  ],
+  "checked": [
+   "Interest income on bank deposits Rs 6.11 cr in FY26 is real and recurring while the deposits are held; not adjusted (p. 73)",
+   "Bad debts and provisions Rs 3.49 cr in FY26 charged to profit, not released (p. 73)",
+   "No development cost capitalised; intangibles Rs 0.03 cr (p. 70)",
+   "Q1 FY27 is not annualised"
+  ]
+ }
+}
