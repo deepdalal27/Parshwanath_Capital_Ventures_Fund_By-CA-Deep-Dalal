@@ -360,6 +360,45 @@
       ],
       "lot_size": 60,
       "listing_date": "2026-12-15"
+    },
+    {
+      "company": "Milestone Gears Limited",
+      "platform": "Mainboard",
+      "exchange": "NSE, BSE",
+      "open_date": "2026-12-08",
+      "close_date": "2026-12-10",
+      "listing_date": "2026-12-15",
+      "price_band": "Rs 211-222",
+      "lot_size": 67,
+      "source": "Price band Rs 211-222, lot 67, fresh Rs 800 cr + OFS Rs 175 cr per company announcement (as reported by BusinessToday/IPO Guru, 3-Dec-2026); RHP not yet located on SEBI or NSE archive",
+      "status": "Upcoming",
+      "slug": "milestone-gears-ltd",
+      "report": "to_do"
+    },
+    {
+      "company": "InCred Holdings Limited",
+      "platform": "Mainboard",
+      "exchange": "NSE, BSE",
+      "open_date": "2026-12-09",
+      "close_date": "2026-12-11",
+      "listing_date": "2026-12-16",
+      "price_band": "Rs 123-130",
+      "lot_size": 115,
+      "source": "Price band Rs 123-130, lot 115, ~Rs 1,494 cr (fresh Rs 750 cr + OFS) per company announcement (as reported by Upstox/Entrackr/YourStory); RHP not yet located on SEBI or NSE archive",
+      "status": "Upcoming",
+      "slug": "incred-holdings-ltd",
+      "report": "to_do"
+    },
+    {
+      "company": "Veritas Finance Limited",
+      "platform": "Mainboard",
+      "exchange": "NSE, BSE",
+      "open_date": "2026-12-09",
+      "price_band": "TBA",
+      "source": "Reported to open 9-Dec (Zee Business); price band and RHP not yet located",
+      "status": "Upcoming",
+      "slug": "veritas-finance-ltd",
+      "report": "to_do"
     }
   ]
 }
