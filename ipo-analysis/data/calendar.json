@@ -395,14 +395,17 @@
       "platform": "Mainboard",
       "exchange": "NSE, BSE",
       "open_date": "2026-12-09",
-      "price_band": "TBA",
-      "source": "Reported to open 9-Dec (Zee Business); price band and RHP not yet located",
+      "price_band": "Rs 333-351",
+      "source": "SEBI RHP; price band Rs 333-351, lot 42, fresh Rs 900 cr + OFS Rs 283.57 cr (as reported by Zee Business/IPO Guru). Not covered: RHP located only after the issue closed",
       "status": "Open",
       "slug": "veritas-finance-ltd",
       "report": "to_do",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/veritas-finance-limited-rhp_106210.html",
       "rhp_filed_on": "2026-12-11",
-      "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796963161800.pdf"
+      "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796963161800.pdf",
+      "lot_size": 42,
+      "close_date": "2026-12-11",
+      "listing_date": "2026-12-16"
     },
     {
       "company": "Social Worth Technologies Limited",
