@@ -1,0 +1,903 @@
+{
+ "slug": "atomberg-technologies-ltd",
+ "company": "Atomberg Technologies Limited",
+ "generated": "2026-12-12T13:07Z",
+ "kpis": [
+  {
+   "label": "Revenue FY26",
+   "value": 1293.77,
+   "fmt": "cr",
+   "sub": "CAGR FY24-FY26",
+   "subval": 0.2741,
+   "subfmt": "pct"
+  },
+  {
+   "label": "PAT FY26",
+   "value": -126.21,
+   "fmt": "cr",
+   "sub": "CAGR FY24-FY26",
+   "subval": null,
+   "subfmt": "pct"
+  },
+  {
+   "label": "EBITDA margin",
+   "value": -0.0389,
+   "fmt": "pct",
+   "sub": "FY24",
+   "subval": -0.2024,
+   "subfmt": "pct"
+  },
+  {
+   "label": "Cash conversion (CFO / PAT, 3 yrs)",
+   "value": 0.7318,
+   "fmt": "pct",
+   "tone": "good"
+  },
+  {
+   "label": "Cash tax rate (3 yrs)",
+   "value": -0.0,
+   "fmt": "pct",
+   "tone": "warn"
+  },
+  {
+   "label": "P/E at reference (post-issue)",
+   "value": -55.33,
+   "fmt": "x",
+   "sub": "peer median",
+   "subval": null,
+   "subfmt": "x"
+  },
+  {
+   "label": "Adjusted P/E (earnings quality)",
+   "value": null,
+   "fmt": "x",
+   "sub": "reported",
+   "subval": null,
+   "subfmt": "x"
+  },
+  {
+   "label": "Blended value (Neutral)",
+   "value": -1.4958,
+   "fmt": "rs",
+   "sub": "vs reference",
+   "subval": -1.0118,
+   "subfmt": "pct"
+  },
+  {
+   "label": "Reference price",
+   "value": 127.0,
+   "fmt": "rs",
+   "sub": "Band Rs 120-127, lot 118 (company announcement as reported; RHP prints [●]). At Rs 127: 54.87 crore shares after the issue (51.53 crore pre-issue + 3.35 crore fresh), market cap Rs 6,969 cr; 5.4x FY26 revenue, 3.6x annualised H1 FY27 revenue; P/B 10.3x post-issue owners' net worth (Rs 271 cr + Rs 404 cr net fresh); P/E not meaningful (loss)."
+  }
+ ],
+ "focus": [
+  {
+   "level": "WATCH",
+   "title": "Cash flow vs profit",
+   "detail": "Loss-making in every year since 2012. CFO Rs (78.2) / 12.5 / (248.4) cr FY24-26 and Rs (16.5) cr in H1 FY27; FY26 inventory rose Rs 143.9 cr (raw material for the components subsidiary) and receivables Rs 63.3 cr. Funded by a Rs 211.9 cr preference issue in FY26 and short-term borrowings.",
+   "page": "pp. 91-93"
+  },
+  {
+   "level": "WATCH",
+   "title": "Contingent liabilities",
+   "detail": "Contingent liabilities at Sep-26: GST show-cause notices for FY23-FY25 of Rs 393.8 cr (145% of Sep-26 net worth; return reconciliation, input credit, credit notes, branch transfers) and a Rs 0.9 cr legal claim. Not provided; the company has replied and expects no outflow on tax advice. Notice stage, not a demand: a point to monitor, not a material issue under hard rule 6, but large.",
+   "page": "p. 94; risk factor 60"
+  },
+  {
+   "level": "WATCH",
+   "title": "CARO / audit trail",
+   "detail": "H1 FY27 profit Rs 15.9 cr is entirely a net exceptional gain of Rs 93.0 cr: write-back of a Rs 192.5 cr management bonus liability no longer payable less Rs 99.4 cr fair value of additional equity shares issuable to shareholders. FY26 exceptional expense Rs 12.9 cr (cost-optimisation advisers, gratuity past service).",
+   "page": "p. 90"
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (medium)",
+   "detail": "Related-party transactions FY24-H1 FY27",
+   "page": "RHP Annexure (related parties)"
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (high)",
+   "detail": "Status of the Rs 393.8 cr GST show-cause notices",
+   "page": "Company / GST authorities"
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (medium)",
+   "detail": "Anchor book (bids 10-Dec-2026)",
+   "page": "NSE / BSE anchor allocation"
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (medium)",
+   "detail": "Listed-peer comparison (RHP states no comparable listed company)",
+   "page": "Analyst"
+  }
+ ],
+ "comfort": [
+  {
+   "title": "Bonus issue / share-count consistency",
+   "detail": "Pre-issue capital 51,52,51,381 equity shares after conversion of all CCPS and CCDs; FY26 basic EPS Rs (3.09) on owners' loss Rs 126.2 cr. A91 holds 21.00% of the fully diluted pre-issue capital, implying about 11 lakh vested options; ESOP cost is expensed (Rs 13.2 cr in FY26).",
+   "page": "pp. 110, 196, 199"
+  },
+  {
+   "title": "Current vs deferred tax",
+   "detail": "No current or deferred tax: the company has made losses each year; retained earnings Rs (688.9) cr at Sep-26.",
+   "page": "p. 90"
+  },
+  {
+   "title": "Objects arithmetic as price floor",
+   "detail": "Fresh issue Rs 425 cr: repayment of borrowings Rs 90 cr, brand awareness and performance marketing Rs 130 cr, R&D Rs 100 cr; GCP up to 25%. Rs 230 cr of the objects is operating spend, not assets. Not appraised; amount-based issue, so no objects floor.",
+   "page": "p. 183"
+  },
+  {
+   "title": "Revaluation reserve",
+   "detail": "No shares issued out of revaluation reserves.",
+   "page": "p. 110"
+  },
+  {
+   "title": "Goodwill vs tangible equity",
+   "detail": "No goodwill; intangibles Rs 0.4 cr and intangibles under development Rs 2.0 cr at Sep-26, so little is capitalised. Right-of-use assets Rs 131.5 cr (leased plant and offices).",
+   "page": "p. 88"
+  },
+  {
+   "title": "Customer / supplier / geographic concentration",
+   "detail": "Consumer brand with 621 distributors and dealers and 51,378 retail touchpoints at Sep-26; offline 64% of consumer-appliance revenue. Top 10 suppliers 26.1% of FY26 total expenses. No single-customer dependence disclosed.",
+   "page": "pp. 28, 33"
+  },
+  {
+   "title": "Auditor qualifications / changes",
+   "detail": "Joint statutory auditors SSKM & Associates and S R B C & Co LLP; no qualification found in the sections read.",
+   "page": "p. 13"
+  },
+  {
+   "title": "Eligibility re-computation",
+   "detail": "Issue under Regulation 6(2) (loss-making): at least 75% to QIBs, up to 15% NII and up to 10% retail; employee reservation Rs 4 cr.",
+   "page": "p. 1; risk factor 83"
+  },
+  {
+   "title": "SME conditions",
+   "detail": "Selling shareholders' average cost Rs 6.68-60.60; promoters Rs 2.76 and 4.86. Secondary transfers Dec-2025 to Feb-2026 at Rs 98.72 (2.27 lakh securities); the cap is 1.29x that.",
+   "page": "pp. 199-202"
+  }
+ ],
+ "scorecard": [
+  {
+   "id": "1",
+   "check": "Bonus issue / share-count consistency",
+   "status": "PASS",
+   "page": "pp. 110, 196, 199",
+   "finding": "Pre-issue capital 51,52,51,381 equity shares after conversion of all CCPS and CCDs; FY26 basic EPS Rs (3.09) on owners' loss Rs 126.2 cr. A91 holds 21.00% of the fully diluted pre-issue capital, implying about 11 lakh vested options; ESOP cost is expensed (Rs 13.2 cr in FY26)."
+  },
+  {
+   "id": "2",
+   "check": "Cash flow vs profit",
+   "status": "WATCH",
+   "page": "pp. 91-93",
+   "finding": "Loss-making in every year since 2012. CFO Rs (78.2) / 12.5 / (248.4) cr FY24-26 and Rs (16.5) cr in H1 FY27; FY26 inventory rose Rs 143.9 cr (raw material for the components subsidiary) and receivables Rs 63.3 cr. Funded by a Rs 211.9 cr preference issue in FY26 and short-term borrowings."
+  },
+  {
+   "id": "3",
+   "check": "Current vs deferred tax",
+   "status": "PASS",
+   "page": "p. 90",
+   "finding": "No current or deferred tax: the company has made losses each year; retained earnings Rs (688.9) cr at Sep-26."
+  },
+  {
+   "id": "4",
+   "check": "Related-party capex & subsidiaries",
+   "status": "OPEN",
+   "page": "",
+   "finding": "Related-party transactions not compiled this run. Material subsidiary Atomberg Innovation (proprietary components) has non-controlling shareholders whose share of losses was Rs 13.6 cr in FY25 and Rs 22.7 cr in FY26."
+  },
+  {
+   "id": "5",
+   "check": "Objects arithmetic as price floor",
+   "status": "PASS",
+   "page": "p. 183",
+   "finding": "Fresh issue Rs 425 cr: repayment of borrowings Rs 90 cr, brand awareness and performance marketing Rs 130 cr, R&D Rs 100 cr; GCP up to 25%. Rs 230 cr of the objects is operating spend, not assets. Not appraised; amount-based issue, so no objects floor."
+  },
+  {
+   "id": "6",
+   "check": "Revaluation reserve",
+   "status": "PASS",
+   "page": "p. 110",
+   "finding": "No shares issued out of revaluation reserves."
+  },
+  {
+   "id": "7",
+   "check": "Goodwill vs tangible equity",
+   "status": "PASS",
+   "page": "p. 88",
+   "finding": "No goodwill; intangibles Rs 0.4 cr and intangibles under development Rs 2.0 cr at Sep-26, so little is capitalised. Right-of-use assets Rs 131.5 cr (leased plant and offices)."
+  },
+  {
+   "id": "8",
+   "check": "Customer / supplier / geographic concentration",
+   "status": "PASS",
+   "page": "pp. 28, 33",
+   "finding": "Consumer brand with 621 distributors and dealers and 51,378 retail touchpoints at Sep-26; offline 64% of consumer-appliance revenue. Top 10 suppliers 26.1% of FY26 total expenses. No single-customer dependence disclosed."
+  },
+  {
+   "id": "9",
+   "check": "Contingent liabilities",
+   "status": "WATCH",
+   "page": "p. 94; risk factor 60",
+   "finding": "Contingent liabilities at Sep-26: GST show-cause notices for FY23-FY25 of Rs 393.8 cr (145% of Sep-26 net worth; return reconciliation, input credit, credit notes, branch transfers) and a Rs 0.9 cr legal claim. Not provided; the company has replied and expects no outflow on tax advice. Notice stage, not a demand: a point to monitor, not a material issue under hard rule 6, but large."
+  },
+  {
+   "id": "10",
+   "check": "Investor presentation vs DRHP",
+   "status": "N.A.",
+   "page": "",
+   "finding": "No investor presentation reviewed."
+  },
+  {
+   "id": "R1",
+   "check": "Auditor qualifications / changes",
+   "status": "PASS",
+   "page": "p. 13",
+   "finding": "Joint statutory auditors SSKM & Associates and S R B C & Co LLP; no qualification found in the sections read."
+  },
+  {
+   "id": "R2",
+   "check": "CARO / audit trail",
+   "status": "WATCH",
+   "page": "p. 90",
+   "finding": "H1 FY27 profit Rs 15.9 cr is entirely a net exceptional gain of Rs 93.0 cr: write-back of a Rs 192.5 cr management bonus liability no longer payable less Rs 99.4 cr fair value of additional equity shares issuable to shareholders. FY26 exceptional expense Rs 12.9 cr (cost-optimisation advisers, gratuity past service)."
+  },
+  {
+   "id": "R3",
+   "check": "Monitoring agency",
+   "status": "OPEN",
+   "page": "",
+   "finding": "Monitoring agency name not extracted this run."
+  },
+  {
+   "id": "R4",
+   "check": "Eligibility re-computation",
+   "status": "PASS",
+   "page": "p. 1; risk factor 83",
+   "finding": "Issue under Regulation 6(2) (loss-making): at least 75% to QIBs, up to 15% NII and up to 10% retail; employee reservation Rs 4 cr."
+  },
+  {
+   "id": "R5",
+   "check": "SME conditions",
+   "status": "PASS",
+   "page": "pp. 199-202",
+   "finding": "Selling shareholders' average cost Rs 6.68-60.60; promoters Rs 2.76 and 4.86. Secondary transfers Dec-2025 to Feb-2026 at Rs 98.72 (2.27 lakh securities); the cap is 1.29x that."
+  },
+  {
+   "id": "R6",
+   "check": "Lead-manager track record",
+   "status": "OPEN",
+   "page": "",
+   "finding": "Track record of ICICI Securities, Avendus and IIFL Capital not compiled this run."
+  },
+  {
+   "id": "R7",
+   "check": "Firm means of finance",
+   "status": "OPEN",
+   "page": "",
+   "finding": ""
+  }
+ ],
+ "history": {
+  "years": [
+   "FY24",
+   "FY25",
+   "FY26"
+  ],
+  "revenue": [
+   796.98,
+   959.51,
+   1293.77
+  ],
+  "ebitda": [
+   -161.31,
+   -51.0,
+   -50.36
+  ],
+  "pat": [
+   -199.08,
+   -103.83,
+   -126.21
+  ],
+  "cfo": [
+   -78.2,
+   12.53,
+   -248.36
+  ],
+  "ebitda_margin": [
+   -0.2024,
+   -0.0532,
+   -0.0389
+  ],
+  "pat_margin": [
+   -0.2498,
+   -0.1082,
+   -0.0976
+  ],
+  "inventory": [
+   121.28,
+   141.08,
+   284.96
+  ],
+  "receivables": [
+   167.72,
+   175.57,
+   238.91
+  ],
+  "payables": [
+   124.39,
+   220.88,
+   256.23
+  ],
+  "nwc": [
+   164.61,
+   95.77,
+   267.64
+  ],
+  "nwc_pct": [
+   0.2065,
+   0.0998,
+   0.2069
+  ],
+  "unit": "Rs crore"
+ },
+ "valuation": {
+  "reference": 127.0,
+  "floor": 120.0,
+  "cap": 127.0,
+  "reference_note": "Band Rs 120-127, lot 118 (company announcement as reported; RHP prints [●]). At Rs 127: 54.87 crore shares after the issue (51.53 crore pre-issue + 3.35 crore fresh), market cap Rs 6,969 cr; 5.4x FY26 revenue, 3.6x annualised H1 FY27 revenue; P/B 10.3x post-issue owners' net worth (Rs 271 cr + Rs 404 cr net fresh); P/E not meaningful (loss).",
+  "scenarios": {
+   "bear": {
+    "dcf": -6.5182,
+    "relative": null,
+    "blended": -6.5182,
+    "upside_floor": -1.0543,
+    "upside_cap": -1.0513
+   },
+   "neutral": {
+    "dcf": -1.4958,
+    "relative": null,
+    "blended": -1.4958,
+    "upside_floor": -1.0125,
+    "upside_cap": -1.0118
+   },
+   "bull": {
+    "dcf": 12.0223,
+    "relative": null,
+    "blended": 12.0223,
+    "upside_floor": -0.8998,
+    "upside_cap": -0.9053
+   }
+  },
+  "objects_floor": null,
+  "wacc": 0.1446,
+  "tv_share": -0.7045,
+  "reverse": {
+   "sentence": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
+   "levers": [
+    {
+     "label": "Lever 1 - implied perpetual growth on current FCFF",
+     "required": "n.m. (FCF negative)",
+     "actual": 0.045
+    },
+    {
+     "label": "Lever 2 - implied WACC at terminal g",
+     "required": "n.m. (FCF negative)",
+     "actual": 0.1446
+    },
+    {
+     "label": "Lever 3 - required EBIT margin (steady state)",
+     "required": 0.9745140751886753,
+     "actual": -0.0938
+    },
+    {
+     "label": "Lever 4 - required NWC % of revenue (steady state)",
+     "required": "Unreachable: needs negative working capital",
+     "actual": 0.2069
+    }
+   ]
+  }
+ },
+ "dcf": {
+  "years": [
+   "Y0 (A)",
+   "Y1",
+   "Y2",
+   "Y3",
+   "Y4",
+   "Y5"
+  ],
+  "revenue": [
+   1293.8,
+   1681.94,
+   2102.425,
+   2522.91,
+   2926.5756,
+   3307.0304
+  ],
+  "ebitda": [
+   -50.36,
+   109.3261,
+   136.6576,
+   163.9892,
+   190.2274,
+   214.957
+  ],
+  "nopat": [
+   -90.7912,
+   12.7698,
+   15.9623,
+   19.1547,
+   22.2195,
+   25.108
+  ],
+  "fcff": [
+   -286.6012,
+   -33.2508,
+   -85.5944,
+   -82.4019,
+   -75.2749,
+   -66.7804
+  ]
+ },
+ "sensitivity": {
+  "wacc_g": {
+   "rows": [
+    0.1246,
+    0.1346,
+    0.1446,
+    0.1546,
+    0.1646
+   ],
+   "cols": [
+    0.035,
+    0.04,
+    0.045,
+    0.05,
+    0.055
+   ],
+   "values": [
+    [
+     -1.176,
+     -1.1356,
+     -1.0911,
+     -1.0419,
+     -0.9868
+    ],
+    [
+     -1.3766,
+     -1.3534,
+     -1.3286,
+     -1.3018,
+     -1.2726
+    ],
+    [
+     -1.5202,
+     -1.5082,
+     -1.4958,
+     -1.483,
+     -1.4695
+    ],
+    [
+     -1.6222,
+     -1.6177,
+     -1.6134,
+     -1.6094,
+     -1.6057
+    ],
+    [
+     -1.6933,
+     -1.6937,
+     -1.6947,
+     -1.6964,
+     -1.6989
+    ]
+   ]
+  },
+  "nwc_margin": {
+   "rows": [
+    0.11,
+    0.14,
+    0.17,
+    0.2,
+    0.23
+   ],
+   "cols": [
+    0.045,
+    0.055,
+    0.065,
+    0.075,
+    0.085
+   ],
+   "values": [
+    [
+     -4.352,
+     -1.56,
+     1.2321,
+     4.0242,
+     6.8163
+    ],
+    [
+     -5.716,
+     -2.9239,
+     -0.1319,
+     2.6602,
+     5.4523
+    ],
+    [
+     -7.08,
+     -4.2879,
+     -1.4958,
+     1.2962,
+     4.0883
+    ],
+    [
+     -8.444,
+     -5.6519,
+     -2.8598,
+     -0.0677,
+     2.7243
+    ],
+    [
+     -9.808,
+     -7.0159,
+     -4.2238,
+     -1.4317,
+     1.3603
+    ]
+   ]
+  }
+ },
+ "peers": [
+  {
+   "name": "Atomberg Technologies Limited at reference",
+   "pe": null,
+   "pb": 10.3421,
+   "issuer": true
+  }
+ ],
+ "offer": {
+  "structure": [
+   {
+    "label": "Anchor: MF reserved",
+    "value": 198.8156
+   },
+   {
+    "label": "Anchor: insurers & pension",
+    "value": 39.787
+   },
+   {
+    "label": "Anchor: open pool",
+    "value": 357.9039
+   },
+   {
+    "label": "QIB (non-anchor)",
+    "value": 397.671
+   },
+   {
+    "label": "Non-institutional",
+    "value": 198.8355
+   },
+   {
+    "label": "Retail",
+    "value": 132.557
+   }
+  ],
+  "issue_cr": 1325.57,
+  "overhang": [
+   {
+    "label": "Anchor - tranche 1",
+    "shares_lakh": 234.8451,
+    "days": 30,
+    "pct_float": 0.4069
+   },
+   {
+    "label": "Anchor - tranche 2",
+    "shares_lakh": 234.8451,
+    "days": 90,
+    "pct_float": 0.2892
+   },
+   {
+    "label": "Pre-issue shareholders other than promoters (after the OFS)",
+    "shares_lakh": 3017.77,
+    "days": 180,
+    "pct_float": 2.8825
+   },
+   {
+    "label": "Promoters (Manoj Kumar Meena, Sibabrata Das) incl. minimum contribution",
+    "shares_lakh": 1422.48,
+    "days": 540,
+    "pct_float": 0.35
+   }
+  ]
+ },
+ "brlm": {
+  "bankers": [
+   {
+    "name": "IIFL Capital Services Limited",
+    "owner": "Promoter group led by the IIFL founders; shareholding percentages not sourced in this run",
+    "listed": "Yes (formerly IIFL Securities Limited) - listing status per secondary sources, unverified",
+    "summary": {
+     "FY2024-25": {
+      "ipos": 16,
+      "amount_rs_m": 481737.17,
+      "d30_discount_lt25": 1,
+      "d30_premium_gt50": 6,
+      "d30_premium_25_50": 4,
+      "d30_premium_lt25": 5,
+      "d180_discount_25_50": 2,
+      "d180_premium_gt50": 6,
+      "d180_premium_25_50": 4,
+      "d180_premium_lt25": 4
+     },
+     "FY2025-26": {
+      "ipos": 29,
+      "amount_rs_m": 710091.04,
+      "d30_discount_25_50": 2,
+      "d30_discount_lt25": 9,
+      "d30_premium_gt50": 1,
+      "d30_premium_25_50": 6,
+      "d30_premium_lt25": 11,
+      "d180_discount_25_50": 6,
+      "d180_discount_lt25": 6,
+      "d180_premium_gt50": 5,
+      "d180_premium_25_50": 3,
+      "d180_premium_lt25": 8
+     },
+     "FY2026-27": {
+      "ipos": 19,
+      "amount_rs_m": 420721.21,
+      "d30_discount_lt25": 4,
+      "d30_premium_gt50": 2,
+      "d30_premium_25_50": 2,
+      "d180_premium_25_50": 1
+     }
+    },
+    "short": "IIFL"
+   }
+  ],
+  "issues": [
+   {
+    "issuer": "National Stock Exchange of India Ltd",
+    "sector": "Stock exchange / market infrastructure",
+    "listing_gain": 0.0084,
+    "d30": null,
+    "rev_growth": 0.1232,
+    "pat_growth": 0.2256,
+    "listing_date": "2026-09-24"
+   },
+   {
+    "issuer": "Karamtara Engineering Ltd",
+    "sector": "Transmission towers & solar structures",
+    "listing_gain": 0.2598,
+    "d30": null,
+    "rev_growth": 0.778,
+    "pat_growth": 1.2284,
+    "listing_date": "2026-09-17"
+   },
+   {
+    "issuer": "Asset Reconstruction Company (India) Ltd",
+    "sector": "Asset reconstruction / financial services",
+    "listing_gain": 0.0,
+    "d30": null,
+    "rev_growth": 0.3208,
+    "pat_growth": null,
+    "listing_date": "2026-09-17"
+   },
+   {
+    "issuer": "Rentomojo Ltd",
+    "sector": "Not stated in offer document",
+    "listing_gain": 0.1942,
+    "d30": null,
+    "rev_growth": null,
+    "pat_growth": null,
+    "listing_date": "2026-09-17"
+   },
+   {
+    "issuer": "Manipal Payment & Identity Solutions Ltd",
+    "sector": "Not stated in offer document",
+    "listing_gain": -0.0265,
+    "d30": null,
+    "rev_growth": null,
+    "pat_growth": null,
+    "listing_date": "2026-09-17"
+   },
+   {
+    "issuer": "Orient Cables (India) Ltd",
+    "sector": "Cables and wires",
+    "listing_gain": 0.5331,
+    "d30": null,
+    "rev_growth": null,
+    "pat_growth": null,
+    "listing_date": "2026-10-05"
+   },
+   {
+    "issuer": "Elevate Campuses Ltd",
+    "sector": "Student housing / real estate",
+    "listing_gain": -0.0191,
+    "d30": null,
+    "rev_growth": null,
+    "pat_growth": null,
+    "listing_date": "2026-09-30"
+   },
+   {
+    "issuer": "Kanohar Electricals Ltd",
+    "sector": "Electrical equipment",
+    "listing_gain": 0.0847,
+    "d30": null,
+    "rev_growth": null,
+    "pat_growth": null,
+    "listing_date": "2026-09-16"
+   },
+   {
+    "issuer": "Moneyview Ltd",
+    "sector": "Digital lending (NBFC)",
+    "listing_gain": 0.6176,
+    "d30": null,
+    "rev_growth": null,
+    "pat_growth": null,
+    "listing_date": "2026-10-01"
+   },
+   {
+    "issuer": "AceVector Ltd",
+    "sector": "Consumer internet",
+    "listing_gain": -0.115,
+    "d30": null,
+    "rev_growth": null,
+    "pat_growth": null,
+    "listing_date": "2026-10-05"
+   }
+  ]
+ },
+ "swot": {
+  "strengths": [
+   "BLDC energy-efficient fan brand with in-house motor design; R&D 5-7% of revenue (p. 197)",
+   "Revenue +34.8% FY26, +47.8% H1 FY27 (p. 197)",
+   "Home-appliance segment margin 11.7% FY26 (p. 197)",
+   "51,378 retail touchpoints and strong online share (p. 33)"
+  ],
+  "weaknesses": [
+   "Loss-making every year since 2012; accumulated losses Rs 689 cr",
+   "Negative operating cash flow in three of the last four periods",
+   "Kitchen appliances and components loss-making (segment margins -35% and -24% FY26)",
+   "Working capital rose to 20.7% of revenue in FY26"
+  ],
+  "opportunities": [
+   "Energy-efficiency rules (BEE star ratings) favouring BLDC fans",
+   "Kitchen appliances and smart locks as new categories",
+   "Selling BLDC motors and components to other makers",
+   "Rs 130 cr of issue money for brand marketing"
+  ],
+  "threats": [
+   "Large incumbents (Crompton, Havells, Orient, Bajaj, Usha) moving into BLDC",
+   "GST notices of Rs 394 cr",
+   "Seasonal fan demand and copper/aluminium costs",
+   "Losses persisting as new categories scale"
+  ]
+ },
+ "earnings_quality": {
+  "years": [
+   "FY24",
+   "FY25",
+   "FY26"
+  ],
+  "price": 127.0,
+  "shares": 54.9816,
+  "tax": 0.2517,
+  "rows": [
+   {
+    "basis": "Reported FY26",
+    "pat": -126.21,
+    "eps": -2.2955,
+    "pe": null
+   },
+   {
+    "basis": "FY26 after: exceptional charges",
+    "pat": -116.5494,
+    "eps": -2.1198,
+    "pe": null
+   },
+   {
+    "basis": "FY24-FY26 average, reported",
+    "pat": -143.04,
+    "eps": -2.6016,
+    "pe": null
+   },
+   {
+    "basis": "FY24-FY26 average, adjusted",
+    "pat": -139.8198,
+    "eps": -2.543,
+    "pe": null
+   }
+  ],
+  "adjustments": [
+   {
+    "item": "Exceptional items (cost-optimisation advisers, gratuity past service)",
+    "short": "exceptional charges",
+    "pre_tax": [
+     0.0,
+     0.0,
+     12.91
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "p. 90; note 27b",
+    "reason": "FY26 exceptional expense Rs 12.91 cr (Rs 11.60 cr fees to external advisers for one-time cost optimisation, Rs 1.31 cr gratuity past service cost); non-recurring, so added back. This raises earnings.",
+    "post_tax": [
+     0.0,
+     0.0,
+     9.6606
+    ],
+    "pe_if_applied": null
+   },
+   {
+    "item": "H1 FY27 net exceptional gain (management bonus write-back less fair value of shares issuable)",
+    "short": "H1 exceptional gain",
+    "pre_tax": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "include": false,
+    "confidence": "High",
+    "page": "p. 90; note 27b",
+    "reason": "Outside the three full years: H1 FY27 PAT of Rs 15.9 cr includes a net exceptional gain of Rs 93.0 cr (Rs 192.5 cr write-back of a management bonus liability no longer payable, less Rs 99.4 cr fair value of additional shares issuable). Without it H1 FY27 is a pre-tax loss of Rs 77.1 cr. Shown for information.",
+    "post_tax": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "pe_if_applied": null
+   },
+   {
+    "item": "Employee stock option cost",
+    "short": "ESOP cost",
+    "pre_tax": [
+     9.21,
+     10.59,
+     13.24
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "risk factor 52",
+    "reason": "ESOP cost Rs 9.2 / 10.6 / 13.2 cr is a real cost of paying staff in shares and stays in earnings; the company's 'Adjusted EBITDA' excludes it. Shown for information only.",
+    "post_tax": [
+     6.8918,
+     7.9245,
+     9.9075
+    ],
+    "pe_if_applied": null
+   }
+  ],
+  "adjusted_pat": [
+   -199.08,
+   -103.83,
+   -116.5494
+  ],
+  "pe_reported": null,
+  "pe_adjusted": null,
+  "pat_change": -0.0765,
+  "material": false,
+  "verdict": "Reported P/E is a fair measure: the adjustments found move FY26 PAT by -7.7%, within the 10% threshold.",
+  "flags": [
+   "FY26 exceptional expense Rs 12.91 cr (Rs 11.60 cr fees to external advisers for one-time cost optimisation, Rs 1.31 cr gratuity past service cost); non-recurring, so added back. This raises earnings."
+  ],
+  "checked": [
+   "No tax charge or credit: losses each year (p. 90)",
+   "Little capitalised: intangibles Rs 0.4 cr at Sep-26 (p. 88)",
+   "Interest income on deposits Rs 14.1 cr FY26 is recurring treasury income on lien-marked deposits (p. 91)",
+   "No goodwill or revaluation (p. 88)",
+   "H1 FY27 is not annualised"
+  ]
+ },
+ "counts": {
+  "fail": 0,
+  "watch": 3,
+  "pass": 9,
+  "open": 4
+ }
+}

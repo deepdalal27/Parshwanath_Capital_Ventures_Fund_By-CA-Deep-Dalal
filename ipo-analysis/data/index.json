@@ -1,6 +1,79 @@
 {
-  "updated": "2026-12-05T13:17Z",
+  "updated": "2026-12-12T13:10Z",
   "issuers": [
+    {
+      "slug": "atomberg-technologies-ltd",
+      "company": "Atomberg Technologies Limited",
+      "platform": "Mainboard",
+      "stage": "RHP",
+      "filed_on": "2026-12-07",
+      "analysed_on": "2026-12-12",
+      "sector": "Consumer appliances (BLDC fans, mixer-grinders, kitchen appliances, smart locks) and proprietary BLDC motors and components (Mumbai; plant at Pune)",
+      "brlm": "ICICI Securities; Avendus Capital; IIFL Capital Services",
+      "issue_size_cr": 1329.57,
+      "price_band": "Rs 120-127",
+      "open_date": "2026-12-11",
+      "close_date": "2026-12-15",
+      "allotment_date": "2026-12-16",
+      "listing_date": "2026-12-18",
+      "lot_size": 118,
+      "exchange": "NSE, BSE",
+      "depth": "Full",
+      "rhp_read": true,
+      "company_pe": {
+        "period": "FY26",
+        "pat_cr": -126.21,
+        "pat_basis": "attributable to owners (loss)",
+        "eps_basic": -3.09,
+        "eps_diluted": -3.09,
+        "industry_pe": null,
+        "source": "RHP p. 196 (Basis for Offer Price); PAT Annexure II",
+        "note": "Loss-making: FY26 basic and diluted EPS Rs (3.09), so the company's P/E is not meaningful. The RHP states no listed peer exists and gives no industry P/E. H1 FY27 EPS Rs 0.61 basic (not annualised) comes from a Rs 93.0 cr net exceptional gain. Band as announced by the company and reported; the RHP prints [●].",
+        "pe_floor_basic": null,
+        "pe_cap_basic": null,
+        "pe_floor_diluted": null,
+        "pe_cap_diluted": null,
+        "floor": 120.0,
+        "cap": 127.0
+      },
+      "call": "Avoid",
+      "business_stage": "Scaling, loss-making (revenue +35-48%; EBITDA near break-even in H1 FY27 before ESOP cost; new categories in build-out)",
+      "headline": "A fast-growing BLDC fan and appliance brand (FY26 revenue Rs 1,294 cr, +35%; H1 FY27 +48%) that has lost money every year since 2012 and burns cash, priced at a Rs 6,969 cr market cap (5.4x FY26 revenue); 68% of the issue is investors selling, and GST notices of Rs 394 cr sit unprovided.",
+      "red_flags": [
+        "Loss every year since 2012: owners' loss Rs 199.1 / 103.8 / 126.2 cr FY24-26; H1 FY27 profit Rs 26.1 cr only from a Rs 93.0 cr net exceptional gain (p. 90)",
+        "Reported EBITDA (20.2%) / (5.3%) / (3.9%) FY24-26 and (1.9%) in H1 FY27; home appliances earn 11.7%, kitchen and components lose money (p. 197)",
+        "CFO Rs (78.2) / 12.5 / (248.4) cr FY24-26 and Rs (16.5) cr in H1 FY27 (pp. 91-93)",
+        "GST show-cause notices FY23-25 of Rs 393.8 cr at Sep-26, 145% of net worth, not provided (p. 94)",
+        "OFS Rs 904.6 cr of a Rs 1,329.6 cr issue by seven investors (costs Rs 6.68-60.60); last secondary trades at Rs 98.72 (pp. 182, 199-202)",
+        "Rs 230 cr of the Rs 425 cr fresh issue funds marketing and R&D spend; Rs 90 cr repays debt (p. 183)"
+      ],
+      "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html",
+      "status": "analysed",
+      "counts": {
+        "fail": 0,
+        "watch": 3,
+        "pass": 9,
+        "open": 4
+      },
+      "focus_top": [
+        "Cash flow vs profit",
+        "Contingent liabilities",
+        "CARO / audit trail"
+      ],
+      "neutral": {
+        "dcf": -1.4958,
+        "relative": null,
+        "blended": -1.4958,
+        "upside_floor": -1.0125,
+        "upside_cap": -1.0118
+      },
+      "bear": -6.5182,
+      "bull": 12.0223,
+      "pdf": "ATOMBERG_TECHNOLOGIES_LT_Report.pdf",
+      "pe_reported": null,
+      "pe_adjusted": null,
+      "eq_material": false
+    },
     {
       "slug": "mehta-hitech-industries-ltd",
       "company": "Mehta Hitech Industries Limited",

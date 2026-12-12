@@ -1,6 +1,6 @@
 {
-  "last_scan": "2026-12-05T13:17Z",
-  "today_ist": "2026-12-05",
+  "last_scan": "2026-12-12T13:09Z",
+  "today_ist": "2026-12-12",
   "coverage": "Every IPO with a filed RHP and an announced price band. DRHPs are not covered.",
   "errors": [
     "NSE api/ipo-current-issue: HTTP 301 ",
@@ -222,7 +222,7 @@
       "price_band": "Rs 85-90",
       "lot_size": 1600,
       "source": "BSE SME (added manually). Band Rs 85-90, lot 1,600, fresh issue 28,64,000 shares, RHP dated 25-Nov-2026 per tracker reports (Chanakya Nipothi, IPO Guru); RHP PDF not yet located",
-      "status": "Open",
+      "status": "Closed",
       "slug": "vishwas-refoils-consumer-ltd",
       "report": "to_do"
     },
@@ -236,7 +236,7 @@
       "price_band": "Rs 625-657",
       "lot_size": 22,
       "source": "SEBI RHP; price band Rs 625-657, lot 22, OFS Rs 2,830.79 cr from the company's announcement (as reported by Upstox/Kotak Neo)",
-      "status": "Open",
+      "status": "Closed",
       "slug": "encube-ethicals-ltd",
       "report": "published",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html",
@@ -262,7 +262,7 @@
       "listing_date": "2026-12-11",
       "price_band": "Rs 611-642",
       "source": "SEBI RHP dated 27-Nov-2026; price band Rs 611-642 and lot 23 from the company's announcement (as reported by Angel One/Kotak Neo/AIR News, 1-Dec-2026); fresh issue Rs 550 cr; anchor 3-Dec",
-      "status": "Open",
+      "status": "Closed",
       "slug": "tmc-transformers-india-ltd",
       "report": "published",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html",
@@ -286,7 +286,7 @@
       "exchange": "NSE, BSE",
       "price_band": "Rs 166-175",
       "source": "SEBI RHP; price band Rs 166-175, lot 85, fresh Rs 200 cr + OFS 2.64 cr shares (~Rs 662.65 cr) from the company's announcement (as reported by Business Standard/IPO Guru); anchor raised Rs 298.2 cr",
-      "status": "Open",
+      "status": "Closed",
       "slug": "travelstack-tech-ltd",
       "report": "published",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html",
@@ -317,7 +317,7 @@
       "price_band": "Rs 142-152",
       "lot_size": 98,
       "source": "SEBI RHP dated 01-Dec-2026; price band Rs 142-152, lot 98, fresh Rs 98.80 cr + OFS Rs 182.40 cr from the company's announcement (as reported by Upstox/Angel One/BW Businessworld); anchor 4-Dec",
-      "status": "Upcoming",
+      "status": "Closed",
       "slug": "gujarat-victory-forgings-ltd",
       "report": "published",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
@@ -342,7 +342,7 @@
       "close_date": "2026-12-10",
       "price_band": "Rs 225-240",
       "source": "SEBI RHP; price band Rs 225-240, lot 60, fresh issue of 63.96 lakh shares (~Rs 153.5 cr) from the company's announcement (as reported by Upstox/Groww); anchor 7-Dec",
-      "status": "Upcoming",
+      "status": "Closed",
       "slug": "mehta-hitech-industries-ltd",
       "report": "published",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
@@ -371,7 +371,7 @@
       "price_band": "Rs 211-222",
       "lot_size": 67,
       "source": "NSE archive RHP (RHP_MILEGEARS.zip); price band Rs 211-222, lot 67, fresh Rs 800 cr + OFS Rs 175 cr per company announcement (as reported by BusinessToday/IPO Guru, 3-Dec-2026)",
-      "status": "Upcoming",
+      "status": "Closed",
       "slug": "milestone-gears-ltd",
       "report": "published",
       "rhp_zip": "https://nsearchives.nseindia.com/content/ipo/RHP_MILEGEARS.zip"
@@ -386,7 +386,7 @@
       "price_band": "Rs 123-130",
       "lot_size": 115,
       "source": "Price band Rs 123-130, lot 115, ~Rs 1,494 cr (fresh Rs 750 cr + OFS) per company announcement (as reported by Upstox/Entrackr/YourStory); RHP not yet located on SEBI or NSE archive",
-      "status": "Upcoming",
+      "status": "Closed",
       "slug": "incred-holdings-ltd",
       "report": "to_do"
     },
@@ -397,9 +397,70 @@
       "open_date": "2026-12-09",
       "price_band": "TBA",
       "source": "Reported to open 9-Dec (Zee Business); price band and RHP not yet located",
-      "status": "Upcoming",
+      "status": "Open",
       "slug": "veritas-finance-ltd",
-      "report": "to_do"
+      "report": "to_do",
+      "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/veritas-finance-limited-rhp_106210.html",
+      "rhp_filed_on": "2026-12-11",
+      "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796963161800.pdf"
+    },
+    {
+      "company": "Social Worth Technologies Limited",
+      "platform": "Mainboard",
+      "exchange": "NSE, BSE",
+      "open_date": "2026-12-10",
+      "close_date": "2026-12-14",
+      "listing_date": "2026-12-17",
+      "price_band": "Rs 170-179",
+      "lot_size": 83,
+      "source": "SEBI RHP dated 4-Dec-2026 (corrigendum 10-Dec on retail maximum bid wording); price band Rs 170-179, lot 83, fresh Rs 750.42 cr + OFS Rs 668.39 cr from the company's announcement (as reported by Zee Business/IPO Premium); anchor 9-Dec",
+      "status": "Open",
+      "slug": "social-worth-technologies-ltd",
+      "report": "to_do",
+      "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html",
+      "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796704805689.pdf",
+      "rhp_filed_on": "2026-12-08",
+      "sebi_filings": [
+        {
+          "date": "2026-12-10",
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Social%20Worth%20Technologies%20Limited%20-Corrigendum%20to%20RHP._p.pdf"
+        },
+        {
+          "date": "2026-12-10",
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Social%20Worth%20Technologies%20Limited%20-Corrigendum%20to%20RHP._p.pdf"
+        },
+        {
+          "date": "2026-12-08",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html"
+        }
+      ]
+    },
+    {
+      "company": "Atomberg Technologies Limited",
+      "platform": "Mainboard",
+      "exchange": "NSE, BSE",
+      "open_date": "2026-12-11",
+      "close_date": "2026-12-15",
+      "listing_date": "2026-12-18",
+      "price_band": "Rs 120-127",
+      "lot_size": 118,
+      "source": "SEBI RHP (filed 7-Dec-2026); price band Rs 120-127, lot 118, ~Rs 1,329.57 cr (fresh ~Rs 425 cr + OFS) from the company's announcement (as reported by Upstox/Kotak Neo/Angel One); anchor 10-Dec",
+      "status": "Open",
+      "slug": "atomberg-technologies-ltd",
+      "report": "published",
+      "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html",
+      "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796617177892.pdf",
+      "rhp_filed_on": "2026-12-07",
+      "sebi_filings": [
+        {
+          "date": "2026-12-07",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html"
+        },
+        {
+          "date": "2026-12-07",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html"
+        }
+      ]
     }
   ]
 }
