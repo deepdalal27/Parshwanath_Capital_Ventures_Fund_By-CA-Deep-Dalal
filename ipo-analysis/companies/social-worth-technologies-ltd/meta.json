@@ -1,0 +1,137 @@
+{
+  "slug": "social-worth-technologies-ltd",
+  "company": "Social Worth Technologies Limited",
+  "platform": "Mainboard",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-12-04",
+  "doc_date": "2026-12-04",
+  "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html",
+  "sector": "Digital consumer lending, Fibe app: salaried personal loans and purchase finance through NBFC subsidiary EarlySalary Services",
+  "brlm": "Kotak Mahindra Capital; Axis Capital; DAM Capital; JM Financial",
+  "issue_size_cr": 1418.39,
+  "price_band": "Rs 170-179",
+  "open_date": "2026-12-10",
+  "close_date": "2026-12-14",
+  "allotment_date": "2026-12-15",
+  "listing_date": "2026-12-17",
+  "lot_size": 83,
+  "exchange": "NSE, BSE",
+  "depth": "Full",
+  "exit_route": "2-3 year hold (assumed)",
+  "status": "analysed",
+  "published_after_open": "Report published on 12-Dec-2026, after the issue opened on 10-Dec-2026 (closes 14-Dec).",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 257.47,
+    "pat_basis": "restated consolidated, after an exceptional charge of Rs 33.36 cr (Rs 290.83 cr before it)",
+    "eps_basic": 8.6,
+    "eps_diluted": 8.05,
+    "industry_pe": {
+      "high": 73.16,
+      "low": 15.34,
+      "avg": 36.61
+    },
+    "source": "RHP pp. 168-169 (Basis for Offer Price); PAT p. 81",
+    "note": "EPS on weighted shares after the Rs 10 to Rs 5 split and 399:1 bonus (May-2026) and CCPS conversion. At Rs 179 the post-issue share count is about 37.99 crore (33.80 crore pre-issue + 4.19 crore fresh), so FY26 PAT gives Rs 6.78 per share (P/E 26.4x) and PAT before the exceptional charge Rs 7.66 (23.4x). Industry P/E is from the issuer's five-lender peer set at closing prices of 3-Dec-2026 (p. 169). Band as announced by the company and reported (Zee Business, IPO Premium); the RHP prints [●].",
+    "pe_floor_basic": 19.77,
+    "pe_cap_basic": 20.81,
+    "pe_floor_diluted": 21.12,
+    "pe_cap_diluted": 22.24,
+    "floor": 170.0,
+    "cap": 179.0
+  },
+  "call": "Subscribe",
+  "business_stage": "Scaling (AUM Rs 10,854 cr at Sep-26, +68.7% year on year; profitable since FY24, ROE 14.95% in FY26)",
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor bidding 9-Dec-2026; allocation not compiled at writing"
+  },
+  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the upper band of Rs 179 (as announced by the company and reported): Neutral fair value Rs 173.4 (lender FCFE-style DCF Rs 104.9 and relative Rs 241.9 on P/E and P/B, blended 50:50) is 3.1% below the price, within the -10% line, so the Subscribe limb applies; Bull Rs 201.9 is 12.8% above. At the Rs 170 floor the Neutral value is 2.0% above. It would read Neutral above about Rs 193. The call rests on the peer multiples (DCF alone is Rs 105) and is sensitive to the capital assumption: treating all net worth as required capital gives Rs 140 (-21.9%, Neutral). Published 12-Dec-2026, after the issue opened on 10-Dec (closes 14-Dec). No material issue under the Fund's rules.",
+  "headline": "A fast-growing, profitable digital consumer lender (AUM Rs 10,854 cr, +68.7%; FY26 PAT Rs 257 cr, ROE 15%; GS3 1.56%) priced at 26.4x FY26 earnings (23.4x before a one-off) and 2.3x post-issue book, against lender peer medians of 34.3x and 3.1x; Neutral-case fair value Rs 173, 3% below the cap.",
+  "red_flags": [
+    "Revenue from operations Rs 771.9 / 1,208.9 / 1,584.6 cr FY24-26 and Rs 1,101.5 cr in H1 FY27 (+57.7%); PAT Rs 101.3 / 113.7 / 257.5 cr and Rs 224.6 cr in H1 (p. 81)",
+    "AUM Rs 4,064 / 5,268 / 8,603 / 10,854 cr; 42.6% off-book with co-lenders; default loss guarantees Rs 237 cr (pp. 84, 171-172)",
+    "Credit cost: impairment Rs 420 cr in FY26, about 9.9% of average on-book loans; GS3 1.56%, NS3 0.34% at Sep-26 after write-offs of Rs 203 cr (pp. 32, 81, 172)",
+    "CRAR at ESPL 27.2% to 24.0% (Mar-24 to Sep-26); Rs 1,100 cr infused since FY24, Rs 562.6 cr more from this issue (pp. 39, 158)",
+    "Fresh Rs 750 cr + OFS Rs 668 cr by PE/VC investors (WACA about Rs 64); last secondary deals at Rs 230 in Sep-Nov 2026 (pp. 1, 178)",
+    "At Rs 179: 26.4x FY26 PAT (23.4x before the one-off), P/B 2.3x post-issue vs peer medians 34.3x and 3.1x (pp. 168-169)"
+  ],
+  "swot": {
+    "strengths": [
+      "ROE 14.95% in FY26 with GS3 1.20% (pp. 168, 172)",
+      "16.08 lakh active customers, 83.9% repeat rate (p. 171)",
+      "Cost of borrowing 12.4% to 10.6% FY24-26 (p. 34)",
+      "Rating upgraded BBB+ to A/A+ (p. 39)"
+    ],
+    "weaknesses": [
+      "Credit cost about 9.9% of average loans (p. 81)",
+      "Negative CFO as loans grow (p. 82)",
+      "CRAR down to 24.0% (p. 39)",
+      "CARO audit-trail observations (p. 33)"
+    ],
+    "opportunities": [
+      "Salaried credit under-penetrated (p. 24)",
+      "Purchase finance AUM Rs 2,598 cr (p. 171)",
+      "Co-lending keeps growth capital-light (p. 231)",
+      "Lower funding cost with rating upgrades (p. 34)"
+    ],
+    "threats": [
+      "RBI action on unsecured consumer credit (p. 30)",
+      "Credit cycle in small-ticket personal loans (p. 32)",
+      "Co-lending partner dependence (p. 231)",
+      "Digital-lending rules and data privacy (p. 30)"
+    ]
+  },
+  "reference_note": "Band Rs 170-179, lot 83 (company announcement as reported; RHP prints [●]). At Rs 179: about 37.99 crore post-issue shares, market cap about Rs 6,800 cr; P/E 26.4x FY26 PAT (23.4x before the exceptional charge); company's own P/E 20.8x basic (weighted pre-issue shares); P/B 2.3x on Mar-26 net worth plus net fresh proceeds.",
+  "files": {
+    "screening": "SOCIAL_WORTH_TECHNOLOGIE_01_Screening.xlsx",
+    "anchor": "SOCIAL_WORTH_TECHNOLOGIE_02_Anchor_QIB.xlsx",
+    "valuation": "SOCIAL_WORTH_TECHNOLOGIE_03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "SOCIAL_WORTH_TECHNOLOGIE_Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 63.4663,
+      "relative": 241.8643,
+      "blended": 152.6653,
+      "upside_floor": -0.102,
+      "upside_cap": -0.1471
+    },
+    "neutral": {
+      "dcf": 104.9484,
+      "relative": 241.8643,
+      "blended": 173.4064,
+      "upside_floor": 0.02,
+      "upside_cap": -0.0312
+    },
+    "flags": [
+      "AMBER: DCF and relative diverge by -56.6% - the divergence is the finding; name its cause",
+      "AMBER: TV above 75% of EV - DCF is mostly a terminal guess"
+    ],
+    "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
+    "objects_floor": null,
+    "bull": {
+      "dcf": 161.845,
+      "relative": 241.8643,
+      "blended": 201.8546,
+      "upside_floor": 0.1874,
+      "upside_cap": 0.1277
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 6,
+    "pass": 8,
+    "open": 2
+  },
+  "focus_top": [
+    "Cash flow vs profit",
+    "Customer / supplier / geographic concentration",
+    "Contingent liabilities"
+  ],
+  "analysed_on": "2026-12-12"
+}

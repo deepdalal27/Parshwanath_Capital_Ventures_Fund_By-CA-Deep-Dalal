@@ -1,0 +1,950 @@
+{
+ "slug": "social-worth-technologies-ltd",
+ "company": "Social Worth Technologies Limited",
+ "generated": "2026-12-12T13:18Z",
+ "kpis": [
+  {
+   "label": "Revenue FY26",
+   "value": 1584.55,
+   "fmt": "cr",
+   "sub": "CAGR FY24-FY26",
+   "subval": 0.4328,
+   "subfmt": "pct"
+  },
+  {
+   "label": "PAT FY26",
+   "value": 257.47,
+   "fmt": "cr",
+   "sub": "CAGR FY24-FY26",
+   "subval": 0.5947,
+   "subfmt": "pct"
+  },
+  {
+   "label": "EBITDA margin",
+   "value": 0.2479,
+   "fmt": "pct",
+   "sub": "FY24",
+   "subval": null,
+   "subfmt": "pct"
+  },
+  {
+   "label": "Cash conversion (CFO / PAT, 3 yrs)",
+   "value": -7.4889,
+   "fmt": "pct",
+   "tone": "bad"
+  },
+  {
+   "label": "Cash tax rate (3 yrs)",
+   "value": 0.3397,
+   "fmt": "pct",
+   "tone": "good"
+  },
+  {
+   "label": "P/E at reference (post-issue)",
+   "value": 24.19,
+   "fmt": "x",
+   "sub": "peer median",
+   "subval": 34.293,
+   "subfmt": "x"
+  },
+  {
+   "label": "Adjusted P/E (earnings quality)",
+   "value": 24.9,
+   "fmt": "x",
+   "sub": "reported",
+   "subval": 27.32,
+   "subfmt": "x"
+  },
+  {
+   "label": "Blended value (Neutral)",
+   "value": 173.4064,
+   "fmt": "rs",
+   "sub": "vs reference",
+   "subval": -0.0312,
+   "subfmt": "pct"
+  },
+  {
+   "label": "Reference price",
+   "value": 179.0,
+   "fmt": "rs",
+   "sub": "Band Rs 170-179, lot 83 (company announcement as reported; RHP prints [●]). At Rs 179: about 37.99 crore post-issue shares, market cap about Rs 6,800 cr; P/E 26.4x FY26 PAT (23.4x before the exceptional charge); company's own P/E 20.8x basic (weighted pre-issue shares); P/B 2.3x on Mar-26 net worth plus net fresh proceeds."
+  }
+ ],
+ "focus": [
+  {
+   "level": "WATCH",
+   "title": "Cash flow vs profit",
+   "detail": "CFO -Rs 946.68 / -872.47 / -1,718.98 cr FY24-26 and -Rs 723.53 cr in H1 FY27 against PAT Rs 101.25 / 113.73 / 257.47 / 224.59 cr. For a lender this reflects loan growth (on-book gross loans Rs 2,287 cr to Rs 6,230 cr), funded by borrowings (Rs 1,434 cr to Rs 4,258 cr) and Rs 1,100 cr of equity infused into ESPL since FY24. Operating profit before working-capital changes is positive (Rs 594.98 cr FY26). Growth needs continuous external capital.",
+   "page": "p. 82"
+  },
+  {
+   "level": "WATCH",
+   "title": "Customer / supplier / geographic concentration",
+   "detail": "Customer base granular (16.08 lakh unique active customers at Sep-26) but the model is concentrated in unsecured short-tenor personal loans (PL AUM Rs 8,255 cr of Rs 10,854 cr) and depends on 10 co-lending partners funding up to 90% of loans; off-book managed AUM 42.6% of total.",
+   "page": "pp. 24, 171-172, 231"
+  },
+  {
+   "level": "WATCH",
+   "title": "Contingent liabilities",
+   "detail": "Default loss guarantees to lending partners Rs 237.12 cr at Sep-26 (9.4% of net worth) are real credit exposure on off-book loans; corporate guarantee for the subsidiary Rs 3,745.36 cr is intra-group.",
+   "page": "p. 84"
+  },
+  {
+   "level": "WATCH",
+   "title": "Auditor qualifications / changes",
+   "detail": "S.R. Batliboi & Co. LLP; opinion unmodified, but CARO/other-legal observations: audit-trail and server back-up gaps, a demand loan to the subsidiary without a repayment schedule, a FY24 statutory-dues delay and a FY25 fraud of Rs 0.40 cr at the subsidiary.",
+   "page": "p. 33"
+  },
+  {
+   "level": "WATCH",
+   "title": "CARO / audit trail",
+   "detail": "RBI penalty Rs 0.032 cr on ESPL (FY22 inspection); RBI compounding Rs 0.174 cr for late FDI filings; RoC penalties Rs 0.30 cr for 2018-19 private-placement lapses (paid). Small amounts, but a regulated lender with a compliance history.",
+   "page": "pp. 30, 41"
+  },
+  {
+   "level": "WATCH",
+   "title": "Firm means of finance",
+   "detail": "Industry report (1Lattice) commissioned and paid for by the company.",
+   "page": "p. 24"
+  },
+  {
+   "level": "GUARD",
+   "title": "Valuation model guard",
+   "detail": "AMBER: DCF and relative diverge by -56.6% - the divergence is the finding; name its cause",
+   "page": ""
+  },
+  {
+   "level": "GUARD",
+   "title": "Valuation model guard",
+   "detail": "AMBER: TV above 75% of EV - DCF is mostly a terminal guess",
+   "page": ""
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (medium)",
+   "detail": "Anchor book (bids 9-Dec-2026)",
+   "page": "NSE / BSE anchor allocation"
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (medium)",
+   "detail": "Vintage-wise loss curves and stage-2 share of the book",
+   "page": "Company"
+  }
+ ],
+ "comfort": [
+  {
+   "title": "Bonus issue / share-count consistency",
+   "detail": "Face value split Rs 10 to Rs 5 and 399:1 bonus (May-2026); all CCPS converted before the RHP; EPS restated for both in every year (basic Rs 3.86 / 3.87 / 8.60 FY24-26).",
+   "page": "pp. 98, 134, 168"
+  },
+  {
+   "title": "Current vs deferred tax",
+   "detail": "Current tax Rs 42.08 / 54.20 / 122.89 cr = 31% / 35% / 35% of PBT; deferred-tax credits come from expected-credit-loss provisions (DTA Rs 82.71 cr at Mar-26).",
+   "page": "p. 81"
+  },
+  {
+   "title": "Objects arithmetic as price floor",
+   "detail": "Fresh issue Rs 750 cr: Rs 562.6 cr to ESPL for its capital base (Rs 400 cr FY27, Rs 162.6 cr FY28), general corporate purposes up to 25% of gross proceeds. Growth capital for a lender; specific and deployable within two years.",
+   "page": "p. 158"
+  },
+  {
+   "title": "Revaluation reserve",
+   "detail": "No revaluation reserve.",
+   "page": "p. 80"
+  },
+  {
+   "title": "Goodwill vs tangible equity",
+   "detail": "Goodwill Rs 1.21 cr, immaterial.",
+   "page": "p. 80"
+  },
+  {
+   "title": "Monitoring agency",
+   "detail": "Fresh issue above Rs 100 cr: a monitoring agency is appointed for the use of proceeds.",
+   "page": "p. 158"
+  },
+  {
+   "title": "Eligibility re-computation",
+   "detail": "Offer under Reg 6(1); no identifiable promoter (professionally managed, investor-held).",
+   "page": "p. 1"
+  },
+  {
+   "title": "SME conditions",
+   "detail": "Litigation routine for a lender: 1,246 recovery cases under the Payment and Settlement Systems Act worth Rs 25.82 cr filed by the group.",
+   "page": "p. 427"
+  }
+ ],
+ "scorecard": [
+  {
+   "id": "1",
+   "check": "Bonus issue / share-count consistency",
+   "status": "PASS",
+   "page": "pp. 98, 134, 168",
+   "finding": "Face value split Rs 10 to Rs 5 and 399:1 bonus (May-2026); all CCPS converted before the RHP; EPS restated for both in every year (basic Rs 3.86 / 3.87 / 8.60 FY24-26)."
+  },
+  {
+   "id": "2",
+   "check": "Cash flow vs profit",
+   "status": "WATCH",
+   "page": "p. 82",
+   "finding": "CFO -Rs 946.68 / -872.47 / -1,718.98 cr FY24-26 and -Rs 723.53 cr in H1 FY27 against PAT Rs 101.25 / 113.73 / 257.47 / 224.59 cr. For a lender this reflects loan growth (on-book gross loans Rs 2,287 cr to Rs 6,230 cr), funded by borrowings (Rs 1,434 cr to Rs 4,258 cr) and Rs 1,100 cr of equity infused into ESPL since FY24. Operating profit before working-capital changes is positive (Rs 594.98 cr FY26). Growth needs continuous external capital."
+  },
+  {
+   "id": "3",
+   "check": "Current vs deferred tax",
+   "status": "PASS",
+   "page": "p. 81",
+   "finding": "Current tax Rs 42.08 / 54.20 / 122.89 cr = 31% / 35% / 35% of PBT; deferred-tax credits come from expected-credit-loss provisions (DTA Rs 82.71 cr at Mar-26)."
+  },
+  {
+   "id": "4",
+   "check": "Related-party capex & subsidiaries",
+   "status": "OPEN",
+   "page": "",
+   "finding": "Related-party transaction totals not extracted this run; founder-related exceptional item of Rs 33.36 cr (perquisite tax on ESOP exercise paid on the founders' behalf, p. 40) is the notable related-party item."
+  },
+  {
+   "id": "5",
+   "check": "Objects arithmetic as price floor",
+   "status": "PASS",
+   "page": "p. 158",
+   "finding": "Fresh issue Rs 750 cr: Rs 562.6 cr to ESPL for its capital base (Rs 400 cr FY27, Rs 162.6 cr FY28), general corporate purposes up to 25% of gross proceeds. Growth capital for a lender; specific and deployable within two years."
+  },
+  {
+   "id": "6",
+   "check": "Revaluation reserve",
+   "status": "PASS",
+   "page": "p. 80",
+   "finding": "No revaluation reserve."
+  },
+  {
+   "id": "7",
+   "check": "Goodwill vs tangible equity",
+   "status": "PASS",
+   "page": "p. 80",
+   "finding": "Goodwill Rs 1.21 cr, immaterial."
+  },
+  {
+   "id": "8",
+   "check": "Customer / supplier / geographic concentration",
+   "status": "WATCH",
+   "page": "pp. 24, 171-172, 231",
+   "finding": "Customer base granular (16.08 lakh unique active customers at Sep-26) but the model is concentrated in unsecured short-tenor personal loans (PL AUM Rs 8,255 cr of Rs 10,854 cr) and depends on 10 co-lending partners funding up to 90% of loans; off-book managed AUM 42.6% of total."
+  },
+  {
+   "id": "9",
+   "check": "Contingent liabilities",
+   "status": "WATCH",
+   "page": "p. 84",
+   "finding": "Default loss guarantees to lending partners Rs 237.12 cr at Sep-26 (9.4% of net worth) are real credit exposure on off-book loans; corporate guarantee for the subsidiary Rs 3,745.36 cr is intra-group."
+  },
+  {
+   "id": "10",
+   "check": "Investor presentation vs DRHP",
+   "status": "N.A.",
+   "page": "",
+   "finding": "No investor presentation reviewed."
+  },
+  {
+   "id": "R1",
+   "check": "Auditor qualifications / changes",
+   "status": "WATCH",
+   "page": "p. 33",
+   "finding": "S.R. Batliboi & Co. LLP; opinion unmodified, but CARO/other-legal observations: audit-trail and server back-up gaps, a demand loan to the subsidiary without a repayment schedule, a FY24 statutory-dues delay and a FY25 fraud of Rs 0.40 cr at the subsidiary."
+  },
+  {
+   "id": "R2",
+   "check": "CARO / audit trail",
+   "status": "WATCH",
+   "page": "pp. 30, 41",
+   "finding": "RBI penalty Rs 0.032 cr on ESPL (FY22 inspection); RBI compounding Rs 0.174 cr for late FDI filings; RoC penalties Rs 0.30 cr for 2018-19 private-placement lapses (paid). Small amounts, but a regulated lender with a compliance history."
+  },
+  {
+   "id": "R3",
+   "check": "Monitoring agency",
+   "status": "PASS",
+   "page": "p. 158",
+   "finding": "Fresh issue above Rs 100 cr: a monitoring agency is appointed for the use of proceeds."
+  },
+  {
+   "id": "R4",
+   "check": "Eligibility re-computation",
+   "status": "PASS",
+   "page": "p. 1",
+   "finding": "Offer under Reg 6(1); no identifiable promoter (professionally managed, investor-held)."
+  },
+  {
+   "id": "R5",
+   "check": "SME conditions",
+   "status": "PASS",
+   "page": "p. 427",
+   "finding": "Litigation routine for a lender: 1,246 recovery cases under the Payment and Settlement Systems Act worth Rs 25.82 cr filed by the group."
+  },
+  {
+   "id": "R6",
+   "check": "Lead-manager track record",
+   "status": "OPEN",
+   "page": "",
+   "finding": "Track record of the four lead managers not compiled this run."
+  },
+  {
+   "id": "R7",
+   "check": "Firm means of finance",
+   "status": "WATCH",
+   "page": "p. 24",
+   "finding": "Industry report (1Lattice) commissioned and paid for by the company."
+  }
+ ],
+ "history": {
+  "years": [
+   "FY24",
+   "FY25",
+   "FY26"
+  ],
+  "revenue": [
+   771.86,
+   1208.94,
+   1584.55
+  ],
+  "ebitda": [
+   null,
+   null,
+   392.86
+  ],
+  "pat": [
+   101.25,
+   113.73,
+   257.47
+  ],
+  "cfo": [
+   -946.68,
+   -872.47,
+   -1718.98
+  ],
+  "ebitda_margin": [
+   null,
+   null,
+   0.2479
+  ],
+  "pat_margin": [
+   0.1312,
+   0.0941,
+   0.1625
+  ],
+  "inventory": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "receivables": [
+   24.47,
+   18.07,
+   38.44
+  ],
+  "payables": [
+   42.69,
+   61.79,
+   76.38
+  ],
+  "nwc": [
+   -18.22,
+   -43.72,
+   -37.94
+  ],
+  "nwc_pct": [
+   -0.0236,
+   -0.0362,
+   -0.0239
+  ],
+  "unit": "Rs crore"
+ },
+ "valuation": {
+  "reference": 179.0,
+  "floor": 170.0,
+  "cap": 179.0,
+  "reference_note": "Band Rs 170-179, lot 83 (company announcement as reported; RHP prints [●]). At Rs 179: about 37.99 crore post-issue shares, market cap about Rs 6,800 cr; P/E 26.4x FY26 PAT (23.4x before the exceptional charge); company's own P/E 20.8x basic (weighted pre-issue shares); P/B 2.3x on Mar-26 net worth plus net fresh proceeds.",
+  "scenarios": {
+   "bear": {
+    "dcf": 63.4663,
+    "relative": 241.8643,
+    "blended": 152.6653,
+    "upside_floor": -0.102,
+    "upside_cap": -0.1471
+   },
+   "neutral": {
+    "dcf": 104.9484,
+    "relative": 241.8643,
+    "blended": 173.4064,
+    "upside_floor": 0.02,
+    "upside_cap": -0.0312
+   },
+   "bull": {
+    "dcf": 161.845,
+    "relative": 241.8643,
+    "blended": 201.8546,
+    "upside_floor": 0.1874,
+    "upside_cap": 0.1277
+   }
+  },
+  "objects_floor": null,
+  "wacc": 0.162,
+  "tv_share": 0.9178,
+  "reverse": {
+   "sentence": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
+   "levers": [
+    {
+     "label": "Lever 1 - implied perpetual growth on current FCFF",
+     "required": "n.m. (FCF negative)",
+     "actual": 0.045
+    },
+    {
+     "label": "Lever 2 - implied WACC at terminal g",
+     "required": "n.m. (FCF negative)",
+     "actual": 0.162
+    },
+    {
+     "label": "Lever 3 - required EBIT margin (steady state)",
+     "required": 0.6791446290970683,
+     "actual": 0.2438
+    },
+    {
+     "label": "Lever 4 - required NWC % of revenue (steady state)",
+     "required": "Unreachable: needs negative working capital",
+     "actual": 0.7277
+    }
+   ]
+  }
+ },
+ "dcf": {
+  "years": [
+   "Y0 (A)",
+   "Y1",
+   "Y2",
+   "Y3",
+   "Y4",
+   "Y5"
+  ],
+  "revenue": [
+   1584.55,
+   2218.37,
+   2883.881,
+   3518.3348,
+   4081.2684,
+   4571.0206
+  ],
+  "ebitda": [
+   392.86,
+   465.8577,
+   605.615,
+   738.8503,
+   857.0664,
+   959.9143
+  ],
+  "nopat": [
+   289.1057,
+   341.7813,
+   444.3157,
+   542.0652,
+   628.7956,
+   704.2511
+  ],
+  "fcff": [
+   -154.7943,
+   -124.5688,
+   -41.5073,
+   78.9139,
+   217.8541,
+   346.7319
+  ]
+ },
+ "sensitivity": {
+  "wacc_g": {
+   "rows": [
+    0.142,
+    0.152,
+    0.162,
+    0.172,
+    0.182
+   ],
+   "cols": [
+    0.035,
+    0.04,
+    0.045,
+    0.05,
+    0.055
+   ],
+   "values": [
+    [
+     120.8556,
+     121.9221,
+     123.0706,
+     124.3144,
+     125.6699
+    ],
+    [
+     111.7307,
+     112.4017,
+     113.111,
+     113.8644,
+     114.6687
+    ],
+    [
+     104.1395,
+     104.5376,
+     104.9484,
+     105.3738,
+     105.8156
+    ],
+    [
+     97.7415,
+     97.949,
+     98.154,
+     98.3563,
+     98.5556
+    ],
+    [
+     92.2892,
+     92.3624,
+     92.4243,
+     92.4735,
+     92.5087
+    ]
+   ]
+  },
+  "nwc_margin": {
+   "rows": [
+    0.67,
+    0.7,
+    0.73,
+    0.76,
+    0.79
+   ],
+   "cols": [
+    0.19,
+    0.2,
+    0.21,
+    0.22,
+    0.23
+   ],
+   "values": [
+    [
+     100.5921,
+     105.325,
+     110.058,
+     114.7909,
+     119.5238
+    ],
+    [
+     98.0373,
+     102.7703,
+     107.5032,
+     112.2361,
+     116.9691
+    ],
+    [
+     95.4826,
+     100.2155,
+     104.9484,
+     109.6814,
+     114.4143
+    ],
+    [
+     92.9278,
+     97.6607,
+     102.3937,
+     107.1266,
+     111.8596
+    ],
+    [
+     90.3731,
+     95.106,
+     99.8389,
+     104.5719,
+     109.3048
+    ]
+   ]
+  }
+ },
+ "peers": [
+  {
+   "name": "Bajaj Finance Ltd",
+   "pe": 35.5588,
+   "pb": 5.4834,
+   "issuer": false
+  },
+  {
+   "name": "SBI Cards and Payment Services Ltd",
+   "pe": 24.7036,
+   "pb": 3.1172,
+   "issuer": false
+  },
+  {
+   "name": "Poonawalla Fincorp Ltd",
+   "pe": 73.1598,
+   "pb": 3.1945,
+   "issuer": false
+  },
+  {
+   "name": "OnEMI Technology Solutions Ltd",
+   "pe": 15.3413,
+   "pb": 2.4584,
+   "issuer": false
+  },
+  {
+   "name": "Moneyview Ltd",
+   "pe": 34.293,
+   "pb": 2.8292,
+   "issuer": false
+  },
+  {
+   "name": "Social Worth Technologies Limited at reference",
+   "pe": 24.1852,
+   "pb": 2.4269,
+   "issuer": true
+  }
+ ],
+ "offer": {
+  "structure": [
+   {
+    "label": "Anchor: MF reserved",
+    "value": 141.4249
+   },
+   {
+    "label": "Anchor: insurers & pension",
+    "value": 28.3019
+   },
+   {
+    "label": "Anchor: open pool",
+    "value": 254.5902
+   },
+   {
+    "label": "QIB (non-anchor)",
+    "value": 282.878
+   },
+   {
+    "label": "Non-institutional",
+    "value": 212.1585
+   },
+   {
+    "label": "Retail",
+    "value": 495.0365
+   }
+  ],
+  "issue_cr": 1414.39,
+  "overhang": [
+   {
+    "label": "Anchor - tranche 1",
+    "shares_lakh": 118.5243,
+    "days": 30,
+    "pct_float": 0.2134
+   },
+   {
+    "label": "Anchor - tranche 2",
+    "shares_lakh": 118.5243,
+    "days": 90,
+    "pct_float": 0.1759
+   },
+   {
+    "label": "Pre-issue shareholders after the OFS (investors, founders' LLP, ESOP trust)",
+    "shares_lakh": 3006.71,
+    "days": 180,
+    "pct_float": 3.7944
+   }
+  ]
+ },
+ "brlm": {
+  "bankers": [
+   {
+    "name": "JM Financial Limited",
+    "owner": "Promoted by the Kampani family: J M Financial & Investment Consultancy Services Pvt Ltd 24.77%, Nimesh Kampani 13.11%, J M Assets Management Pvt Ltd 11.36%, Aruna Kampani 2.82%, SNK Investments 1.95%, Vishal Kampani 1.36%; promoter group about 57% (June 2026)",
+    "listed": "Yes (NSE: JMFINANCIL)",
+    "summary": {
+     "FY2026-27": {
+      "ipos": 19,
+      "amount_rs_m": 546659.65,
+      "d30_discount_lt25": 5,
+      "d30_premium_gt50": 3,
+      "d30_premium_25_50": 1,
+      "d30_premium_lt25": 4
+     },
+     "FY2025-26": {
+      "ipos": 27,
+      "amount_rs_m": 675324.16,
+      "d30_discount_gt50": 1,
+      "d30_discount_25_50": 1,
+      "d30_discount_lt25": 10,
+      "d30_premium_25_50": 6,
+      "d30_premium_lt25": 9,
+      "d180_discount_25_50": 4,
+      "d180_discount_lt25": 8,
+      "d180_premium_gt50": 6,
+      "d180_premium_25_50": 3,
+      "d180_premium_lt25": 6
+     },
+     "FY2024-25": {
+      "ipos": 13,
+      "amount_rs_m": 255434.1,
+      "d30_discount_lt25": 5,
+      "d30_premium_gt50": 5,
+      "d30_premium_25_50": 2,
+      "d30_premium_lt25": 1,
+      "d180_discount_gt50": 1,
+      "d180_discount_25_50": 3,
+      "d180_discount_lt25": 1,
+      "d180_premium_gt50": 4,
+      "d180_premium_25_50": 1,
+      "d180_premium_lt25": 2
+     }
+    },
+    "short": "JM"
+   }
+  ],
+  "issues": [
+   {
+    "issuer": "National Stock Exchange of India Ltd",
+    "sector": "Stock exchange / market infrastructure",
+    "listing_gain": 0.0084,
+    "d30": null,
+    "rev_growth": 0.1232,
+    "pat_growth": 0.2256,
+    "listing_date": "2026-09-24"
+   },
+   {
+    "issuer": "Hero Motors Ltd",
+    "sector": "Auto components / EV powertrain",
+    "listing_gain": -0.0226,
+    "d30": null,
+    "rev_growth": 0.1165,
+    "pat_growth": 1.4175,
+    "listing_date": "2026-09-23"
+   },
+   {
+    "issuer": "Karamtara Engineering Ltd",
+    "sector": "Transmission towers & solar structures",
+    "listing_gain": 0.2598,
+    "d30": null,
+    "rev_growth": 0.778,
+    "pat_growth": 1.2284,
+    "listing_date": "2026-09-17"
+   },
+   {
+    "issuer": "Asset Reconstruction Company (India) Ltd",
+    "sector": "Asset reconstruction / financial services",
+    "listing_gain": 0.0,
+    "d30": null,
+    "rev_growth": 0.3208,
+    "pat_growth": null,
+    "listing_date": "2026-09-17"
+   },
+   {
+    "issuer": "Lumino Industries Ltd",
+    "sector": "Power conductors & cables",
+    "listing_gain": 0.3415,
+    "d30": null,
+    "rev_growth": 0.4504,
+    "pat_growth": 0.8476,
+    "listing_date": "2026-09-03"
+   },
+   {
+    "issuer": "Symbiotec Pharmalab Ltd",
+    "sector": "Pharma APIs (steroids & hormones)",
+    "listing_gain": -0.0099,
+    "d30": null,
+    "rev_growth": 0.2135,
+    "pat_growth": 0.0983,
+    "listing_date": "2026-09-01"
+   },
+   {
+    "issuer": "Augmont Enterprises Ltd",
+    "sector": "Gold & silver refining / bullion",
+    "listing_gain": 0.2195,
+    "d30": null,
+    "rev_growth": 1.6971,
+    "pat_growth": 3.5847,
+    "listing_date": "2026-08-31"
+   },
+   {
+    "issuer": "Tempsens Instruments (India) Ltd",
+    "sector": "Temperature sensors & instrumentation",
+    "listing_gain": 1.1133,
+    "d30": 0.7702,
+    "rev_growth": 0.6189,
+    "pat_growth": 0.7368,
+    "listing_date": "2026-08-28"
+   },
+   {
+    "issuer": "Gaja Alternative Asset Management Ltd",
+    "sector": "Alternative asset management",
+    "listing_gain": 0.1562,
+    "d30": -0.0879,
+    "rev_growth": 0.5179,
+    "pat_growth": 0.8319,
+    "listing_date": "2026-08-26"
+   },
+   {
+    "issuer": "Horizon Industrial Parks Ltd",
+    "sector": "Industrial & warehousing parks",
+    "listing_gain": 0.0042,
+    "d30": -0.1207,
+    "rev_growth": 2.1274,
+    "pat_growth": null,
+    "listing_date": "2026-08-24"
+   },
+   {
+    "issuer": "Orient Cables (India) Ltd",
+    "sector": "Cables and wires",
+    "listing_gain": 0.5331,
+    "d30": null,
+    "rev_growth": null,
+    "pat_growth": null,
+    "listing_date": "2026-10-05"
+   },
+   {
+    "issuer": "Elevate Campuses Ltd",
+    "sector": "Student housing / real estate",
+    "listing_gain": -0.0191,
+    "d30": null,
+    "rev_growth": null,
+    "pat_growth": null,
+    "listing_date": "2026-09-30"
+   },
+   {
+    "issuer": "Varmora Granito Ltd",
+    "sector": "Ceramic tiles",
+    "listing_gain": 0.0473,
+    "d30": null,
+    "rev_growth": null,
+    "pat_growth": null,
+    "listing_date": "2026-09-29"
+   }
+  ]
+ },
+ "swot": {
+  "strengths": [
+   "ROE 14.95% in FY26 with GS3 1.20% (pp. 168, 172)",
+   "16.08 lakh active customers, 83.9% repeat rate (p. 171)",
+   "Cost of borrowing 12.4% to 10.6% FY24-26 (p. 34)",
+   "Rating upgraded BBB+ to A/A+ (p. 39)"
+  ],
+  "weaknesses": [
+   "Credit cost about 9.9% of average loans (p. 81)",
+   "Negative CFO as loans grow (p. 82)",
+   "CRAR down to 24.0% (p. 39)",
+   "CARO audit-trail observations (p. 33)"
+  ],
+  "opportunities": [
+   "Salaried credit under-penetrated (p. 24)",
+   "Purchase finance AUM Rs 2,598 cr (p. 171)",
+   "Co-lending keeps growth capital-light (p. 231)",
+   "Lower funding cost with rating upgrades (p. 34)"
+  ],
+  "threats": [
+   "RBI action on unsecured consumer credit (p. 30)",
+   "Credit cycle in small-ticket personal loans (p. 32)",
+   "Co-lending partner dependence (p. 231)",
+   "Digital-lending rules and data privacy (p. 30)"
+  ]
+ },
+ "earnings_quality": {
+  "years": [
+   "FY24",
+   "FY25",
+   "FY26"
+  ],
+  "price": 179.0,
+  "shares": 39.2949,
+  "tax": 0.2517,
+  "rows": [
+   {
+    "basis": "Reported FY26",
+    "pat": 257.47,
+    "eps": 6.5522,
+    "pe": 27.32
+   },
+   {
+    "basis": "FY26 after: one-off ESOP perquisite tax",
+    "pat": 282.4333,
+    "eps": 7.1875,
+    "pe": 24.9
+   },
+   {
+    "basis": "FY24-FY26 average, reported",
+    "pat": 157.4833,
+    "eps": 4.0077,
+    "pe": 44.66
+   },
+   {
+    "basis": "FY24-FY26 average, adjusted",
+    "pat": 165.8044,
+    "eps": 4.2195,
+    "pe": 42.42
+   }
+  ],
+  "adjustments": [
+   {
+    "item": "Exceptional item: perquisite tax paid for founders' ESOP exercise",
+    "short": "one-off ESOP perquisite tax",
+    "pre_tax": [
+     0.0,
+     0.0,
+     33.36
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "p. 40",
+    "reason": "Rs 33.36 cr paid in FY26 on behalf of the founders on exercise of ESOPs and shown as an exceptional item (p. 40). One-off; added back.",
+    "post_tax": [
+     0.0,
+     0.0,
+     24.9633
+    ],
+    "pe_if_applied": 24.9
+   },
+   {
+    "item": "Deferred-tax credits from ECL provisioning",
+    "short": "deferred-tax credits",
+    "pre_tax": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "p. 81",
+    "reason": "Deferred tax credit Rs 7.71 / 11.38 / 27.36 cr FY24-26 arises from expected-credit-loss provisions that are not yet tax-deductible; normal for a growing lender and reverses as loans are written off. Shown for information; not adjusted.",
+    "post_tax": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "pe_if_applied": 27.32
+   }
+  ],
+  "adjusted_pat": [
+   101.25,
+   113.73,
+   282.4333
+  ],
+  "pe_reported": 27.32,
+  "pe_adjusted": 24.9,
+  "pat_change": 0.097,
+  "material": false,
+  "verdict": "Reported P/E is a fair measure: the adjustments found move FY26 PAT by +9.7%, within the 10% threshold. On the FY24-FY26 average, which smooths one-year items, the P/E is 44.7x reported and 42.4x adjusted.",
+  "flags": [
+   "Rs 33.36 cr paid in FY26 on behalf of the founders on exercise of ESOPs and shown as an exceptional item (p. 40). One-off; added back."
+  ],
+  "checked": [
+   "Impairment on financial instruments expensed through profit (Rs 420.00 cr FY26, about 9.9% of average on-book loans)",
+   "Net write-offs Rs 138.74 / 232.86 / 202.87 cr FY24-26 and Rs 97.03 cr in H1 FY27 (p. 32)",
+   "ESOP cost expensed",
+   "Current tax 31-35% of PBT",
+   "H1 FY27 is not annualised"
+  ]
+ },
+ "counts": {
+  "fail": 0,
+  "watch": 6,
+  "pass": 8,
+  "open": 2
+ }
+}
