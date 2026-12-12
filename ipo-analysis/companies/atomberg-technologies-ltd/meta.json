@@ -1,0 +1,130 @@
+{
+  "slug": "atomberg-technologies-ltd",
+  "company": "Atomberg Technologies Limited",
+  "platform": "Mainboard",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-12-07",
+  "doc_date": "2026-12-06",
+  "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html",
+  "sector": "Consumer appliances (BLDC fans, mixer-grinders, kitchen appliances, smart locks) and proprietary BLDC motors and components (Mumbai; plant at Pune)",
+  "brlm": "ICICI Securities; Avendus Capital; IIFL Capital Services",
+  "issue_size_cr": 1329.57,
+  "price_band": "Rs 120-127",
+  "open_date": "2026-12-11",
+  "close_date": "2026-12-15",
+  "allotment_date": "2026-12-16",
+  "listing_date": "2026-12-18",
+  "lot_size": 118,
+  "exchange": "NSE, BSE",
+  "depth": "Full",
+  "exit_route": "2-3 year hold (assumed)",
+  "status": "analysed",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": -126.21,
+    "pat_basis": "attributable to owners (loss)",
+    "eps_basic": -3.09,
+    "eps_diluted": -3.09,
+    "industry_pe": null,
+    "source": "RHP p. 196 (Basis for Offer Price); PAT Annexure II",
+    "note": "Loss-making: FY26 basic and diluted EPS Rs (3.09), so the company's P/E is not meaningful. The RHP states no listed peer exists and gives no industry P/E. H1 FY27 EPS Rs 0.61 basic (not annualised) comes from a Rs 93.0 cr net exceptional gain. Band as announced by the company and reported; the RHP prints [●].",
+    "pe_floor_basic": null,
+    "pe_cap_basic": null,
+    "pe_floor_diluted": null,
+    "pe_cap_diluted": null,
+    "floor": 120.0,
+    "cap": 127.0
+  },
+  "headline": "A fast-growing BLDC fan and appliance brand (FY26 revenue Rs 1,294 cr, +35%; H1 FY27 +48%) that has lost money every year since 2012 and burns cash, priced at a Rs 6,969 cr market cap (5.4x FY26 revenue); 68% of the issue is investors selling, and GST notices of Rs 394 cr sit unprovided.",
+  "red_flags": [
+    "Loss every year since 2012: owners' loss Rs 199.1 / 103.8 / 126.2 cr FY24-26; H1 FY27 profit Rs 26.1 cr only from a Rs 93.0 cr net exceptional gain (p. 90)",
+    "Reported EBITDA (20.2%) / (5.3%) / (3.9%) FY24-26 and (1.9%) in H1 FY27; home appliances earn 11.7%, kitchen and components lose money (p. 197)",
+    "CFO Rs (78.2) / 12.5 / (248.4) cr FY24-26 and Rs (16.5) cr in H1 FY27 (pp. 91-93)",
+    "GST show-cause notices FY23-25 of Rs 393.8 cr at Sep-26, 145% of net worth, not provided (p. 94)",
+    "OFS Rs 904.6 cr of a Rs 1,329.6 cr issue by seven investors (costs Rs 6.68-60.60); last secondary trades at Rs 98.72 (pp. 182, 199-202)",
+    "Rs 230 cr of the Rs 425 cr fresh issue funds marketing and R&D spend; Rs 90 cr repays debt (p. 183)"
+  ],
+  "swot": {
+    "strengths": [
+      "BLDC energy-efficient fan brand with in-house motor design; R&D 5-7% of revenue (p. 197)",
+      "Revenue +34.8% FY26, +47.8% H1 FY27 (p. 197)",
+      "Home-appliance segment margin 11.7% FY26 (p. 197)",
+      "51,378 retail touchpoints and strong online share (p. 33)"
+    ],
+    "weaknesses": [
+      "Loss-making every year since 2012; accumulated losses Rs 689 cr",
+      "Negative operating cash flow in three of the last four periods",
+      "Kitchen appliances and components loss-making (segment margins -35% and -24% FY26)",
+      "Working capital rose to 20.7% of revenue in FY26"
+    ],
+    "opportunities": [
+      "Energy-efficiency rules (BEE star ratings) favouring BLDC fans",
+      "Kitchen appliances and smart locks as new categories",
+      "Selling BLDC motors and components to other makers",
+      "Rs 130 cr of issue money for brand marketing"
+    ],
+    "threats": [
+      "Large incumbents (Crompton, Havells, Orient, Bajaj, Usha) moving into BLDC",
+      "GST notices of Rs 394 cr",
+      "Seasonal fan demand and copper/aluminium costs",
+      "Losses persisting as new categories scale"
+    ]
+  },
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor bidding 10-Dec-2026; allocation not compiled at writing"
+  },
+  "exit_route_note": "",
+  "focus_top": [
+    "Cash flow vs profit",
+    "Contingent liabilities",
+    "CARO / audit trail"
+  ],
+  "business_stage": "Scaling, loss-making (revenue +35-48%; EBITDA near break-even in H1 FY27 before ESOP cost; new categories in build-out)",
+  "reference_note": "Band Rs 120-127, lot 118 (company announcement as reported; RHP prints [●]). At Rs 127: 54.87 crore shares after the issue (51.53 crore pre-issue + 3.35 crore fresh), market cap Rs 6,969 cr; 5.4x FY26 revenue, 3.6x annualised H1 FY27 revenue; P/B 10.3x post-issue owners' net worth (Rs 271 cr + Rs 404 cr net fresh); P/E not meaningful (loss).",
+  "files": {
+    "screening": "ATOMBERG_TECHNOLOGIES_LT_01_Screening.xlsx",
+    "anchor": "ATOMBERG_TECHNOLOGIES_LT_02_Anchor_QIB.xlsx",
+    "valuation": "ATOMBERG_TECHNOLOGIES_LT_03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "ATOMBERG_TECHNOLOGIES_LT_Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": -6.5182,
+      "relative": null,
+      "blended": -6.5182,
+      "upside_floor": -1.0543,
+      "upside_cap": -1.0513
+    },
+    "neutral": {
+      "dcf": -1.4958,
+      "relative": null,
+      "blended": -1.4958,
+      "upside_floor": -1.0125,
+      "upside_cap": -1.0118
+    },
+    "flags": [],
+    "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
+    "objects_floor": null,
+    "bull": {
+      "dcf": 12.0223,
+      "relative": null,
+      "blended": 12.0223,
+      "upside_floor": -0.8998,
+      "upside_cap": -0.9053
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 3,
+    "pass": 9,
+    "open": 4
+  },
+  "analysed_on": "2026-12-12",
+  "call": "Avoid",
+  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the upper band of Rs 127 (as announced by the company and reported): the Neutral fair value is Rs (1.5) per share (DCF only; the relative method cannot be used because earnings and EBITDA are negative and the RHP names no listed peer), more than 100% below the price, beyond -30%; the Bull value Rs 12.0 is also below Rs 127, so the Bull limb does not lift the call. Avoid. No check is a material issue: the GST notices are at show-cause stage and contested (WATCH)."
+}
