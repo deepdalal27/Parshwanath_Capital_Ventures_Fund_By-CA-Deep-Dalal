@@ -1,6 +1,161 @@
 {
-  "updated": "2026-12-12T13:20Z",
+  "updated": "2026-12-13T13:25Z",
   "issuers": [
+    {
+      "slug": "sillverton-industries-ltd",
+      "company": "Sillverton Industries Limited",
+      "platform": "Mainboard",
+      "stage": "RHP",
+      "filed_on": "2026-12-11",
+      "analysed_on": "2026-12-13",
+      "sector": "Paper: writing and printing, kraft, cupstock and speciality grades from waste paper and pulp (Muzaffarnagar, Uttar Pradesh)",
+      "brlm": "Pantomath Capital Advisors",
+      "issue_size_cr": 425.0,
+      "price_band": "Rs 68-72",
+      "open_date": "2026-12-16",
+      "close_date": "2026-12-18",
+      "allotment_date": "2026-12-21",
+      "listing_date": "2026-12-23",
+      "lot_size": 208,
+      "exchange": "NSE, BSE",
+      "depth": "Full",
+      "rhp_read": true,
+      "company_pe": {
+        "period": "FY26",
+        "pat_cr": 101.57,
+        "pat_basis": "restated standalone",
+        "eps_basic": 4.14,
+        "eps_diluted": 4.14,
+        "industry_pe": {
+          "high": 27.67,
+          "low": 13.14,
+          "avg": 20.77
+        },
+        "source": "RHP pp. 159-161 (Basis for Offer Price); PAT pp. 73-77",
+        "note": "EPS is on 24.55 crore pre-issue shares of Rs 5 after the 15:1 bonus (May-2025). Industry P/E is the RHP's five listed peers (JK Paper, Kuantum Papers, Seshasayee Paper and Boards, West Coast Paper Mills, N R Agarwal Industries) at the NSE close of 27-Nov-2026. Band as announced by the company and reported (BusinessToday, IPO Guru); the RHP prints [●].",
+        "pe_floor_basic": 16.43,
+        "pe_cap_basic": 17.39,
+        "pe_floor_diluted": 16.43,
+        "pe_cap_diluted": 17.39,
+        "floor": 68.0,
+        "cap": 72.0
+      },
+      "call": "Avoid",
+      "business_stage": "Established and expanding (25+ years; capacity raised 33% to 3.6 lakh MTPA in Jan-2026; FY26 revenue +3.8%, H1 FY27 run-rate about +23%)",
+      "headline": "A Muzaffarnagar maker of writing-and-printing, kraft and cupstock paper from waste paper (FY26 revenue Rs 1,036 cr, +3.8%; PAT Rs 101.6 cr) asking 19.9x FY26 earnings on post-issue shares (company's own P/E 17.4x) after a debt-funded expansion that pushed working capital to 29% of revenue; fair value Rs 45.7 (Neutral), 36.5% below the Rs 72 cap.",
+      "red_flags": [
+        "Revenue Rs 879.6 / 998.4 / 1,036.2 cr FY24-26 (+13.5%, +3.8%); PAT Rs 88.6 / 103.8 / 101.6 cr, flat for two years (pp. 73-77)",
+        "Cumulative CFO Rs 147.5 cr vs PAT Rs 294.0 cr FY24-26 (50%); inventory days 53 to 120 in FY26 (pp. 73-77, 163)",
+        "Borrowings Rs 186 / 205 / 501 cr FY24-26; debt/equity 0.93x at Mar-26; Rs 254 cr capex in FY26 (p. 163)",
+        "Issue funds no new capacity: Rs 132.9 cr repays a bridge loan for projects already built and Rs 60 cr repays other debt (pp. 124-125)",
+        "UPPCB criminal complaint under the Water Act against the company and three promoter directors (pp. 411-412)",
+        "Promoter-owned Garg Duplex acquired 24-Oct-2026, after the restated period; consideration not found in the RHP (p. 46)",
+        "FY26 and H1 FY27 margins include an SGST incentive (Rs 14.2 cr and Rs 17.2 cr) recognised from FY26 (p. 351)"
+      ],
+      "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sillverton-industries-limited-rhp_106247.html",
+      "status": "analysed",
+      "counts": {
+        "fail": 0,
+        "watch": 6,
+        "pass": 8,
+        "open": 2
+      },
+      "focus_top": [
+        "Cash flow vs profit",
+        "Related-party capex & subsidiaries",
+        "Objects arithmetic as price floor"
+      ],
+      "neutral": {
+        "dcf": 24.4504,
+        "relative": 66.9477,
+        "blended": 45.699,
+        "upside_floor": -0.328,
+        "upside_cap": -0.3653
+      },
+      "bear": 41.9337,
+      "bull": 53.6586,
+      "pdf": "SILLVERTON_INDUSTRIES_LT_Report.pdf",
+      "pe_reported": 19.92,
+      "pe_adjusted": 19.92,
+      "eq_material": false
+    },
+    {
+      "slug": "svatantra-microfin-ltd",
+      "company": "Svatantra Microfin Limited",
+      "platform": "Mainboard",
+      "stage": "RHP",
+      "filed_on": "2026-12-10",
+      "analysed_on": "2026-12-13",
+      "sector": "Microfinance (NBFC-MFI): joint-liability group loans to rural women, plus affordable housing finance through a subsidiary",
+      "brlm": "Axis Capital; Avendus Capital; IIFL Capital Services; Kotak Mahindra Capital; SBI Capital Markets",
+      "issue_size_cr": 2115.0,
+      "price_band": "Rs 104-110",
+      "open_date": "2026-12-16",
+      "close_date": "2026-12-18",
+      "allotment_date": "2026-12-21",
+      "listing_date": "2026-12-23",
+      "lot_size": 136,
+      "exchange": "NSE, BSE",
+      "depth": "Full",
+      "rhp_read": true,
+      "company_pe": {
+        "period": "FY26",
+        "pat_cr": 649.4,
+        "pat_basis": "restated consolidated; no exceptional items",
+        "eps_basic": 9.17,
+        "eps_diluted": 9.13,
+        "industry_pe": {
+          "high": 20.07,
+          "low": 8.04,
+          "avg": 14.52
+        },
+        "source": "RHP pp. 128-130 (Basis for Offer Price); PAT pp. 367-368",
+        "note": "EPS on weighted shares (about 70.8 crore in FY26; equity of Rs 500.02 cr was issued during the year). At Rs 110 the post-issue share count is about 92.72 crore (80.31 crore pre-issue + 12.41 crore fresh), so FY26 PAT gives Rs 7.00 per share (P/E 15.7x); trailing-twelve-month PAT to Sep-26 (Rs 1,186.11 cr) gives 8.6x. Industry P/E is from the issuer's three NBFC-MFI peers at NSE closing prices of 2-Dec-2026 (p. 129). Band as announced by the company and reported (IPO Guru, Chittorgarh); the RHP prints [●].",
+        "pe_floor_basic": 11.34,
+        "pe_cap_basic": 12.0,
+        "pe_floor_diluted": 11.39,
+        "pe_cap_diluted": 12.05,
+        "floor": 104.0,
+        "cap": 110.0
+      },
+      "call": "Neutral",
+      "business_stage": "Scaling (AUM Rs 25,933 cr at Sep-26, +43.6% year on year; profitable every year, ROAE 15.63% in FY26)",
+      "headline": "India's second-largest NBFC-MFI (AUM Rs 25,933 cr, +43.6%; FY26 PAT Rs 649 cr, ROAE 15.6%; GS3 1.12%) priced at 15.7x FY26 earnings and 1.7x post-issue book against NBFC-MFI peer medians of 15.5x and 0.94x; Neutral-case fair value Rs 80, 27.5% below the cap, but only 8.6x trailing earnings if the benign H1 FY27 credit cost holds.",
+      "red_flags": [
+        "Revenue from operations Rs 2,429.2 / 3,441.0 / 4,120.9 cr FY24-26 and Rs 2,774.9 cr in H1 FY27 (+54.7%); PAT Rs 345.1 / 445.4 / 649.4 cr and Rs 695.3 cr in H1 alone (pp. 367-368)",
+        "AUM Rs 16,472 / 17,174 / 23,818 / 25,933 cr; 88% unsecured group microloans; 44.24 lakh borrowers, 2,410 branches (p. 130)",
+        "Credit cost 3.26% / 3.14% / 3.04% of average AUM FY24-26, then 0.86% in H1 FY27; GS3 2.00% / 2.34% / 1.37% / 1.12% (pp. 130-131)",
+        "MFI CRAR 19.25% / 26.33% / 23.12% / 22.01%; Rs 1,415 cr equity raised since FY24, all Rs 1,365 cr fresh goes to Tier I (pp. 122-123)",
+        "Fresh Rs 1,365 cr + OFS Rs 750 cr by Advent's Violicina and Multiples funds (WACA Rs 66.93); primary issues in the last 18 months at Rs 52.50 (pp. 1, 140)",
+        "At Rs 110: 15.7x FY26 PAT (8.6x trailing twelve months), P/B 1.7x post-issue vs peer medians 15.5x and 0.94x (pp. 128-130)"
+      ],
+      "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html",
+      "status": "analysed",
+      "counts": {
+        "fail": 0,
+        "watch": 5,
+        "pass": 10,
+        "open": 1
+      },
+      "focus_top": [
+        "Cash flow vs profit",
+        "Customer / supplier / geographic concentration",
+        "Auditor qualifications / changes"
+      ],
+      "neutral": {
+        "dcf": 76.626,
+        "relative": 82.847,
+        "blended": 79.7365,
+        "upside_floor": -0.2333,
+        "upside_cap": -0.2751
+      },
+      "bear": 65.0488,
+      "bull": 100.5419,
+      "pdf": "SVATANTRA_MICROFIN_LTD_Report.pdf",
+      "pe_reported": 16.06,
+      "pe_adjusted": 16.06,
+      "eq_material": false
+    },
     {
       "slug": "atomberg-technologies-ltd",
       "company": "Atomberg Technologies Limited",

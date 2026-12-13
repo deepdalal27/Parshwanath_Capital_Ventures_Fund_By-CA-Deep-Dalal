@@ -1,0 +1,511 @@
+{
+ "_source": "RHP dated 10-Dec-2026 (SEBI filing page, Dec-2026). Restated standalone financials FY24, FY25, FY26 and H1 FY27 (six months to 30-Sep-2026), Rs million converted to Rs crore; printed page numbers cited. Price band Rs 68-72 and lot 208 from the company's announcement as reported (BusinessToday, IPO Guru); the RHP prints [●]. Fresh issue up to Rs 255.80 cr and an offer for sale of up to 2,35,00,000 shares by 4 promoters and 16 promoter-group members (Rs 169.20 cr at the cap).",
+ "screening": {
+  "basis": {
+   "name": "Sillverton Industries Limited",
+   "platform": "Mainboard",
+   "stage": "RHP",
+   "doc_date": "2026-12-10",
+   "aud_to": "2026-09-30",
+   "band": "No",
+   "brlm": "Pantomath Capital Advisors",
+   "outside": "Price band Rs 68-72 and lot 208 from the company's announcement as reported (BusinessToday, IPO Guru); RHP prints [●]",
+   "bid_cat": "Anchor",
+   "exit": "2-3 year hold (assumed)"
+  },
+  "items": {
+   "rev": [
+    879.59,
+    998.4,
+    1036.21,
+    639.53
+   ],
+   "oth": [
+    10.5,
+    9.87,
+    12.19,
+    6.83
+   ],
+   "pbt": [
+    105.24,
+    139.37,
+    142.5,
+    107.8
+   ],
+   "ctax": [
+    27.12,
+    30.63,
+    27.76,
+    25.66
+   ],
+   "dtax": [
+    -10.5,
+    4.93,
+    13.18,
+    6.6
+   ],
+   "pat": [
+    88.62,
+    103.81,
+    101.57,
+    75.54
+   ],
+   "cfo": [
+    -24.06,
+    138.41,
+    33.11,
+    155.29
+   ],
+   "rpt_s": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "rpt_p": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "nw": [
+    331.37,
+    435.05,
+    536.91,
+    612.6
+   ],
+   "recv": [
+    69.25,
+    84.93,
+    106.51,
+    125.77
+   ],
+   "inv": [
+    121.71,
+    106.52,
+    241.48,
+    275.81
+   ],
+   "pay": [
+    67.99,
+    62.98,
+    49.88,
+    67.46
+   ],
+   "cl": [
+    7.02,
+    17.39,
+    18.94,
+    18.37
+   ],
+   "gw": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reval": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cites": {
+   "rev": "pp. 73-77, 351 (FY26 incl. SGST incentive Rs 14.21 cr, H1 FY27 Rs 17.17 cr)",
+   "oth": "pp. 73-77, 351 (mainly interest on bank deposits Rs 10.03 cr FY26)",
+   "pbt": "pp. 73-77",
+   "ctax": "pp. 73-77",
+   "dtax": "pp. 73-77 (FY24 credit incl. MAT-credit movement)",
+   "pat": "pp. 73-77",
+   "cfo": "pp. 73-77",
+   "rpt_s": "pp. 52, 79 (total related-party transactions Rs 17.6 / 29.7 / 38.2 / 22.6 cr = 2.0% / 3.0% / 3.7% / 3.5% of revenue; sale/purchase split not extracted)",
+   "rpt_p": "p. 79 (see total above; includes lease rent, interest and goods with Garg Duplex, now a subsidiary)",
+   "nw": "p. 163 (KPI net worth)",
+   "recv": "pp. 73-77",
+   "inv": "pp. 73-77",
+   "pay": "pp. 73-77 (MSE + others)",
+   "cl": "p. 78",
+   "gw": "pp. 73-77 (no goodwill)",
+   "reval": "p. 100 (no shares out of revaluation reserves)"
+  },
+  "single": {
+   "top1c": 0.127,
+   "top10c": 0.5616,
+   "top1s": 0.1214,
+   "geo": 0.9817,
+   "fresh_net": 240.45,
+   "waca": 0.28,
+   "offer": 72
+  },
+  "checks": {
+   "1": {
+    "status": "PASS",
+    "page": "pp. 92-100, 159",
+    "finding": "Bonus 15:1 (May-2025) and split from Rs 10 to Rs 5, restated in every year's EPS. FY26 PAT Rs 101.57 cr / EPS Rs 4.14 = 24.53 crore shares, matching 24,54,54,368 pre-issue shares. No pre-IPO placement; promoters and promoter group hold 100% before the issue. Also 20,00,000 redeemable preference shares of Rs 10 (redeemable at Rs 70), not convertible."
+   },
+   "2": {
+    "status": "WATCH",
+    "page": "pp. 73-77",
+    "finding": "CFO Rs -24.1 / 138.4 / 33.1 cr FY24-26 against PAT Rs 88.6 / 103.8 / 101.6 cr: cumulative CFO Rs 147.5 cr = 50% of PAT Rs 294.0 cr. FY26 inventory rose Rs 135 cr (inventory days 53 to 120). H1 FY27 CFO Rs 155.3 cr against PAT Rs 75.5 cr."
+   },
+   "3": {
+    "status": "PASS",
+    "page": "pp. 73-77",
+    "finding": "Current tax Rs 27.1 / 30.6 / 27.8 cr = 25.8% / 22.0% / 19.5% of PBT; tax paid in cash Rs 38.3 / 18.4 / 30.4 cr. FY24 total tax only 15.8% of PBT because of a Rs 10.5 cr deferred-tax credit (MAT credit and timing); FY26 deferred tax Rs 13.2 cr on accelerated depreciation of the new line."
+   },
+   "4": {
+    "status": "WATCH",
+    "page": "pp. 46, 52, 79, 283",
+    "finding": "Garg Duplex and Paper Mills, owned by promoters Rajeev Jain and Rajesh Jain, became a wholly owned subsidiary on 24-Oct-2026, after the restated period; consideration not found in the RHP. It was a related party (lease rent, unsecured loans, goods); Rs 5.02 cr owed by the company to it at Sep-26 incl. a Rs 4.73 cr loan. Garg Duplex PAT Rs -0.12 / 8.90 / 3.77 / 4.59 cr. Total RPT 2-3.7% of revenue."
+   },
+   "5": {
+    "status": "WATCH",
+    "page": "pp. 124-125",
+    "finding": "Fresh issue Rs 255.80 cr: Rs 132.92 cr reimburses/repays the bridge loan for a 14 MW waste-to-energy power plant (Rs 107.5 cr), CBG plant (Rs 8.3 cr), rewinder/sheeter capacity (Rs 10.5 cr) and warehouses (Rs 6.5 cr) already largely built (Rs 204.69 cr of Rs 221.06 cr spent to 20-Nov-26; Rs 140.23 cr via an Axis Bank bridge loan); Rs 60 cr repays other borrowings; GCP up to 25%. Effectively a deleveraging issue; no new capacity is funded. Not appraised by a bank."
+   },
+   "6": {
+    "status": "PASS",
+    "page": "p. 100",
+    "finding": "No shares issued out of revaluation reserves."
+   },
+   "7": {
+    "status": "PASS",
+    "page": "pp. 73-77",
+    "finding": "No goodwill; intangibles immaterial. PPE Rs 434.7 cr and CWIP Rs 145.6 cr at Mar-26 (CWIP Rs 210.2 cr at Sep-26)."
+   },
+   "8": {
+    "status": "WATCH",
+    "page": "pp. 32, 34, 38, 402-403",
+    "finding": "Sold mainly through 221 dealers. Top 10 customers 42.9% of FY26 revenue and 56.2% of H1 FY27; largest (Mahaver Traders) 12.7% in H1 FY27, B M Papers 7.6% in FY26. Top supplier 9.0% of FY26 purchases, top 5 32.8% (waste paper and pulp). Exports 2.7% of FY26 sales; domestic 97%."
+   },
+   "9": {
+    "status": "PASS",
+    "page": "p. 78",
+    "finding": "Contingent liabilities Rs 18.94 cr at Mar-26 (3.5% of net worth), Rs 18.37 cr at Sep-26; mainly bank guarantees Rs 17.13 cr; GST demand Rs 0.18 cr under appeal."
+   },
+   "10": {
+    "status": "N.A.",
+    "page": "",
+    "finding": "No investor presentation reviewed."
+   },
+   "R1": {
+    "status": "PASS",
+    "page": "p. 400; CARO p. 371",
+    "finding": "Statutory auditor Agarwal Ajay & Associates: no qualifications, reservations or adverse remarks in the restated statements; audit trail in the ERP operated throughout."
+   },
+   "R2": {
+    "status": "WATCH",
+    "page": "pp. 410-412",
+    "finding": "UPPCB criminal complaint (Case 3598/2024) under Section 43 of the Water Act against the company and promoter directors Akshay, Rajesh and Rajeev Jain for alleged untreated-sewage discharge into the Kali river (NGT-directed); company says it runs zero liquid discharge; penalty Rs 0.012 cr paid under protest; at witness stage. Separate NGT/UPPCB fly-ash compensation show-cause of Rs 1.63 cr."
+   },
+   "R3": {
+    "status": "PASS",
+    "page": "pp. 8, 89",
+    "finding": "Monitoring agency Brickwork Ratings India appointed (agreement 10-Dec-2026)."
+   },
+   "R4": {
+    "status": "PASS",
+    "page": "p. 1",
+    "finding": "Issue under Regulation 6(1): up to 50% QIB, at least 15% NII and at least 35% retail."
+   },
+   "R5": {
+    "status": "WATCH",
+    "page": "pp. 42, 46, 351",
+    "finding": "Restated financials are standalone; the newly acquired subsidiary is not consolidated, so history is not like-for-like with future consolidated results. SGST incentive (Mega Unit, 8 years) recognised in revenue from FY26 when certified (Rs 14.21 cr FY26, Rs 17.17 cr H1 FY27)."
+   },
+   "R6": {
+    "status": "OPEN",
+    "page": "",
+    "finding": "Track record of Pantomath Capital Advisors not compiled this run."
+   }
+  },
+  "gaps": [
+   {
+    "item": "Issue expenses and final GCP amount (RHP prints [●])",
+    "severity": "Low",
+    "source": "Prospectus"
+   },
+   {
+    "item": "Anchor book (bids 15-Dec-2026)",
+    "severity": "Medium",
+    "source": "NSE / BSE anchor allocation"
+   },
+   {
+    "item": "Consideration paid for Garg Duplex (acquired 24-Oct-2026 from the promoters)",
+    "severity": "Medium",
+    "source": "Company / RHP Our Subsidiary"
+   },
+   {
+    "item": "Consolidated pro forma with Garg Duplex",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "H1 FY26 comparatives for H1 FY27 growth",
+    "severity": "Low",
+    "source": "Company"
+   },
+   {
+    "item": "Names of customers 2, 3, 4 and 8 (consent not received)",
+    "severity": "Low",
+    "source": "Company"
+   },
+   {
+    "item": "Lead-manager track record",
+    "severity": "Low",
+    "source": "Exchange data"
+   }
+  ]
+ },
+ "anchor": {
+  "inputs": {
+   "name": "Sillverton Industries Limited",
+   "board": "Mainboard",
+   "offer": 72,
+   "anchor_px": 72,
+   "issue": 425.0,
+   "emp": 0,
+   "shr": 0,
+   "qib_pct": 0.5,
+   "nii_pct": 0.15,
+   "rii_pct": 0.35,
+   "anc_pct": 0.6,
+   "mf_anc": 0.3333,
+   "ins_anc": 0.0667,
+   "bid_date": "2026-12-15",
+   "allot_date": "2026-12-21",
+   "list_date": "2026-12-23"
+  },
+  "total_shares_lakh": 2809.82,
+  "overhang": [
+   [
+    "Promoters' minimum contribution (20% of post-issue capital)",
+    561.96,
+    1095,
+    "p. 120; three years"
+   ],
+   [
+    "Promoter shares above minimum contribution (after the OFS)",
+    768.24,
+    365,
+    "p. 120; one year"
+   ],
+   [
+    "Promoter group pre-issue holders (after the OFS)",
+    889.34,
+    180,
+    "pp. 115-116; six months"
+   ]
+  ]
+ },
+ "valuation": {
+  "inputs": {
+   "name": "Sillverton Industries Limited",
+   "basis": "Standalone",
+   "pre_sh": 24.5454,
+   "esop": 0,
+   "fresh": 255.8,
+   "fresh_sh_fixed": 0,
+   "ofs_sh": 2.35,
+   "floor": 68,
+   "cap": 72,
+   "obj_net": 192.92,
+   "exp_pct": 0.06,
+   "gcp_pct": 0.0,
+   "ipo_capex": 0,
+   "rev0": 1036.21,
+   "rev_prev": 998.4,
+   "ebitda0": 167.15,
+   "da0": 24.69,
+   "pat0": 101.57,
+   "nw0": 536.91,
+   "nd0": 336.78,
+   "nwc0": 298.12,
+   "nwc_prev": 128.47,
+   "capex0": 45.49,
+   "kd": 0.09
+  },
+  "drivers": {
+   "g1": [
+    0.08,
+    0.18,
+    0.24
+   ],
+   "g2": [
+    0.06,
+    0.12,
+    0.16
+   ],
+   "g3": [
+    0.05,
+    0.1,
+    0.12
+   ],
+   "g4": [
+    0.05,
+    0.08,
+    0.1
+   ],
+   "g5": [
+    0.04,
+    0.07,
+    0.08
+   ],
+   "m": [
+    0.1365,
+    0.152,
+    0.18
+   ],
+   "nwc": [
+    0.288,
+    0.24,
+    0.18
+   ],
+   "roic": [
+    0.13,
+    0.16,
+    0.2
+   ]
+  },
+  "rationale": {
+   "g1": "Revenue from operations Rs 879.6 / 998.4 / 1,036.2 cr FY24-26 (+13.5%, +3.8%) and Rs 639.5 cr in H1 FY27 (x2 = Rs 1,279 cr, +23% on FY26; H1 FY26 comparatives not given) (pp. 73-77). Capacity rose from 2.7 to 3.6 lakh MTPA with a 90,000 MTPA speciality line on 1-Jan-2026; writing-and-printing line utilisation 41% in FY26 and 53% in H1 FY27, kraft 70%, cupstock 75% (p. 239), so volume headroom exists without new capex. CRISIL (commissioned by the company): W&P demand +2.5-3.5% a year to FY31, consumer packaging paperboard 7-8%, speciality paper 1.1 to 1.5 MMT FY26-31 (p. 218 and Industry Overview). Neutral 18% in FY27 (below the H1 run-rate, which includes Rs 17.2 cr of SGST incentive) fading to 7%; Bear 8% fading to 4% (paper prices soft, peers at cyclical lows); Bull 24% fading to 8%.",
+   "m": "EBITDA excluding other income Rs 120.0 / 158.2 / 167.2 cr = 13.65% / 15.85% / 16.13% FY24-26 and 20.42% in H1 FY27 (KPI, p. 163). FY26 includes an SGST incentive of Rs 14.21 cr and H1 FY27 Rs 17.17 cr (p. 351), available for 8 years under the UP Mega Unit policy; excluding it the margin was 15.0% in FY26 and 18.2% in H1 FY27. Neutral 15.2% (FY24-26 average, house rule); Bear 13.65% (FY24); Bull 18% (H1 FY27 ex-incentive).",
+   "nwc": "Working capital = receivables + inventories - payables: Rs 123.0 / 128.5 / 298.1 cr = 14.0% / 12.9% / 28.8% of revenue FY24-26; Rs 334.1 cr at Sep-26 (26% of H1 annualised); inventory days 67 / 53 / 120 / 120 (pp. 73-77, 163). FY26 built raw-material and finished stock for the new line. Neutral 24% (part normalisation, still well above the FY24-25 13-14%); Bear 28.8% (FY26 level persists); Bull 18%.",
+   "roic": "RoCE (issuer) 26.9% / 28.1% / 15.3% FY24-26 and 11.4% for H1 FY27 not annualised (p. 163); FY26 fell as Rs 254 cr capex and CWIP came in before earning. Paper is cyclical and peers earn 3-5% RoNW at present (p. 161). Terminal ROIC 16% Neutral, 13% Bear, 20% Bull.",
+   "capex": "D&A Rs 24.69 cr FY26 (Rs 16.44 cr in H1 FY27). Capex Rs 53.6 / 163.8 / 253.6 cr FY24-26 and Rs 72.4 cr in H1 FY27 (pp. 73-77). The capex input is normalised to Rs 45.49 cr (D&A + 0.55 x the FY26 revenue increase), so the model's growth capex k = 0.55 = net fixed assets (PPE Rs 434.7 cr + CWIP Rs 145.6 cr) per rupee of FY26 revenue. Reported FY26 capex of Rs 253.6 cr built capacity ahead of revenue: FY26 paper output was 1.97 lakh t against 3.6 lakh t capacity (55%; p. 239), and taken as reported it gives k = 6.1 (Rs 6 of capex per Rs 1 of extra revenue) and a degenerate DCF with negative cash flow in every year. Y1 capex at k = 0.55 (about Rs 125 cr in Neutral) covers the H1 FY27 spend of Rs 72.4 cr and the rest of the objects. The issue's objects (power plant, CBG, rewinder/sheeter, warehouses; Rs 221.06 cr cost) are Rs 204.69 cr spent by 20-Nov-2026, so the issue mainly repays the bridge loan and Rs 60 cr of other borrowings (pp. 124-125). Net debt input Rs 336.78 cr = Mar-26 borrowings incl. leases Rs 500.70 cr - cash Rs 5.47 cr - other bank balances Rs 99.80 cr - current investments Rs 75.02 cr (Rs 320.41 cr) + Rs 16.37 cr still to be spent on the objects; the net proceeds are credited as cash in the equity bridge. IPO capex 0 (already in the balance sheet). Interest saved on the Rs 192.9 cr repaid (about Rs 13 cr a year after tax at about 9%) is not added to PAT. Other bank balances may include margin money; counting them as cash is generous by up to Rs 3.5 a share. GCP is the residual after expenses and named objects (about Rs 47.5 cr at 6% expenses), set at 0% here."
+  },
+  "peers": [
+   [
+    "JK Paper Ltd (per share)",
+    "Y",
+    "Integrated W&P and packaging board; largest listed peer, p. 161",
+    "As in RHP",
+    348.1,
+    1,
+    null,
+    null,
+    null,
+    14.66,
+    304.47,
+    null
+   ],
+   [
+    "West Coast Paper Mills Ltd (per share)",
+    "Y",
+    "W&P and packaging board, p. 161",
+    "As in RHP",
+    630.85,
+    1,
+    null,
+    null,
+    null,
+    22.8,
+    546.23,
+    null
+   ],
+   [
+    "Seshasayee Paper and Boards Ltd (per share)",
+    "Y",
+    "W&P paper, closest in size, p. 161",
+    "As in RHP",
+    217.73,
+    1,
+    null,
+    null,
+    null,
+    13.7,
+    323.77,
+    null
+   ],
+   [
+    "N R Agarwal Industries Ltd (per share)",
+    "Y",
+    "Recycled-fibre W&P and duplex board; same raw-material model, p. 161",
+    "As in RHP",
+    601.05,
+    1,
+    null,
+    null,
+    null,
+    25.68,
+    479.11,
+    null
+   ],
+   [
+    "Kuantum Papers Ltd (per share)",
+    "Y",
+    "Agro and wood-based W&P, p. 161",
+    "As in RHP",
+    63.18,
+    1,
+    null,
+    null,
+    null,
+    4.81,
+    140.76,
+    null
+   ]
+  ]
+ },
+ "kpi": {
+  "ebitda": [
+   120.05,
+   158.23,
+   167.15
+  ],
+  "_cite": "Issuer KPI table (p. 163): EBITDA excludes other income; FY26 includes SGST incentive Rs 14.21 cr (p. 351)."
+ },
+ "earnings_quality": {
+  "_note": "Pre-tax Rs crore by year [FY24, FY25, FY26]; negative reduces profit.",
+  "adjustments": [
+   {
+    "item": "SGST incentive recognised in revenue (UP Mega Unit policy)",
+    "short": "SGST incentive",
+    "pre_tax": [
+     0,
+     0,
+     -14.21
+    ],
+    "include": false,
+    "confidence": "Medium",
+    "page": "pp. 42, 351, 385-386",
+    "reason": "Rs 14.21 cr in FY26 (8.5% of EBITDA) and Rs 17.17 cr in H1 FY27, nil before. It is a government grant for 8 years and recurs while the conditions are met, so it stays in earnings; it is recognised when certified, so timing is lumpy and it ends after the policy period. Shown for information."
+   },
+   {
+    "item": "Foreign-exchange loss on foreign-currency loans",
+    "short": "FX loss",
+    "pre_tax": [
+     1.23,
+     -2.26,
+     -6.45
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "pp. 73-77",
+    "reason": "FX loss Rs 6.45 cr in FY26 and Rs 2.26 cr in FY25 (gain Rs 1.23 cr in FY24) on unhedged foreign-currency borrowings; no hedging policy. Recurring risk rather than one-off, so not adjusted."
+   },
+   {
+    "item": "Share of loss from MSAR LLP (alternative-investment vehicle)",
+    "short": "MSAR LLP loss",
+    "pre_tax": [
+     0,
+     0,
+     -1.51
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "pp. 73-77",
+    "reason": "Rs 1.51 cr loss in FY26 on a Rs 10 cr investment in Alpha Alternatives MSAR LLP; small and non-operating."
+   }
+  ],
+  "checked": [
+   "No goodwill, no revaluation, no capitalised development cost (pp. 73-77, 99)",
+   "Tax: current tax 19-26% of PBT, cash tax Rs 30.4 cr FY26; FY24 deferred-tax credit Rs 10.5 cr lifts FY24 PAT (pp. 73-77)",
+   "Other income mainly bank interest (Rs 10.0 cr FY26) on bank deposits (p. 351)",
+   "Capital subsidy Rs 1.8 cr from UPNEDA in FY26 for the power plant (p. 336)",
+   "No auditor qualifications (p. 400)",
+   "H1 FY27 is not annualised; restated figures are standalone"
+  ]
+ }
+}

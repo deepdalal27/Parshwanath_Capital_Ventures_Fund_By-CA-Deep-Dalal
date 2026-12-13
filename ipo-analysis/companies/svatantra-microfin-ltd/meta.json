@@ -1,0 +1,135 @@
+{
+  "slug": "svatantra-microfin-ltd",
+  "company": "Svatantra Microfin Limited",
+  "platform": "Mainboard",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-12-10",
+  "doc_date": "2026-12-10",
+  "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html",
+  "sector": "Microfinance (NBFC-MFI): joint-liability group loans to rural women, plus affordable housing finance through a subsidiary",
+  "brlm": "Axis Capital; Avendus Capital; IIFL Capital Services; Kotak Mahindra Capital; SBI Capital Markets",
+  "issue_size_cr": 2115.0,
+  "price_band": "Rs 104-110",
+  "open_date": "2026-12-16",
+  "close_date": "2026-12-18",
+  "allotment_date": "2026-12-21",
+  "listing_date": "2026-12-23",
+  "lot_size": 136,
+  "exchange": "NSE, BSE",
+  "depth": "Full",
+  "exit_route": "2-3 year hold (assumed)",
+  "status": "analysed",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 649.4,
+    "pat_basis": "restated consolidated; no exceptional items",
+    "eps_basic": 9.17,
+    "eps_diluted": 9.13,
+    "industry_pe": {
+      "high": 20.07,
+      "low": 8.04,
+      "avg": 14.52
+    },
+    "source": "RHP pp. 128-130 (Basis for Offer Price); PAT pp. 367-368",
+    "note": "EPS on weighted shares (about 70.8 crore in FY26; equity of Rs 500.02 cr was issued during the year). At Rs 110 the post-issue share count is about 92.72 crore (80.31 crore pre-issue + 12.41 crore fresh), so FY26 PAT gives Rs 7.00 per share (P/E 15.7x); trailing-twelve-month PAT to Sep-26 (Rs 1,186.11 cr) gives 8.6x. Industry P/E is from the issuer's three NBFC-MFI peers at NSE closing prices of 2-Dec-2026 (p. 129). Band as announced by the company and reported (IPO Guru, Chittorgarh); the RHP prints [●].",
+    "pe_floor_basic": 11.34,
+    "pe_cap_basic": 12.0,
+    "pe_floor_diluted": 11.39,
+    "pe_cap_diluted": 12.05,
+    "floor": 104.0,
+    "cap": 110.0
+  },
+  "call": "Neutral",
+  "business_stage": "Scaling (AUM Rs 25,933 cr at Sep-26, +43.6% year on year; profitable every year, ROAE 15.63% in FY26)",
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor bidding 15-Dec-2026; allocation not available at writing"
+  },
+  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the upper band of Rs 110 (as announced by the company and reported): Neutral fair value Rs 79.7 (lender FCFE-style DCF Rs 76.6 and relative Rs 82.8 on peer-median P/E and P/B, blended 50:50) is 27.5% below the price, inside the -10% to -30% band, so the Neutral limb applies; Bull Rs 100.5 is also below the price (-8.6%), Bear Rs 65.0 (-40.9%). At the Rs 104 floor the Neutral value is 23.3% below. It would read Subscribe below about Rs 88.6 and Avoid above about Rs 113.9. The call is sensitive to two assumptions: required capital at 23% of loans (the Mar-26 CRAR) instead of 20% gives Rs 73.5 (-33.2%, Avoid, but a degenerate DCF), 18% gives Rs 83.9 (-23.7%); and valuing on trailing-twelve-month PAT to Sep-26 (Rs 1,186 cr, flattered by a 0.9% credit cost) instead of FY26 PAT gives Rs 101.6 (-7.6%, Subscribe). No material issue under the Fund's rules.",
+  "headline": "India's second-largest NBFC-MFI (AUM Rs 25,933 cr, +43.6%; FY26 PAT Rs 649 cr, ROAE 15.6%; GS3 1.12%) priced at 15.7x FY26 earnings and 1.7x post-issue book against NBFC-MFI peer medians of 15.5x and 0.94x; Neutral-case fair value Rs 80, 27.5% below the cap, but only 8.6x trailing earnings if the benign H1 FY27 credit cost holds.",
+  "red_flags": [
+    "Revenue from operations Rs 2,429.2 / 3,441.0 / 4,120.9 cr FY24-26 and Rs 2,774.9 cr in H1 FY27 (+54.7%); PAT Rs 345.1 / 445.4 / 649.4 cr and Rs 695.3 cr in H1 alone (pp. 367-368)",
+    "AUM Rs 16,472 / 17,174 / 23,818 / 25,933 cr; 88% unsecured group microloans; 44.24 lakh borrowers, 2,410 branches (p. 130)",
+    "Credit cost 3.26% / 3.14% / 3.04% of average AUM FY24-26, then 0.86% in H1 FY27; GS3 2.00% / 2.34% / 1.37% / 1.12% (pp. 130-131)",
+    "MFI CRAR 19.25% / 26.33% / 23.12% / 22.01%; Rs 1,415 cr equity raised since FY24, all Rs 1,365 cr fresh goes to Tier I (pp. 122-123)",
+    "Fresh Rs 1,365 cr + OFS Rs 750 cr by Advent's Violicina and Multiples funds (WACA Rs 66.93); primary issues in the last 18 months at Rs 52.50 (pp. 1, 140)",
+    "At Rs 110: 15.7x FY26 PAT (8.6x trailing twelve months), P/B 1.7x post-issue vs peer medians 15.5x and 0.94x (pp. 128-130)"
+  ],
+  "swot": {
+    "strengths": [
+      "Second-largest NBFC-MFI; MFI AUM CAGR 20.87% FY24-26 (p. 122)",
+      "Credit cost below MFI peers: 3.39% vs 4.29% in FY26 (p. 131)",
+      "Rated CRISIL AA / CareEdge AA; incremental borrowing cost 9.60% to 7.75% (p. 130)",
+      "Birla-group promoters; 52 lenders"
+    ],
+    "weaknesses": [
+      "88% of AUM is unsecured group microcredit (p. 130)",
+      "Negative CFO as loans grow (p. 34)",
+      "Cost-to-income up from 42% to 50% (FY24-26) (p. 131)",
+      "Audit-trail and CARO remarks in prior years (p. 44)"
+    ],
+    "opportunities": [
+      "Rural credit under-penetrated (CRISIL report)",
+      "Housing finance subsidiary AUM Rs 3,078 cr (p. 130)",
+      "Lower funding cost with AA rating",
+      "Market share from weaker MFIs after the 2024-25 shake-out"
+    ],
+    "threats": [
+      "Borrower over-leverage cycles (2024-25 stress)",
+      "State-level events and loan-waiver politics",
+      "RBI / MFIN guardrails on lender count and indebtedness",
+      "Trademark suit over the company's logo (p. 36)"
+    ]
+  },
+  "reference_note": "Band Rs 104-110, lot 136 (company announcement as reported; RHP prints [●]). At Rs 110: about 92.72 crore post-issue shares, market cap about Rs 10,199 cr; P/E 15.7x FY26 PAT (8.6x trailing twelve months to Sep-26); company's own P/E 12.0x basic (weighted pre-issue shares); P/B 1.7x on Mar-26 net worth plus net fresh proceeds.",
+  "focus_top": [
+    "Cash flow vs profit",
+    "Customer / supplier / geographic concentration",
+    "Auditor qualifications / changes"
+  ],
+  "analysed_on": "2026-12-13",
+  "files": {
+    "screening": "SVATANTRA_MICROFIN_LTD_01_Screening.xlsx",
+    "anchor": "SVATANTRA_MICROFIN_LTD_02_Anchor_QIB.xlsx",
+    "valuation": "SVATANTRA_MICROFIN_LTD_03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "SVATANTRA_MICROFIN_LTD_Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 47.2505,
+      "relative": 82.847,
+      "blended": 65.0488,
+      "upside_floor": -0.3745,
+      "upside_cap": -0.4086
+    },
+    "neutral": {
+      "dcf": 76.626,
+      "relative": 82.847,
+      "blended": 79.7365,
+      "upside_floor": -0.2333,
+      "upside_cap": -0.2751
+    },
+    "flags": [
+      "AMBER: TV above 75% of EV - DCF is mostly a terminal guess"
+    ],
+    "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
+    "objects_floor": null,
+    "bull": {
+      "dcf": 118.2368,
+      "relative": 82.847,
+      "blended": 100.5419,
+      "upside_floor": -0.0333,
+      "upside_cap": -0.086
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 5,
+    "pass": 10,
+    "open": 1
+  }
+}
