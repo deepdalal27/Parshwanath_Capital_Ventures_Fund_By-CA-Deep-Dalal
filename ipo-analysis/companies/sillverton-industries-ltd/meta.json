@@ -1,0 +1,137 @@
+{
+  "slug": "sillverton-industries-ltd",
+  "company": "Sillverton Industries Limited",
+  "platform": "Mainboard",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-12-11",
+  "doc_date": "2026-12-10",
+  "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sillverton-industries-limited-rhp_106247.html",
+  "sector": "Paper: writing and printing, kraft, cupstock and speciality grades from waste paper and pulp (Muzaffarnagar, Uttar Pradesh)",
+  "brlm": "Pantomath Capital Advisors",
+  "issue_size_cr": 425.0,
+  "price_band": "Rs 68-72",
+  "open_date": "2026-12-16",
+  "close_date": "2026-12-18",
+  "allotment_date": "2026-12-21",
+  "listing_date": "2026-12-23",
+  "lot_size": 208,
+  "exchange": "NSE, BSE",
+  "depth": "Full",
+  "exit_route": "2-3 year hold (assumed)",
+  "status": "analysed",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 101.57,
+    "pat_basis": "restated standalone",
+    "eps_basic": 4.14,
+    "eps_diluted": 4.14,
+    "industry_pe": {
+      "high": 27.67,
+      "low": 13.14,
+      "avg": 20.77
+    },
+    "source": "RHP pp. 159-161 (Basis for Offer Price); PAT pp. 73-77",
+    "note": "EPS is on 24.55 crore pre-issue shares of Rs 5 after the 15:1 bonus (May-2025). Industry P/E is the RHP's five listed peers (JK Paper, Kuantum Papers, Seshasayee Paper and Boards, West Coast Paper Mills, N R Agarwal Industries) at the NSE close of 27-Nov-2026. Band as announced by the company and reported (BusinessToday, IPO Guru); the RHP prints [●].",
+    "pe_floor_basic": 16.43,
+    "pe_cap_basic": 17.39,
+    "pe_floor_diluted": 16.43,
+    "pe_cap_diluted": 17.39,
+    "floor": 68.0,
+    "cap": 72.0
+  },
+  "call": "Avoid",
+  "headline": "A Muzaffarnagar maker of writing-and-printing, kraft and cupstock paper from waste paper (FY26 revenue Rs 1,036 cr, +3.8%; PAT Rs 101.6 cr) asking 19.9x FY26 earnings on post-issue shares (company's own P/E 17.4x) after a debt-funded expansion that pushed working capital to 29% of revenue; fair value Rs 45.7 (Neutral), 36.5% below the Rs 72 cap.",
+  "red_flags": [
+    "Revenue Rs 879.6 / 998.4 / 1,036.2 cr FY24-26 (+13.5%, +3.8%); PAT Rs 88.6 / 103.8 / 101.6 cr, flat for two years (pp. 73-77)",
+    "Cumulative CFO Rs 147.5 cr vs PAT Rs 294.0 cr FY24-26 (50%); inventory days 53 to 120 in FY26 (pp. 73-77, 163)",
+    "Borrowings Rs 186 / 205 / 501 cr FY24-26; debt/equity 0.93x at Mar-26; Rs 254 cr capex in FY26 (p. 163)",
+    "Issue funds no new capacity: Rs 132.9 cr repays a bridge loan for projects already built and Rs 60 cr repays other debt (pp. 124-125)",
+    "UPPCB criminal complaint under the Water Act against the company and three promoter directors (pp. 411-412)",
+    "Promoter-owned Garg Duplex acquired 24-Oct-2026, after the restated period; consideration not found in the RHP (p. 46)",
+    "FY26 and H1 FY27 margins include an SGST incentive (Rs 14.2 cr and Rs 17.2 cr) recognised from FY26 (p. 351)"
+  ],
+  "swot": {
+    "strengths": [
+      "Capacity 3.6 lakh MTPA across W&P, kraft, cupstock and speciality lines (p. 163)",
+      "EBITDA margin 13.7% to 16.1% FY24-26, 20.4% in H1 FY27 (p. 163)",
+      "221 dealers; top 10 customers 43% of FY26 revenue",
+      "Mega Unit SGST incentive for 8 years (p. 42)"
+    ],
+    "weaknesses": [
+      "Working capital 29% of FY26 revenue; inventory 120 days",
+      "CFO 50% of PAT over FY24-26",
+      "Debt/equity 0.93x at Mar-26",
+      "Commodity product with limited pricing power; exports 2.7%"
+    ],
+    "opportunities": [
+      "W&P line at 41-53% utilisation leaves volume headroom (p. 239)",
+      "Speciality and packaging grades (CRISIL: packaging board 7-8% a year)",
+      "14 MW waste-to-energy plant and CBG cut power and fuel cost",
+      "Interest saving of about Rs 13 cr a year after tax on Rs 193 cr repaid"
+    ],
+    "threats": [
+      "Paper down-cycle; listed peers earn 3-5% RoNW now (p. 161)",
+      "Waste-paper and pulp price swings; import dependence",
+      "Environmental enforcement (NGT/UPPCB)",
+      "Withdrawal or delay of state incentives"
+    ]
+  },
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor bidding 15-Dec-2026; allocation not yet published at writing"
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 6,
+    "pass": 8,
+    "open": 2
+  },
+  "focus_top": [
+    "Cash flow vs profit",
+    "Related-party capex & subsidiaries",
+    "Objects arithmetic as price floor"
+  ],
+  "analysed_on": "2026-12-13",
+  "business_stage": "Established and expanding (25+ years; capacity raised 33% to 3.6 lakh MTPA in Jan-2026; FY26 revenue +3.8%, H1 FY27 run-rate about +23%)",
+  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the upper band of Rs 72 (as announced by the company and reported): Neutral fair value Rs 45.7 (DCF Rs 24.5 and relative Rs 66.9 blended 50:50) is 36.5% below the price, beyond -30%, and the Bull value Rs 53.7 is also below the price (-25.5%), so Avoid. At the Rs 68 floor the Neutral value is 32.8% below. It would read Neutral at about Rs 65 or below and Subscribe at about Rs 51 or below. The DCF is low because working capital (24% of revenue in Neutral) and a 14.3% cost of capital absorb most of the cash; on the peer P/E alone (23.4x median) the relative value is about Rs 85, and the blended value would still be about Rs 54.5 (24% below). No material issue under the Fund's rules.",
+  "reference_note": "Band Rs 68-72, lot 208 (company announcement as reported; RHP prints [●]). At Rs 72: 28.10 crore shares after the issue (24.55 crore pre-issue + 3.55 crore fresh), market cap Rs 2,023 cr; P/E 19.9x FY26 PAT on post-issue shares; company's own P/E 17.4x (pre-issue shares, EPS Rs 4.14); P/B 2.6x post-issue net worth; EV/EBITDA 12.7x FY26.",
+  "files": {
+    "screening": "SILLVERTON_INDUSTRIES_LT_01_Screening.xlsx",
+    "anchor": "SILLVERTON_INDUSTRIES_LT_02_Anchor_QIB.xlsx",
+    "valuation": "SILLVERTON_INDUSTRIES_LT_03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "SILLVERTON_INDUSTRIES_LT_Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 16.9198,
+      "relative": 66.9477,
+      "blended": 41.9337,
+      "upside_floor": -0.3833,
+      "upside_cap": -0.4176
+    },
+    "neutral": {
+      "dcf": 24.4504,
+      "relative": 66.9477,
+      "blended": 45.699,
+      "upside_floor": -0.328,
+      "upside_cap": -0.3653
+    },
+    "flags": [
+      "AMBER: DCF and relative diverge by -63.5% - the divergence is the finding; name its cause",
+      "AMBER: TV above 75% of EV - DCF is mostly a terminal guess"
+    ],
+    "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
+    "objects_floor": null,
+    "bull": {
+      "dcf": 40.3696,
+      "relative": 66.9477,
+      "blended": 53.6586,
+      "upside_floor": -0.2109,
+      "upside_cap": -0.2547
+    }
+  }
+}
