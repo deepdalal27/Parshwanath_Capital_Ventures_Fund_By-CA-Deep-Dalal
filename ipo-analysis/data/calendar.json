@@ -1,6 +1,6 @@
 {
-  "last_scan": "2026-12-12T13:20Z",
-  "today_ist": "2026-12-12",
+  "last_scan": "2026-12-13T13:03Z",
+  "today_ist": "2026-12-13",
   "coverage": "Every IPO with a filed RHP and an announced price band. DRHPs are not covered.",
   "errors": [
     "NSE api/ipo-current-issue: HTTP 301 ",
@@ -464,6 +464,38 @@
           "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html"
         }
       ]
+    },
+    {
+      "company": "Sillverton Industries Limited",
+      "platform": "Mainboard",
+      "exchange": "NSE, BSE",
+      "open_date": "2026-12-16",
+      "close_date": "2026-12-18",
+      "listing_date": "2026-12-23",
+      "price_band": "Rs 68-72",
+      "lot_size": 208,
+      "source": "SEBI RHP (filed 11-Dec-2026); price band Rs 68-72, lot 208, fresh Rs 255.80 cr + OFS Rs 169.20 cr from the company's announcement (as reported by BusinessToday/IPO Guru); anchor 15-Dec",
+      "status": "Upcoming",
+      "slug": "sillverton-industries-ltd",
+      "report": "to_do",
+      "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sillverton-industries-limited-rhp_106247.html",
+      "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796988474377.pdf"
+    },
+    {
+      "company": "Svatantra Microfin Limited",
+      "platform": "Mainboard",
+      "exchange": "NSE, BSE",
+      "open_date": "2026-12-16",
+      "close_date": "2026-12-18",
+      "listing_date": "2026-12-23",
+      "price_band": "Rs 104-110",
+      "lot_size": 136,
+      "source": "SEBI RHP (filed 11-Dec-2026); price band Rs 104-110, lot 136, fresh Rs 1,365 cr + OFS Rs 750 cr from the company's announcement (as reported by IPO Guru/Chittorgarh); anchor 15-Dec",
+      "status": "Upcoming",
+      "slug": "svatantra-microfin-ltd",
+      "report": "to_do",
+      "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html",
+      "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980663611.pdf"
     }
   ]
 }
