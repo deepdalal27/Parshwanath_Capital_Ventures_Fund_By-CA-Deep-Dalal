@@ -1,0 +1,487 @@
+{
+ "_source": "RHP dated 10-Dec-2026 (SEBI filing); printed page numbers cited. Restated consolidated financials FY24, FY25, FY26 and H1 FY27 (six months to 30-Sep-2026), Rs million converted to Rs crore; prior periods restated for the amalgamation of Chaitanya India Fin Credit Pvt Ltd and Svatantra Holdings Pvt Ltd into the company. Price band Rs 104-110 and lot 136 from the company's announcement as reported (IPO Guru, Chittorgarh); the RHP prints [●]. NBFC-MFI with a housing-finance subsidiary (Svatantra Micro Housing Finance Corporation Ltd).",
+ "screening": {
+  "basis": {
+   "name": "Svatantra Microfin Limited",
+   "platform": "Mainboard",
+   "stage": "RHP",
+   "doc_date": "2026-12-10",
+   "aud_to": "2026-09-30",
+   "band": "No",
+   "brlm": "Axis Capital; Avendus Capital; IIFL Capital Services; Kotak Mahindra Capital; SBI Capital Markets",
+   "outside": "Price band Rs 104-110 and lot 136 from the company's announcement as reported (IPO Guru, Chittorgarh); RHP prints [●]",
+   "bid_cat": "Anchor",
+   "exit": "2-3 year hold (assumed)"
+  },
+  "items": {
+   "rev": [
+    2429.23,
+    3441.02,
+    4120.91,
+    2774.91
+   ],
+   "oth": [
+    35.97,
+    52.99,
+    67.93,
+    33.34
+   ],
+   "pbt": [
+    453.04,
+    585.16,
+    854.33,
+    894.14
+   ],
+   "ctax": [
+    132.77,
+    168.63,
+    200.84,
+    259.0
+   ],
+   "dtax": [
+    -24.87,
+    -28.86,
+    4.1,
+    -60.16
+   ],
+   "pat": [
+    345.14,
+    445.38,
+    649.4,
+    695.31
+   ],
+   "cfo": [
+    -1149.25,
+    -427.8,
+    -5392.61,
+    -1690.18
+   ],
+   "rpt_s": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "rpt_p": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "nw": [
+    2369.81,
+    3569.72,
+    4738.01,
+    5458.63
+   ],
+   "recv": [
+    4.28,
+    4.67,
+    11.72,
+    7.93
+   ],
+   "inv": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pay": [
+    19.97,
+    28.13,
+    78.99,
+    61.78
+   ],
+   "cl": [
+    null,
+    null,
+    null,
+    27.16
+   ],
+   "gw": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reval": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cites": {
+   "rev": "pp. 367-368 (interest income Rs 2,209.80 / 3,160.95 / 3,742.52 / 2,645.70 cr; H1 FY26 revenue Rs 1,794.21 cr)",
+   "oth": "pp. 367-368",
+   "pbt": "pp. 367-368 (no exceptional items)",
+   "ctax": "pp. 367-368 (current tax plus earlier-period adjustment: Rs 131.03 + 1.74 / 169.53 - 0.90 / 204.27 - 3.43 / 259.00 cr)",
+   "dtax": "pp. 367-368 (credits from expected-credit-loss provisioning)",
+   "pat": "pp. 367-368",
+   "cfo": "Restated cash flow statement (negative because loan growth runs through operating cash flow: loans -Rs 1,503.25 / -1,309.10 / -6,695.70 / -2,590.93 cr), p. 34",
+   "rpt_s": "Not a trading business; related-party items are equity issued to Violicina (Rs 140.52 cr) and Antimatter Media (Rs 302.06 cr) in FY26 and KMP remuneration, p. 85",
+   "rpt_p": "As above, p. 85",
+   "nw": "pp. 365-366 (total equity)",
+   "recv": "pp. 365-366",
+   "inv": "Lender: no inventory",
+   "pay": "pp. 365-366",
+   "cl": "p. 56 (Sep-26: income-tax Rs 3.96 cr, GST Rs 1.45 cr, bank guarantee to NHB Rs 21.75 cr)",
+   "gw": "pp. 365-366 (none)",
+   "reval": "pp. 365-366 (none)"
+  },
+  "single": {
+   "top1c": null,
+   "top10c": null,
+   "top1s": null,
+   "geo": null,
+   "fresh_net": 1324.05,
+   "waca": 66.93,
+   "offer": 110
+  },
+  "checks": {
+   "1": {
+    "status": "PASS",
+    "page": "pp. 98, 128",
+    "finding": "803,076,694 shares of Rs 10 before the offer; no bonus or split in the period; EPS basic Rs 7.21 / 8.18 / 9.17 FY24-26 on weighted shares (FY26 about 70.8 crore, as Rs 500.02 cr of equity was issued in the year)."
+   },
+   "2": {
+    "status": "WATCH",
+    "page": "p. 34",
+    "finding": "CFO -Rs 1,149.25 / -427.80 / -5,392.61 cr FY24-26 and -Rs 1,690.18 cr in H1 FY27 against PAT Rs 345.14 / 445.38 / 649.40 / 695.31 cr. For a lender this is loan growth (net loans Rs 13,541 cr to Rs 22,862 cr), funded by borrowings and Rs 1,415 cr of equity since FY24. Growth needs continuous external capital."
+   },
+   "3": {
+    "status": "PASS",
+    "page": "pp. 367-368",
+    "finding": "Current tax Rs 132.77 / 168.63 / 200.84 cr = 29% / 29% / 24% of PBT; deferred-tax credits come from expected-credit-loss provisions. H1 FY27 current tax 29%."
+   },
+   "4": {
+    "status": "PASS",
+    "page": "p. 85",
+    "finding": "Related-party items are equity issued to the promoter vehicle Antimatter Media (Rs 302.06 cr) and Violicina (Rs 140.52 cr) in FY26, plus KMP remuneration; no trading transactions of note."
+   },
+   "5": {
+    "status": "PASS",
+    "page": "pp. 122-125",
+    "finding": "Fresh issue Rs 1,365 cr: net proceeds entirely to augment Tier I capital for onward lending; no general corporate purposes. Offer expenses [●] (3% assumed). Tier I Rs 3,912 cr at Mar-26 (MFI entity), so the issue lifts it by about a third."
+   },
+   "6": {
+    "status": "PASS",
+    "page": "pp. 365-366",
+    "finding": "No revaluation reserve."
+   },
+   "7": {
+    "status": "PASS",
+    "page": "pp. 365-366",
+    "finding": "No goodwill on the restated balance sheet; the FY24 amalgamation was accounted as a common-control combination."
+   },
+   "8": {
+    "status": "WATCH",
+    "page": "pp. 130-131",
+    "finding": "44.24 lakh active borrowers across 2,410 branches, so no single-borrower risk; but 88% of AUM is unsecured group microfinance (MFI AUM Rs 22,855 cr of Rs 25,933 cr at Sep-26), exposed to state-level events and the 2024-25 style over-leverage cycle."
+   },
+   "9": {
+    "status": "PASS",
+    "page": "p. 56",
+    "finding": "Contingent liabilities Rs 27.16 cr at Sep-26 (0.5% of net worth): tax Rs 5.41 cr, NHB bank guarantee Rs 21.75 cr."
+   },
+   "10": {
+    "status": "N.A.",
+    "page": "",
+    "finding": "No investor presentation reviewed."
+   },
+   "R1": {
+    "status": "WATCH",
+    "page": "p. 44",
+    "finding": "Joint auditors S.R. Batliboi & Co. LLP and ASA & Associates LLP; opinions unmodified with an emphasis of matter on the amalgamation restatement. Previous auditors' FY24-26 reports carried audit-trail and daily back-up exceptions and CARO remarks on irregular loan repayments and loans overdue over 90 days (a feature of microfinance books)."
+   },
+   "R2": {
+    "status": "PASS",
+    "page": "p. 52",
+    "finding": "No actions by statutory or regulatory authorities against the company; three regulatory actions against directors (in other capacities); no SEBI action against promoters."
+   },
+   "R3": {
+    "status": "PASS",
+    "page": "pp. 122-125",
+    "finding": "Fresh issue above Rs 100 cr: a monitoring agency is appointed for the use of proceeds."
+   },
+   "R4": {
+    "status": "PASS",
+    "page": "cover",
+    "finding": "Offer under Reg 6(1); promoters Ananyashree Birla and Antimatter Media Pvt Ltd."
+   },
+   "R5": {
+    "status": "WATCH",
+    "page": "pp. 36, 52",
+    "finding": "Routine recovery cases (372 by the company, 3,518 by the subsidiary). One material civil suit: a trademark suit in the Delhi HC over the company's logo seeking Rs 2 cr damages or an account of profits; the HC declined an early hearing on 2-Dec-2026."
+   },
+   "R6": {
+    "status": "OPEN",
+    "page": "",
+    "finding": "Track record of the five lead managers not compiled this run."
+   },
+   "R7": {
+    "status": "WATCH",
+    "page": "p. 122",
+    "finding": "Industry report (CRISIL) commissioned and paid for by the company; the 'second-largest, fastest-growing NBFC-MFI' claims come from it."
+   }
+  },
+  "gaps": [
+   {
+    "item": "Price band and lot (RHP prints [●]); offer expenses",
+    "severity": "Low",
+    "source": "Prospectus"
+   },
+   {
+    "item": "Anchor book (bids 15-Dec-2026)",
+    "severity": "Medium",
+    "source": "NSE / BSE anchor allocation"
+   },
+   {
+    "item": "State-wise AUM concentration and PAR 30/90 by vintage",
+    "severity": "Medium",
+    "source": "RHP Our Business / company"
+   },
+   {
+    "item": "Write-offs and provision cover by year",
+    "severity": "Medium",
+    "source": "RHP MD&A"
+   },
+   {
+    "item": "Lead-manager track record",
+    "severity": "Low",
+    "source": "Chittorgarh / exchange data"
+   }
+  ]
+ },
+ "anchor": {
+  "inputs": {
+   "name": "Svatantra Microfin Limited",
+   "board": "Mainboard",
+   "offer": 110,
+   "anchor_px": 110,
+   "issue": 2115.0,
+   "emp": 12.1,
+   "shr": 0,
+   "qib_pct": 0.5,
+   "nii_pct": 0.15,
+   "rii_pct": 0.35,
+   "anc_pct": 0.6,
+   "mf_anc": 0.3333,
+   "ins_anc": 0.0667,
+   "bid_date": "2026-12-15",
+   "allot_date": "2026-12-21",
+   "list_date": "2026-12-23"
+  },
+  "total_shares_lakh": 9271.68,
+  "overhang": [
+   [
+    "Promoters and promoter group (Ananyashree Birla, Antimatter Media, Neerja Birla)",
+    4851.42,
+    180,
+    "pp. 111, 115-119; 20% of post-issue capital locked for 18 months as minimum promoter contribution, the balance for six months"
+   ],
+   [
+    "Other pre-issue shareholders after the OFS (Violicina / Advent, Multiples funds, others)",
+    2497.53,
+    180,
+    "pp. 1, 111; six months under Reg 17"
+   ]
+  ]
+ },
+ "valuation": {
+  "inputs": {
+   "name": "Svatantra Microfin Limited",
+   "basis": "Consolidated",
+   "pre_sh": 80.3076694,
+   "esop": 2.121745,
+   "fresh": 1365,
+   "fresh_sh_fixed": 0,
+   "ofs_sh": 6.818182,
+   "floor": 104,
+   "cap": 110,
+   "obj_net": 1324.05,
+   "exp_pct": 0.03,
+   "gcp_pct": 0,
+   "ipo_capex": 0,
+   "rev0": 4120.91,
+   "rev_prev": 3441.02,
+   "ebitda0": 886.59,
+   "da0": 32.26,
+   "pat0": 649.4,
+   "nw0": 4738.01,
+   "nd0": -642.66,
+   "nwc0": 4095.35,
+   "nwc_prev": 2866.85,
+   "capex0": 36.51,
+   "dw": 0,
+   "w_eve": 0,
+   "w_pe": 0.5,
+   "w_pb": 0.5
+  },
+  "drivers": {
+   "g1": [
+    0.18,
+    0.3,
+    0.38
+   ],
+   "g2": [
+    0.12,
+    0.22,
+    0.28
+   ],
+   "g3": [
+    0.1,
+    0.18,
+    0.22
+   ],
+   "g4": [
+    0.08,
+    0.15,
+    0.18
+   ],
+   "g5": [
+    0.06,
+    0.12,
+    0.15
+   ],
+   "m": [
+    0.18,
+    0.23,
+    0.28
+   ],
+   "nwc": [
+    1.1,
+    0.99,
+    0.9
+   ],
+   "roic": [
+    0.14,
+    0.17,
+    0.2
+   ]
+  },
+  "rationale": {
+   "g1": "Revenue from operations Rs 2,429.23 / 3,441.02 / 4,120.91 cr FY24-26 (+41.7%, +19.8%) and Rs 2,774.91 cr in H1 FY27 (+54.7% on H1 FY26 Rs 1,794.21 cr) (pp. 367-368); H1 FY27 doubled is Rs 5,550 cr, 34.7% above FY26. AUM Rs 16,472 / 17,174 / 23,818 / 25,933 cr (+43.6% year on year at Sep-26; p. 130). Neutral 30% in FY27 (below the H1 run-rate, because H1 compares with a stress-hit H1 FY26) fading to 12% by year 5; Bear 18% fading to 6% (a repeat of the 2024-25 microfinance over-leverage cycle or a state-level event); Bull 38% fading to 15%.",
+   "m": "Lender adaptation: 'EBITDA' is profit before tax plus D&A, because interest and credit cost are operating costs for a lender. (PBT + D&A) / revenue = 19.3% / 17.8% / 21.5% FY24-26 and 32.9% in H1 FY27 (pp. 367-368). H1 FY27 benefits from a credit cost of 0.94% of average MFI AUM against 3.51% (FY25) and 3.39% (FY26) (p. 131), well below any through-cycle level for unsecured microloans. Neutral 23% (average of FY24-26 and H1 FY27, so both the stress and the benign half are kept in); Bear 18% (FY25 stress returns); Bull 28% (credit cost settles near 2%).",
+   "nwc": "Lender adaptation (FCFE): the 'working capital' line is the equity a lender must hold against its loans, so loan growth consumes equity. Required equity = 20% of net loans (regulatory minimum CRAR 15% with Tier I 10%, p. 123; the MFI entity has run Total CRAR 19.25% / 26.33% / 23.12% / 22.01%, and microloans carry 100% risk weight): Rs 2,866.85 cr Mar-25 and Rs 4,095.35 cr Mar-26 on net loans of Rs 14,334.25 / 20,476.76 cr (pp. 365-366) = 83% / 99% of revenue. Net worth above that (Rs 4,738.01 - 4,095.35 = Rs 642.66 cr) is surplus capital, entered as negative net debt. Neutral 99% (FY26); Bear 110% (higher buffers, lower yields); Bull 90%. Sensitivities: at 23% of loans (the Mar-26 CRAR) and at 100% of net worth as required capital, see the note (section 7).",
+   "roic": "Terminal return on reinvested equity = ROE. Return on average equity 18.12% / 15.00% / 15.63% FY24-26 and 13.64% in H1 FY27 not annualised (p. 130). Neutral 17% (the FY24-26 average with lower funding cost: incremental borrowing cost 9.60% to 7.75%, p. 130); Bear 14% (FY25 level less stress); Bull 20% (H1 FY27 annualised is about 27%, which the Bull case does not assume holds).",
+   "capex": "Method: an FCFE / excess-return DCF through the house FCFF engine with debt weight dw = 0 (WACC = cost of equity) and net debt nd0 = -(surplus capital), because borrowings (Rs 18,613 cr at Mar-26 including debt securities and subordinated debt) are a lender's raw material and their cost is already in the 'EBITDA' line. D&A Rs 32.26 cr and capex Rs 36.51 cr FY26. Fresh issue net Rs 1,324.05 cr (3% expenses assumed; RHP prints [●]) is added to equity value as growth capital. Relative value uses P/E and P/B only (w_pe 0.5, w_pb 0.5, EV/EBITDA weight 0). PAT for the relative value is FY26 reported PAT Rs 649.40 cr (no exceptional items); trailing twelve months to Sep-26 is Rs 1,186.11 cr, discussed in the note but not used, because it reflects an unusually low credit cost."
+  },
+  "peers": [
+   [
+    "CreditAccess Grameen Ltd (per share)",
+    "Y",
+    "Largest NBFC-MFI; issuer's peer, p. 129",
+    "Consolidated",
+    972.35,
+    1,
+    null,
+    null,
+    null,
+    48.44,
+    481.79,
+    null
+   ],
+   [
+    "Muthoot Microfin Ltd (per share)",
+    "Y",
+    "NBFC-MFI; issuer's peer, p. 129",
+    "Consolidated",
+    156.83,
+    1,
+    null,
+    null,
+    null,
+    10.15,
+    167.42,
+    null
+   ],
+   [
+    "Satin Creditcare Network Ltd (per share)",
+    "Y",
+    "NBFC-MFI; issuer's peer, p. 129",
+    "Consolidated",
+    242.87,
+    1,
+    null,
+    null,
+    null,
+    30.2,
+    259.2,
+    null
+   ]
+  ]
+ },
+ "kpi": {
+  "aum": [
+   16471.61,
+   17174.46,
+   23817.78,
+   25932.67
+  ],
+  "gs3": [
+   0.02,
+   0.0234,
+   0.0137,
+   0.0112
+  ],
+  "ns3": [
+   0.0042,
+   0.0067,
+   0.0048,
+   0.0043
+  ],
+  "crar": [
+   0.1925,
+   0.2633,
+   0.2312,
+   0.2201
+  ],
+  "nim": [
+   0.0975,
+   0.1141,
+   0.1218,
+   0.0748
+  ],
+  "_cite": "pp. 123, 130-131: AUM (consolidated), GS3 and NS3 (consolidated), total CRAR (MFI entity), net interest income as % of average AUM (H1 FY27 not annualised)."
+ },
+ "earnings_quality": {
+  "_note": "Pre-tax Rs crore by year [FY24, FY25, FY26]; negative reduces profit.",
+  "adjustments": [
+   {
+    "item": "Credit cost above a through-cycle level in the 2024-26 microfinance stress",
+    "short": "stress-period credit cost",
+    "pre_tax": [
+     0,
+     0,
+     0
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "pp. 130-131",
+    "reason": "Impairment Rs 415.97 / 527.91 / 622.75 cr FY24-26 (3.26% / 3.14% / 3.04% of average AUM) and Rs 214.71 cr in H1 FY27 (0.86%). FY25-26 were industry stress years, so FY26 PAT may understate normal earnings; but microfinance credit cost is cyclical and 0.9% is not a through-cycle level. Shown for information; not adjusted."
+   },
+   {
+    "item": "Deferred-tax credits from ECL provisioning",
+    "short": "deferred-tax credits",
+    "pre_tax": [
+     0,
+     0,
+     0
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "pp. 367-368",
+    "reason": "Deferred tax credit Rs 24.87 / 28.86 cr FY24-25 and a charge of Rs 4.10 cr in FY26; Rs 60.16 cr credit in H1 FY27. Normal for a lender's provisioning timing. Not adjusted."
+   }
+  ],
+  "checked": [
+   "Impairment on financial instruments expensed through profit (Rs 622.75 cr FY26)",
+   "No exceptional items FY24-H1 FY27",
+   "ESOP cost expensed",
+   "Current tax 24-29% of PBT",
+   "Prior periods restated for the amalgamation (emphasis of matter, p. 44)",
+   "H1 FY27 is not annualised"
+  ]
+ }
+}
