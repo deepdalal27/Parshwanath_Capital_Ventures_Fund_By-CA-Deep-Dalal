@@ -1,0 +1,505 @@
+{
+ "_source": "RHP dated 12-Dec-2026 (SEBI filing page, Dec-2026). Restated consolidated financials (company plus its 33.33% joint venture NCC Crowns, equity-accounted) FY24, FY25, FY26 and H1 FY27 (six months to 30-Sep-2026), Rs million converted to Rs crore; printed page numbers cited. Revenue from operations is reported GROSS of excise duty and fees (excise is shown as an expense line). Price band Rs 404-425 and lot 35 from the company's announcement as reported (Upstox, BusinessToday, Kotak Neo); the RHP prints [●]. Pure offer for sale of up to 8,64,18,887 shares by the promoter South Asian Breweries Pte. Ltd (Rs 3,672.80 cr at the cap); no fresh issue.",
+ "screening": {
+  "basis": {
+   "name": "Carlsberg India Limited",
+   "platform": "Mainboard",
+   "stage": "RHP",
+   "doc_date": "2026-12-12",
+   "aud_to": "2026-09-30",
+   "band": "No",
+   "brlm": "Kotak Mahindra Capital, Citigroup Global Markets India, J.P. Morgan India",
+   "outside": "Price band Rs 404-425 and lot 35 from the company's announcement as reported (Upstox, BusinessToday, Kotak Neo); RHP prints [●]",
+   "bid_cat": "Anchor",
+   "exit": "2-3 year hold (assumed)"
+  },
+  "items": {
+   "rev": [
+    7942.49,
+    8906.5,
+    8708.79,
+    5496.46
+   ],
+   "oth": [
+    80.05,
+    111.65,
+    106.17,
+    46.91
+   ],
+   "pbt": [
+    413.24,
+    593.37,
+    717.42,
+    410.62
+   ],
+   "ctax": [
+    47.82,
+    137.27,
+    175.48,
+    101.21
+   ],
+   "dtax": [
+    44.4,
+    18.15,
+    7.43,
+    3.03
+   ],
+   "pat": [
+    321.03,
+    437.94,
+    534.51,
+    306.39
+   ],
+   "cfo": [
+    167.05,
+    482.06,
+    301.15,
+    621.53
+   ],
+   "rpt_s": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "rpt_p": [
+    96.94,
+    111.38,
+    122.27,
+    87.39
+   ],
+   "nw": [
+    1836.11,
+    2274.17,
+    2225.82,
+    2504.34
+   ],
+   "recv": [
+    425.3,
+    482.6,
+    623.21,
+    449.07
+   ],
+   "inv": [
+    468.39,
+    463.06,
+    538.23,
+    417.89
+   ],
+   "pay": [
+    431.45,
+    535.6,
+    718.03,
+    667.35
+   ],
+   "cl": [
+    168.52,
+    228.14,
+    218.52,
+    352.07
+   ],
+   "gw": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reval": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cites": {
+   "rev": "pp. 25, 88 (gross of excise duty and fees Rs 4,980.6 / 5,468.2 / 4,816.8 / 2,974.6 cr; net revenue Rs 2,961.9 / 3,438.3 / 3,892.0 / 2,521.8 cr, p. 124)",
+   "oth": "p. 88 (mainly interest on bank deposits, Rs 90.6 cr FY26, p. 89)",
+   "pbt": "p. 88 (FY26 after an exceptional Labour Code gratuity charge of Rs 8.26 cr, p. 391)",
+   "ctax": "p. 88",
+   "dtax": "p. 88",
+   "pat": "p. 88",
+   "cfo": "pp. 89-90",
+   "rpt_s": "p. 92 (no related-party sales; receipts are cost reimbursements only)",
+   "rpt_p": "pp. 92-93: royalty to Carlsberg South Asia and Carlsberg Breweries A/S (ex-GST) plus pull-off caps bought from the 33.33% JV NCC Crowns, plus Rs 7.83 cr IT licence cost to Carlsberg IIT A/S in H1 FY27. Excludes dividends (Rs 627.98 cr FY26) and the Rs 24.51 cr preference redemption",
+   "nw": "p. 86-87 (total equity; SEBI net worth per the RHP is Rs 37.31 x 57.61 cr shares = Rs 2,149.5 cr at Mar-26, p. 123)",
+   "recv": "p. 86",
+   "inv": "p. 86",
+   "pay": "p. 86 (MSE + others)",
+   "cl": "p. 59 (Sep-26 includes the Rs 130.06 cr West Bengal hologram demand of 17-Nov-2026)",
+   "gw": "p. 86 (no goodwill)",
+   "reval": "p. 123 (net worth excludes revaluation reserves; none)"
+  },
+  "single": {
+   "top1c": 0.1908,
+   "top10c": 0.5754,
+   "geo": 0.2999,
+   "fresh_net": 0,
+   "waca": 34.81,
+   "offer": 425
+  },
+  "checks": {
+   "1": {
+    "status": "PASS",
+    "page": "pp. 1, 111-113, 122",
+    "finding": "Split from Rs 10 to Re 1 (Feb-2026), restated in every year's EPS. FY26 PAT Rs 534.51 cr / basic EPS Rs 9.28 = 57.6 crore shares, matching 57,61,25,910 shares (100% held by South Asian Breweries and its nominees). Diluted EPS Rs 6.75 was lower only because 2,45,11,333 2% optionally convertible redeemable preference shares of Rs 10 (convertible at face value) were outstanding; they were redeemed at par (Rs 24.51 cr) in FY26, and H1 FY27 basic = diluted Rs 5.32. No ESOP scheme; no pre-IPO placement."
+   },
+   "2": {
+    "status": "PASS",
+    "page": "pp. 89-90, 124",
+    "finding": "CFO Rs 167.1 / 482.1 / 301.2 cr FY24-26 against PAT Rs 321.0 / 437.9 / 534.5 cr: cumulative CFO 73% of PAT. FY26 CFO was held back by a Rs 213 cr rise in other current assets and Rs 148 cr of receivables; H1 FY27 CFO Rs 621.5 cr against PAT Rs 306.4 cr as receivables and inventory fell. Company's adjusted cash conversion 51% / 105% / 70% / 167%."
+   },
+   "3": {
+    "status": "PASS",
+    "page": "p. 88",
+    "finding": "Current tax 11.6% / 23.1% / 24.5% of PBT FY24-26. FY24 current tax was low, with a Rs 44.4 cr deferred-tax charge as the deferred-tax asset unwound (Rs 63.2 cr at Mar-24, Rs 24.4 cr at Mar-26). Total tax 22.3% / 26.2% / 25.5% of PBT. Tax paid in cash Rs 49.9 / 115.5 / 192.5 cr."
+   },
+   "4": {
+    "status": "WATCH",
+    "page": "pp. 22-24, 92-95",
+    "finding": "Royalty to Carlsberg South Asia (CSAPL) for Carlsberg, Tuborg and Holsten: effective 1.8% of net ex-brewery sales under a side letter; the agreement's own rates of 5% / 4% / 3.5% are only suspended while the side letter runs (five years from 1-Apr-2026). Kronenbourg 1664 at 7% from Dec-2025. Royalty incl. GST Rs 64.2 / 79.5 / 90.0 cr = 2.17% / 2.31% / 2.31% of net revenue. Carlsberg Group gave IT licences and marketing, legal and procurement support free of charge until Mar-26; IT licence cost now charged (Rs 9.24 cr in H1 FY27). Dividend of Rs 627.98 cr paid to the promoter in FY26 (117% of FY26 PAT)."
+   },
+   "5": {
+    "status": "N.A.",
+    "page": "p. 1",
+    "finding": "Pure offer for sale: the company receives nothing; all proceeds (Rs 3,672.80 cr at the cap) go to South Asian Breweries, whose cost is Rs 34.81 a share."
+   },
+   "6": {
+    "status": "PASS",
+    "page": "p. 123",
+    "finding": "No shares issued out of revaluation reserves."
+   },
+   "7": {
+    "status": "PASS",
+    "page": "p. 86",
+    "finding": "No goodwill; intangibles Rs 0.7 cr. PPE Rs 478.9 cr, right-of-use Rs 71.4 cr and CWIP Rs 40.8 cr at Mar-26."
+   },
+   "8": {
+    "status": "WATCH",
+    "page": "pp. 31, 41, 55-56",
+    "finding": "Top customer (Rajasthan's state-owned corporation, Rs 1,740 cr gross) 19.1% of FY26 gross sales and top 10 57.5%; seven states 91.3% of gross sales, Maharashtra the largest at 30.0%. In Karnataka, Rajasthan, Telangana and Odisha the company sells only to state corporations; Rs 91.0 cr overdue from one at Sep-26. Co-manufacturers made 42.4% of FY26 volume (46.1% in H1 FY27, up from 30.8% in FY24). Top 10 suppliers 68.6% of purchases; yeast comes from the Carlsberg Group."
+   },
+   "9": {
+    "status": "WATCH",
+    "page": "p. 59",
+    "finding": "Contingent liabilities Rs 218.5 cr at Mar-26 (9.8% of net worth) and Rs 352.1 cr at Sep-26 (14.1%), mostly state excise (Rs 209.1 cr), sales tax (Rs 62.5 cr), service tax (Rs 33.5 cr) and income tax (Rs 25.7 cr). Sep-26 includes a Rs 130.06 cr West Bengal hologram-wastage demand of 17-Nov-2026, disputed. Provision of Rs 23.4 cr already held against tax matters."
+   },
+   "10": {
+    "status": "N.A.",
+    "page": "",
+    "finding": "No investor presentation reviewed."
+   },
+   "R1": {
+    "status": "WATCH",
+    "page": "pp. 46-48",
+    "finding": "Price Waterhouse & Co appointed statutory auditor on 29-Sep-2025. Unmodified opinions with emphasis of matter: alleged Section 73 deposit defaults FY18-20 (writ in Delhi High Court, MCA supplementary inspection); FY24: accounts for FY19-23 approved by majority with some directors voting against, complaints by three directors to MCA/MCI/MoF (since withdrawn), board minutes not maintained on time, and related-party transactions of Rs 7 cr needing board ratification."
+   },
+   "R2": {
+    "status": "WATCH",
+    "page": "pp. 37-38, 40, 59",
+    "finding": "Alwar brewery (372.5 kHL a half-year) had its consent to operate revoked by RSPCB on 1-Oct-2026 on a CPCB particulate-emission reading; a new consent was granted 13-Nov-2026 but operations were again suspended from 23-Nov-2026 pending a compliance check. RoC show-cause and compounding of Companies Act defaults (books for trade schemes, vigil mechanism, board composition). West Bengal hologram demand Rs 130.06 cr."
+   },
+   "R3": {
+    "status": "N.A.",
+    "page": "p. 1",
+    "finding": "No monitoring agency needed: pure offer for sale."
+   },
+   "R4": {
+    "status": "PASS",
+    "page": "p. 1",
+    "finding": "Offer under Regulation 6(1): up to 50% QIB, at least 15% NII and at least 35% retail."
+   },
+   "R5": {
+    "status": "WATCH",
+    "page": "pp. 25, 88",
+    "finding": "Revenue from operations is gross of excise; Uttar Pradesh moved excise payment to customers from Dec-2024, so gross revenue fell 2.2% in FY26 while net revenue rose 13.2%. FY24-25 restated for GST under reverse charge on group services."
+   },
+   "R6": {
+    "status": "OPEN",
+    "page": "p. 448",
+    "finding": "Track record of the three BRLMs not compiled this run; the RHP notes some past issues trade below issue price."
+   }
+  },
+  "gaps": [
+   {
+    "item": "Anchor book (bids 16-Dec-2026)",
+    "severity": "Medium",
+    "source": "NSE / BSE anchor allocation"
+   },
+   {
+    "item": "Alwar brewery status after the 23-Nov-2026 suspension",
+    "severity": "Medium",
+    "source": "Company / RSPCB"
+   },
+   {
+    "item": "Brand-wise split of net revenue (to test the royalty at contractual rates)",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Name of top customer (Rajasthan state corporation inferred from the state table)",
+    "severity": "Low",
+    "source": "Company"
+   },
+   {
+    "item": "Top single supplier share",
+    "severity": "Low",
+    "source": "Company"
+   },
+   {
+    "item": "Peer net debt and EBITDA for EV/EBITDA",
+    "severity": "Low",
+    "source": "Peer annual reports"
+   },
+   {
+    "item": "Lead-manager track record",
+    "severity": "Low",
+    "source": "Exchange data"
+   }
+  ]
+ },
+ "anchor": {
+  "inputs": {
+   "name": "Carlsberg India Limited",
+   "board": "Mainboard",
+   "offer": 425,
+   "anchor_px": 425,
+   "issue": 3672.8,
+   "emp": 0,
+   "shr": 0,
+   "qib_pct": 0.5,
+   "nii_pct": 0.15,
+   "rii_pct": 0.35,
+   "anc_pct": 0.6,
+   "mf_anc": 0.3333,
+   "ins_anc": 0.0667,
+   "bid_date": "2026-12-16",
+   "allot_date": "2026-12-22",
+   "list_date": "2026-12-24"
+  },
+  "total_shares_lakh": 5761.26,
+  "overhang": [
+   [
+    "Promoter's minimum contribution (20% of post-issue capital)",
+    1152.25,
+    540,
+    "p. 111; 18 months"
+   ],
+   [
+    "Promoter shares above minimum contribution (after the OFS)",
+    3744.82,
+    180,
+    "pp. 111-112; six months"
+   ]
+  ]
+ },
+ "valuation": {
+  "inputs": {
+   "name": "Carlsberg India Limited",
+   "basis": "Consolidated",
+   "pre_sh": 57.6126,
+   "esop": 0,
+   "fresh": 0,
+   "fresh_sh_fixed": 0,
+   "ofs_sh": 8.6419,
+   "floor": 404,
+   "cap": 425,
+   "obj_net": 0,
+   "exp_pct": 0,
+   "gcp_pct": 0,
+   "ipo_capex": 0,
+   "rev0": 8708.79,
+   "rev_prev": 8906.5,
+   "ebitda0": 707.08,
+   "da0": 77.7,
+   "pat0": 534.51,
+   "nw0": 2225.82,
+   "nd0": -1150.21,
+   "nwc0": 443.42,
+   "nwc_prev": 410.06,
+   "capex0": 64.26,
+   "kd": 0.09,
+   "size": 0.0,
+   "dw": 0.0
+  },
+  "drivers": {
+   "g1": [
+    0.08,
+    0.14,
+    0.18
+   ],
+   "g2": [
+    0.07,
+    0.11,
+    0.14
+   ],
+   "g3": [
+    0.06,
+    0.1,
+    0.12
+   ],
+   "g4": [
+    0.06,
+    0.09,
+    0.11
+   ],
+   "g5": [
+    0.05,
+    0.08,
+    0.1
+   ],
+   "m": [
+    0.0636,
+    0.073,
+    0.0812
+   ],
+   "nwc": [
+    0.058,
+    0.05,
+    0.035
+   ],
+   "roic": [
+    0.2,
+    0.3,
+    0.4
+   ]
+  },
+  "rationale": {
+   "g1": "Revenue from operations (gross of excise) Rs 7,942.5 / 8,906.5 / 8,708.8 cr FY24-26 (+12.1%, -2.2%) and Rs 5,496.5 cr in H1 FY27 (+23.1% on H1 FY26) (p. 88). FY26's fall is an accounting effect: Uttar Pradesh made customers pay excise directly from Dec-2024, so UP gross sales fell from Rs 1,888 cr to Rs 817 cr while net revenue (ex-excise) rose 13.2% to Rs 3,892 cr (pp. 25, 31, 124). Volume 521.6 / 588.1 / 637.5 kHL (+12.7%, +8.4%) and +21.1% in H1 FY27; realisation per HL Rs 5,558 / 5,735 / 6,011 (p. 124). CRISIL (paid for by the company): beer market Rs 82,500 cr in FY26, value CAGR 9.5-10.5% and volume 6-7% to FY30 (pp. 162-163). Neutral 14% in FY27 (H1 +23% on a soft base, Alwar brewery suspended for much of Oct-Nov 2026) fading to 8%; Bear 8% fading to 5%; Bull 18% fading to 10%.",
+   "m": "EBITDA here excludes other income (the company's KPI EBITDA includes it): Rs 421.8 / 570.9 / 707.1 cr FY24-26 and Rs 410.7 cr in H1 FY27 = 14.2% / 16.6% / 18.2% / 16.3% of net revenue, or 5.3% / 6.4% / 8.1% / 7.5% of gross revenue (pp. 88, 124). The model runs on gross revenue, so margins are converted at the FY26 net-to-gross ratio of 44.7% (the post-UP-change excise mix). Neutral 7.30% = FY24-26 average net margin 16.3% x 44.7% (house rule: through-cycle average); Bear 6.36% = FY24 14.2% x 44.7%; Bull 8.12% = FY26 actual. H1 FY27 net margin fell to 16.3% (from 19.1% in H1 FY26) on co-manufacturing costs (+43%), IT licence cost now charged, one-time bonus and listing costs (p. 388).",
+   "nwc": "Trade working capital (receivables + inventory - trade payables) Rs 462.2 / 410.1 / 443.4 cr = 5.8% / 4.6% / 5.1% of gross revenue FY24-26; Rs 199.6 cr at Sep-26 (1.8% of annualised H1 gross) (p. 86). Company's KPI on net revenue: 15.6% / 11.9% / 11.4% / 7.9% (p. 124). Neutral 5.0%; Bear 5.8% (FY24); Bull 3.5%.",
+   "roic": "Company's adjusted ROCE (excluding cash and CWIP) 46.9% / 79.4% / 61.7% FY24-26 (p. 124); RoNW 17.6% / 19.4% / 24.9% is diluted by Rs 1,168 cr of cash at Mar-26. Terminal ROIC 30% Neutral, 20% Bear, 40% Bull: a brand-licensee with no owned brands earns a high but not unlimited return, and its moat depends on the licence (five-year term).",
+   "capex": "D&A Rs 77.70 cr FY26. Capex paid Rs 52.3 / 80.7 / 144.6 cr FY24-26 (FY26 incl. Rs 37.96 cr leasehold land) (p. 89). The model's growth-capex factor k is (capex - D&A) / change in revenue; with gross revenue down Rs 197.7 cr in FY26 because of the UP excise change, reported capex gives a negative k, which the model floors at 0 (no growth capex at all, too generous). The capex input is therefore set to Rs 64.26 cr = D&A + 0.068 x the FY26 change in gross revenue, so that k = 0.068 = net fixed assets (PPE Rs 478.9 cr + right-of-use Rs 71.4 cr + CWIP Rs 40.8 cr) per rupee of FY26 gross revenue (p. 86). Y1 capex in Neutral is then about Rs 172 cr, above FY26's Rs 144.6 cr. On net revenue the same k is 0.15, consistent with FY26 (capex - D&A Rs 66.9 cr on a Rs 453.7 cr rise in net revenue). Net debt input Rs -1,150.21 cr = Mar-26 borrowings Rs 0.96 cr + lease liabilities Rs 17.15 cr - cash Rs 101.12 cr - other bank balances Rs 1,067.21 cr (p. 86); cash reached Rs 1,765.9 cr at Sep-26 but is left at the FY26 level to match the FY26 earnings base. Pure OFS: no proceeds credited. WACC overrides: size premium 0 and debt weight 0 (Rs 24,485 cr market cap, debt-free; precedent mahanadi-coalfields-ltd); other CAPM inputs house defaults."
+  },
+  "peers": [
+   [
+    "United Breweries Ltd (per share)",
+    "Y",
+    "Only listed beer maker in the RHP peer set; EBITDA 9.2% of net revenue in FY26, so its 83.3x P/E sits on low earnings, pp. 125-126",
+    "As in RHP (consolidated)",
+    1302.1,
+    1,
+    null,
+    null,
+    null,
+    15.63,
+    171.03,
+    null
+   ],
+   [
+    "United Spirits Ltd (per share)",
+    "Y",
+    "Alcobev with margins close to the issuer's (EBITDA 22.1%, PAT 14.7% of net revenue FY26), pp. 125-126",
+    "As in RHP (consolidated)",
+    1440.0,
+    1,
+    null,
+    null,
+    null,
+    24.07,
+    116.3,
+    null
+   ],
+   [
+    "Radico Khaitan Ltd (per share)",
+    "N",
+    "IMFL spirits maker; no foreign brand licensor, ageing inventory and ENA economics; priced at 103.7x, p. 125",
+    "As in RHP (consolidated)",
+    4680.0,
+    1,
+    null,
+    null,
+    null,
+    45.12,
+    247.63,
+    null
+   ],
+   [
+    "Allied Blenders and Distillers Ltd (per share)",
+    "N",
+    "IMFL whisky maker in the mass tier; different category economics; priced at 101.7x, p. 125",
+    "As in RHP (consolidated)",
+    829.55,
+    1,
+    null,
+    null,
+    null,
+    8.16,
+    59.41,
+    null
+   ]
+  ]
+ },
+ "kpi": {
+  "ebitda": [
+   421.84,
+   570.89,
+   707.08
+  ],
+  "_cite": "EBITDA here = company KPI EBITDA (pp. 124) Rs 501.89 / 682.55 / 813.25 cr less other income Rs 80.05 / 111.65 / 106.17 cr (p. 88)."
+ },
+ "earnings_quality": {
+  "_note": "Pre-tax Rs crore by year [FY24, FY25, FY26]; negative reduces profit.",
+  "adjustments": [
+   {
+    "item": "IT licence cost borne free of charge by the Carlsberg Group until Mar-26",
+    "short": "IT licence cost",
+    "pre_tax": [
+     -18.48,
+     -18.48,
+     -18.48
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "pp. 56-57, 388",
+    "reason": "The group supplied IT licences (and marketing, legal and procurement support) free; from 1-Apr-2026 the company provides for the IT licence cost, Rs 9.24 cr in H1 FY27 (nil in H1 FY26). Annualised at 2 x H1 = Rs 18.48 cr, a recurring cost missing from FY24-26 profit. Other support services remain free and are not quantified."
+   },
+   {
+    "item": "Provision releases: inventory obsolescence, expected credit loss and provisions written back",
+    "short": "provision releases",
+    "pre_tax": [
+     -1.75,
+     0.77,
+     -22.95
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "pp. 89-90",
+    "reason": "FY26 profit includes a Rs 13.85 cr release of the obsolete-inventory provision, Rs 4.85 cr ECL gain and Rs 4.25 cr of provisions written back (Rs 22.95 cr, 3.2% of PBT). FY24 net credit Rs 1.75 cr; FY25 net charge Rs 0.77 cr. Releases do not recur."
+   },
+   {
+    "item": "Exceptional charge: gratuity under the new Labour Codes",
+    "short": "Labour Code gratuity",
+    "pre_tax": [
+     0,
+     0,
+     8.26
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "p. 391",
+    "reason": "One-time Rs 8.26 cr increase in the gratuity obligation in FY26, shown as an exceptional item; adding it back raises FY26 earnings."
+   },
+   {
+    "item": "Interest on surplus bank deposits inside other income",
+    "short": "deposit interest",
+    "pre_tax": [
+     -77.7,
+     -98.18,
+     -90.64
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "pp. 88-89",
+    "reason": "Interest income Rs 77.7 / 98.2 / 90.6 cr (13-19% of PBT) on cash of Rs 1,168 cr at Mar-26. It is real and recurring while the cash stays, but it is a return on cash, not on brewing; the DCF values the cash separately. Shown for information."
+   }
+  ],
+  "checked": [
+   "No goodwill, no revaluation, no capitalised development cost (p. 86)",
+   "Royalty is fully expensed at 2.2-2.3% of net revenue; contractual 5% / 4% / 3.5% rates are suspended by the side letter for five years (pp. 22-23)",
+   "Share-based payment by the ultimate parent (Rs 8.73 cr FY26) is expensed (p. 92)",
+   "GST under reverse charge on free group services restated into FY24-25 (p. 57)",
+   "Diluted EPS gap explained by the preference shares redeemed in FY26 (p. 122)",
+   "H1 FY27 is not annualised; restated figures are consolidated with the JV equity-accounted"
+  ]
+ }
+}
