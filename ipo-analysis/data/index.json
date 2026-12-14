@@ -1,6 +1,160 @@
 {
-  "updated": "2026-12-13T13:25Z",
+  "updated": "2026-12-14T13:31Z",
   "issuers": [
+    {
+      "slug": "carlsberg-india-ltd",
+      "company": "Carlsberg India Limited",
+      "platform": "Mainboard",
+      "stage": "RHP",
+      "filed_on": "2026-12-12",
+      "analysed_on": "2026-12-14",
+      "sector": "Beer (alcoholic beverages)",
+      "brlm": "Kotak Mahindra Capital, Citigroup Global Markets India, J.P. Morgan India",
+      "issue_size_cr": 3672.8,
+      "price_band": "Rs 404-425",
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "allotment_date": "2026-12-22",
+      "listing_date": "2026-12-24",
+      "lot_size": 35,
+      "exchange": "NSE, BSE",
+      "depth": "Full",
+      "rhp_read": true,
+      "company_pe": {
+        "period": "FY26",
+        "pat_cr": 534.51,
+        "pat_basis": "restated consolidated profit for the year (attributable to equity shareholders)",
+        "eps_basic": 9.28,
+        "eps_diluted": 6.75,
+        "industry_pe": {
+          "high": 103.72,
+          "low": 59.83,
+          "avg": 87.13
+        },
+        "source": "RHP pp. 121-122 and 125 (Basis for Offer Price); PAT p. 88",
+        "note": "Diluted EPS (Rs 6.75) assumed conversion of 2,45,11,333 optionally convertible preference shares, redeemed at par in FY26; none are outstanding now and H1 FY27 basic and diluted EPS are both Rs 5.32. The basic figure is the one that applies to today's 57.61 crore shares. Industry P/E is the RHP's peer set (United Breweries, United Spirits, Radico Khaitan, Allied Blenders) on 10-Dec-2026 prices.",
+        "pe_floor_basic": 43.53,
+        "pe_cap_basic": 45.8,
+        "pe_floor_diluted": 59.85,
+        "pe_cap_diluted": 62.96,
+        "floor": 404.0,
+        "cap": 425.0
+      },
+      "call": "Neutral",
+      "business_stage": "Mature, profitable, cash-rich operating business; licensed brands",
+      "headline": "A well-run, debt-free, cash-rich brewer with 13-16% net revenue growth, but at 45.8x FY26 EPS the price already assumes growth well above the market, and the brands, royalty (1.8% under a five-year side letter against 3.5-5% contractual) and group services sit with the selling parent; Neutral fair value Rs 336.6, 20.8% below Rs 425.",
+      "red_flags": [
+        "Brands licensed from the Carlsberg Group: royalty 1.8% only under a five-year side letter; contractual 5% / 4% / 3.5% suspended, licence renewal by agreement",
+        "Group IT licences free until Mar-26 (now charged, Rs 9.24 cr in H1 FY27); dividends of Rs 628 cr (117% of FY26 PAT) paid to the promoter before the IPO",
+        "Alwar brewery consent revoked Oct-2026, re-granted Nov-2026, operations suspended again from 23-Nov-2026",
+        "Contingent liabilities Rs 352 cr at Sep-26 incl. Rs 130 cr West Bengal hologram demand (17-Nov-2026)",
+        "Governance history: board split over FY19-23 accounts, earlier auditor's Section 143(12) report, RoC compounding and Section 73 emphasis of matter",
+        "Pure OFS: company receives nothing; promoter 85% after listing must sell another 10% for minimum public float"
+      ],
+      "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/carlsberg-india-limited-rhp_106262.html",
+      "status": "analysed",
+      "counts": {
+        "fail": 0,
+        "watch": 6,
+        "pass": 6,
+        "open": 2
+      },
+      "focus_top": [
+        "Related-party capex & subsidiaries",
+        "Customer / supplier / geographic concentration",
+        "Contingent liabilities"
+      ],
+      "neutral": {
+        "dcf": 101.8562,
+        "relative": 571.3961,
+        "blended": 336.6262,
+        "upside_floor": -0.1668,
+        "upside_cap": -0.2079
+      },
+      "bear": 323.6817,
+      "bull": 349.7318,
+      "pdf": "CARLSBERG_INDIA_LTD_Report.pdf",
+      "pe_reported": 45.81,
+      "pe_adjusted": 48.04,
+      "eq_material": false
+    },
+    {
+      "slug": "ujin-pharma-ltd",
+      "company": "Ujin Pharma Limited",
+      "platform": "Mainboard",
+      "stage": "RHP",
+      "filed_on": "2026-12-11",
+      "analysed_on": "2026-12-14",
+      "sector": "Chemical distribution (solvents, speciality chemicals, pharma raw materials)",
+      "brlm": "SMC Capitals, Marwadi Chandarana Intermediaries Brokers (marketing only)",
+      "issue_size_cr": 293.02,
+      "price_band": "Rs 145-153",
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "allotment_date": "2026-12-22",
+      "listing_date": "2026-12-24",
+      "lot_size": 90,
+      "exchange": "NSE, BSE",
+      "depth": "Full",
+      "rhp_read": true,
+      "company_pe": {
+        "period": "FY26",
+        "pat_cr": 42.97,
+        "pat_basis": "restated consolidated profit for the year attributable to owners of the company",
+        "eps_basic": 6.64,
+        "eps_diluted": 6.64,
+        "industry_pe": {
+          "high": 45.93,
+          "low": 2.41,
+          "avg": 30.76
+        },
+        "source": "RHP pp. 207-208 (Basis for Offer Price); PAT p. 125",
+        "note": "EPS is on 6,47,05,883 shares (after the 10:1 bonus and the CCPS conversion), i.e. before the fresh issue of 1,18,69,100 shares; on post-issue shares FY26 EPS is Rs 5.61 and the P/E at Rs 153 is 27.3x. Consolidated PAT including the minority's share of SSOPL was Rs 45.16 cr. Industry P/E is the RHP's peer set (Shiv Texchem, Deepak Nitrite, Balaji Amines, Alkyl Amines) on 11-Nov-2026 prices; only Shiv Texchem (2.41x) is a distributor.",
+        "pe_floor_basic": 21.84,
+        "pe_cap_basic": 23.04,
+        "pe_floor_diluted": 21.84,
+        "pe_cap_diluted": 23.04,
+        "floor": 145.0,
+        "cap": 153.0
+      },
+      "call": "Neutral",
+      "business_stage": "Scaling, profitable but cash-hungry trading business moving into manufacturing",
+      "headline": "A fast-growing chemicals trader (not a pharma maker) earning 2-3.3% EBITDA margins, whose growth has so far consumed cash; at 27.3x post-issue FY26 EPS the price leans on manufacturers' multiples while the one listed distributor trades at 2.4x; Neutral fair value Rs 117.5, 23.2% below Rs 153.",
+      "red_flags": [
+        "96% of FY26 sales are traded chemicals: EBITDA margin 2.0-3.3%, PAT margin 1-2%; FY26 profit tripled on a margin step-up only one year and one quarter old",
+        "Cumulative FY24-26 CFO Rs -31.3 cr against consolidated PAT Rs 75.5 cr; borrowings up from Rs 147 cr to Rs 289 cr; finance cost 44% of FY26 EBITDA",
+        "Interest on pledged deposits 30% of FY26 PBT; FX loss Rs 9.1 cr in FY26 with imports 30-44% of purchases",
+        "Rs 83.4 cr of proceeds buys control of two associates at 2.9x and 1.5x book; both had sharply lower Q1 FY27 revenue",
+        "Pre-IPO AIF's 12.7% stake (cost Rs 30.91) exempt from lock-in, free to sell at listing",
+        "Third statutory auditor in three years; tax and GST disputes over purchases from non-genuine or cancelled suppliers (Rs 8.7 cr)"
+      ],
+      "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/ujin-pharma-limited-rhp_106261.html",
+      "status": "analysed",
+      "counts": {
+        "fail": 0,
+        "watch": 8,
+        "pass": 6,
+        "open": 2
+      },
+      "focus_top": [
+        "Cash flow vs profit",
+        "Related-party capex & subsidiaries",
+        "Objects arithmetic as price floor"
+      ],
+      "neutral": {
+        "dcf": 48.55,
+        "relative": 186.5143,
+        "blended": 117.5321,
+        "upside_floor": -0.1894,
+        "upside_cap": -0.2318
+      },
+      "bear": 108.4619,
+      "bull": 139.622,
+      "pdf": "UJIN_PHARMA_LTD_Report.pdf",
+      "pe_reported": 27.27,
+      "pe_adjusted": 28.04,
+      "eq_material": false
+    },
     {
       "slug": "sillverton-industries-ltd",
       "company": "Sillverton Industries Limited",
