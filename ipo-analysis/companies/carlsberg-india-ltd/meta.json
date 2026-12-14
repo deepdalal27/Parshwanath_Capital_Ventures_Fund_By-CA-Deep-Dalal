@@ -1,0 +1,135 @@
+{
+  "slug": "carlsberg-india-ltd",
+  "company": "Carlsberg India Limited",
+  "platform": "Mainboard",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-12-12",
+  "doc_date": "2026-12-12",
+  "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/carlsberg-india-limited-rhp_106262.html",
+  "sector": "Beer (alcoholic beverages)",
+  "brlm": "Kotak Mahindra Capital, Citigroup Global Markets India, J.P. Morgan India",
+  "issue_size_cr": 3672.8,
+  "price_band": "Rs 404-425",
+  "open_date": "2026-12-17",
+  "close_date": "2026-12-21",
+  "allotment_date": "2026-12-22",
+  "listing_date": "2026-12-24",
+  "lot_size": 35,
+  "exchange": "NSE, BSE",
+  "depth": "Full",
+  "exit_route": "2-3 year hold (assumed)",
+  "status": "analysed",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 534.51,
+    "pat_basis": "restated consolidated profit for the year (attributable to equity shareholders)",
+    "eps_basic": 9.28,
+    "eps_diluted": 6.75,
+    "industry_pe": {
+      "high": 103.72,
+      "low": 59.83,
+      "avg": 87.13
+    },
+    "source": "RHP pp. 121-122 and 125 (Basis for Offer Price); PAT p. 88",
+    "note": "Diluted EPS (Rs 6.75) assumed conversion of 2,45,11,333 optionally convertible preference shares, redeemed at par in FY26; none are outstanding now and H1 FY27 basic and diluted EPS are both Rs 5.32. The basic figure is the one that applies to today's 57.61 crore shares. Industry P/E is the RHP's peer set (United Breweries, United Spirits, Radico Khaitan, Allied Blenders) on 10-Dec-2026 prices.",
+    "pe_floor_basic": 43.53,
+    "pe_cap_basic": 45.8,
+    "pe_floor_diluted": 59.85,
+    "pe_cap_diluted": 62.96,
+    "floor": 404.0,
+    "cap": 425.0
+  },
+  "files": {
+    "screening": "CARLSBERG_INDIA_LTD_01_Screening.xlsx",
+    "anchor": "CARLSBERG_INDIA_LTD_02_Anchor_QIB.xlsx",
+    "valuation": "CARLSBERG_INDIA_LTD_03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "CARLSBERG_INDIA_LTD_Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 75.9674,
+      "relative": 571.3961,
+      "blended": 323.6817,
+      "upside_floor": -0.1988,
+      "upside_cap": -0.2384
+    },
+    "neutral": {
+      "dcf": 101.8562,
+      "relative": 571.3961,
+      "blended": 336.6262,
+      "upside_floor": -0.1668,
+      "upside_cap": -0.2079
+    },
+    "flags": [
+      "AMBER: DCF and relative diverge by -82.2% - the divergence is the finding; name its cause"
+    ],
+    "reverse_dcf": "The price asks the business to deliver 51.7 times its current free cash flow, in perpetuity.",
+    "objects_floor": null,
+    "bull": {
+      "dcf": 128.0675,
+      "relative": 571.3961,
+      "blended": 349.7318,
+      "upside_floor": -0.1343,
+      "upside_cap": -0.1771
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 6,
+    "pass": 6,
+    "open": 2
+  },
+  "focus_top": [
+    "Related-party capex & subsidiaries",
+    "Customer / supplier / geographic concentration",
+    "Contingent liabilities"
+  ],
+  "analysed_on": "2026-12-14",
+  "call": "Neutral",
+  "headline": "A well-run, debt-free, cash-rich brewer with 13-16% net revenue growth, but at 45.8x FY26 EPS the price already assumes growth well above the market, and the brands, royalty (1.8% under a five-year side letter against 3.5-5% contractual) and group services sit with the selling parent; Neutral fair value Rs 336.6, 20.8% below Rs 425.",
+  "red_flags": [
+    "Brands licensed from the Carlsberg Group: royalty 1.8% only under a five-year side letter; contractual 5% / 4% / 3.5% suspended, licence renewal by agreement",
+    "Group IT licences free until Mar-26 (now charged, Rs 9.24 cr in H1 FY27); dividends of Rs 628 cr (117% of FY26 PAT) paid to the promoter before the IPO",
+    "Alwar brewery consent revoked Oct-2026, re-granted Nov-2026, operations suspended again from 23-Nov-2026",
+    "Contingent liabilities Rs 352 cr at Sep-26 incl. Rs 130 cr West Bengal hologram demand (17-Nov-2026)",
+    "Governance history: board split over FY19-23 accounts, earlier auditor's Section 143(12) report, RoC compounding and Section 73 emphasis of matter",
+    "Pure OFS: company receives nothing; promoter 85% after listing must sell another 10% for minimum public float"
+  ],
+  "swot": {
+    "strengths": [
+      "Top-three beer maker; 19-20% Mainstream share (CRISIL)",
+      "Net revenue +16.1% / +13.2% FY25-26, +24.9% H1 FY27; PAT CAGR 29%",
+      "Debt-free; Rs 1,766 cr cash at Sep-26; adjusted ROCE 62%",
+      "Premium share up from 21.3% to 27.6% of beer net revenue"
+    ],
+    "weaknesses": [
+      "Brands, yeast, IT and know-how from the parent group",
+      "Seven states 91% of gross sales; top customer 19.1%",
+      "Co-manufacturers 42-46% of volume; their costs +43% in H1 FY27",
+      "EBITDA margin fell to 16.3% of net revenue in H1 FY27 from 19.1%"
+    ],
+    "opportunities": [
+      "Beer market value CAGR 9.5-10.5% to FY30 (CRISIL)",
+      "Low per-capita consumption (3.5 litres)",
+      "Spare owned capacity (Hyderabad 46%) and new can lines",
+      "Kronenbourg 1664 and premium launches"
+    ],
+    "threats": [
+      "State excise hikes, prohibition and state-corporation payment delays",
+      "Royalty increase or non-renewal of brand licences",
+      "Environmental enforcement (Alwar)",
+      "10% promoter sell-down overhang for public float"
+    ]
+  },
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor bidding 16-Dec-2026; allocation not yet published"
+  },
+  "business_stage": "Mature, profitable, cash-rich operating business; licensed brands",
+  "call_basis": "Upper band Rs 425: Neutral fair value Rs 336.6 (-20.8%), between the -10% and -30% lines; Bull Rs 349.7 also below price. Subscribe at about Rs 374 or below.",
+  "reference_note": "Rs 404-425 as announced by the company and reported (Upstox, BusinessToday, Kotak Neo); RHP prints [●]"
+}

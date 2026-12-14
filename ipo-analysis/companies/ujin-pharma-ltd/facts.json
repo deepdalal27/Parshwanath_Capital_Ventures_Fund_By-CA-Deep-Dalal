@@ -1,0 +1,516 @@
+{
+ "_source": "RHP dated 11-Dec-2026 (SEBI filing page, Dec-2026). Restated consolidated financials FY24 (standalone; SSOPL consolidated from FY25), FY25, FY26 and Q1 FY27 (three months to 30-Jun-2026, not annualised), Rs million converted to Rs crore; printed page numbers cited. Price band Rs 145-153 and lot 90 from the company's announcement as reported (Chittorgarh, IPO Guru, 14-Dec-2026); the RHP prints [●]. Fresh issue of up to 1,18,69,100 shares (Rs 181.60 cr at the cap) and an OFS of up to 72,82,300 shares by the two promoters (Rs 111.42 cr at the cap).",
+ "screening": {
+  "basis": {
+   "name": "Ujin Pharma Limited",
+   "platform": "Mainboard",
+   "stage": "RHP",
+   "doc_date": "2026-12-11",
+   "aud_to": "2026-06-30",
+   "band": "No",
+   "brlm": "SMC Capitals (Marwadi Chandarana Intermediaries Brokers: marketing only)",
+   "outside": "Price band Rs 145-153 and lot 90 from the company's announcement as reported (Chittorgarh, IPO Guru); RHP prints [●]",
+   "bid_cat": "Anchor",
+   "exit": "2-3 year hold (assumed)"
+  },
+  "items": {
+   "rev": [
+    1490.9,
+    1628.83,
+    2194.33,
+    1181.78
+   ],
+   "oth": [
+    6.43,
+    7.24,
+    16.93,
+    6.33
+   ],
+   "pbt": [
+    19.73,
+    18.06,
+    56.41,
+    35.74
+   ],
+   "ctax": [
+    4.97,
+    4.55,
+    13.43,
+    8.71
+   ],
+   "dtax": [
+    -1.24,
+    -0.61,
+    0.93,
+    0.28
+   ],
+   "pat": [
+    16.01,
+    13.92,
+    42.97,
+    25.97
+   ],
+   "cfo": [
+    -42.89,
+    36.78,
+    -25.15,
+    -0.18
+   ],
+   "rpt_s": [
+    10.93,
+    5.52,
+    18.48,
+    4.36
+   ],
+   "rpt_p": [
+    47.51,
+    4.23,
+    17.43,
+    0.4
+   ],
+   "nw": [
+    108.58,
+    120.4,
+    163.37,
+    189.33
+   ],
+   "recv": [
+    304.77,
+    367.2,
+    372.4,
+    577.61
+   ],
+   "inv": [
+    73.65,
+    52.68,
+    205.88,
+    146.86
+   ],
+   "pay": [
+    224.3,
+    270.67,
+    352.08,
+    491.54
+   ],
+   "cl": [
+    173.86,
+    156.82,
+    228.4,
+    210.16
+   ],
+   "gw": [
+    0,
+    1.07,
+    1.07,
+    1.07
+   ],
+   "reval": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cites": {
+   "rev": "pp. 125, 212 (revenue from operations; distribution 95.9% of FY26 sale of products, p. 29)",
+   "oth": "pp. 125, 487 (mainly interest on bank deposits held as margin for credit facilities)",
+   "pbt": "p. 125 (before share of profit of associates)",
+   "ctax": "p. 125",
+   "dtax": "p. 125",
+   "pat": "p. 125 (attributable to owners of the company; consolidated PAT incl. the 49% minority in SSOPL Rs 16.01 / 14.29 / 45.16 / 27.11 cr)",
+   "cfo": "p. 127",
+   "rpt_s": "p. 134 (sales to Altra Agro, Altra Pharma, Titan Polysol and Ujin Pharmachem)",
+   "rpt_p": "p. 134 (purchases from Ujin Pharmachem, Titan Polysol and the two associates)",
+   "nw": "p. 123 (equity attributable to owners; total equity incl. NCI Rs 108.58 / 132.29 / 177.46 / 204.55 cr)",
+   "recv": "p. 123",
+   "inv": "p. 123",
+   "pay": "p. 124 (MSE + others)",
+   "cl": "pp. 129-133 (incl. letters of credit / buyer's credit Rs 170.4 / 153.3 / 216.9 / 198.7 cr; tax and GST disputes Rs 11.2 cr at Jun-26)",
+   "gw": "p. 123 (goodwill on the 51% SSOPL acquisition, Mar-2025)",
+   "reval": "p. 123 (none)"
+  },
+  "single": {
+   "top1c": 0.059,
+   "top10c": 0.3906,
+   "top1s": 0.0822,
+   "geo": 0.8656,
+   "fresh_net": 170.7,
+   "waca": 0.77,
+   "offer": 153
+  },
+  "checks": {
+   "1": {
+    "status": "PASS",
+    "page": "pp. 150-153, 207-208",
+    "finding": "Bonus 10:1 on 13-Apr-2026 (50 lakh to 5.5 crore shares) and 97,05,883 CCPS converted 1:1 on 19-Oct-2026; EPS restated on 6,47,05,883 shares in every year. FY26 PAT attributable to owners Rs 42.97 cr / EPS Rs 6.64 = 6.47 crore shares, matching. Pre-IPO: Bloomfield AIF Cat II (formerly 1Finance Fintech Opportunities Fund) paid Rs 30 cr in Feb-Mar 2025 (Rs 30.91 a share bonus-adjusted, 15.0% now); Ami Rupesh Doshi bought 8.25 lakh shares from the promoters at Rs 116.36 on 25-May-2026."
+   },
+   "2": {
+    "status": "WATCH",
+    "page": "p. 127",
+    "finding": "CFO Rs -42.9 / +36.8 / -25.2 cr FY24-26 against consolidated PAT Rs 16.0 / 14.3 / 45.2 cr: cumulative CFO Rs -31.3 cr against PAT Rs 75.5 cr. Q1 FY27 CFO Rs -0.2 cr against PAT Rs 27.1 cr as receivables rose Rs 204 cr in the quarter. Business reason: a trading book whose working capital (9-10% of revenue) grows with sales, plus a Rs 153 cr FY26 inventory build; funded by short-term bank lines (borrowings Rs 147 cr to Rs 289 cr over FY24-26)."
+   },
+   "3": {
+    "status": "PASS",
+    "page": "pp. 125, 127",
+    "finding": "Current tax Rs 4.97 / 4.55 / 13.43 cr = 25.2% / 25.2% / 23.8% of PBT; income tax paid in cash Rs 5.73 / 4.41 / 9.36 cr. Deferred tax small."
+   },
+   "4": {
+    "status": "WATCH",
+    "page": "pp. 172-175, 189-191",
+    "finding": "Rs 83.37 cr of proceeds buy control of two 26% associates (Altra Agro Rs 61.72 cr, Altra Pharma Rs 21.64 cr), taking each to 51%. The other holders are the Patil family and Avinash Mane, not the promoters. Prices: Altra Agro Rs 29.83 a share = 2.9x book and 15.7x FY26 PAT; Altra Pharma Rs 65,072 a share = 1.5x book and 10.0x FY26 PAT (registered-valuer reports). Altra Agro already owes the company a Rs 16.20 cr loan and Rs 12.75 cr of receivables (Jun-26). Q1 FY27 revenue of both fell sharply (Rs 12.8 cr and Rs 4.9 cr against FY26 Rs 101.5 cr and Rs 64.5 cr)."
+   },
+   "5": {
+    "status": "WATCH",
+    "page": "pp. 169-170, 197, 201",
+    "finding": "Fresh issue Rs 181.60 cr at the cap: Altra Agro Rs 61.72 cr (to fund its working capital Rs 45.02 cr and machinery Rs 16.71 cr over FY27-28), Altra Pharma Rs 21.64 cr (its working capital), debt repayment Rs 32.00 cr, GCP up to 25% (Rs 45.40 cr). Named objects Rs 115.37 cr = 64% of the fresh issue; the rest is GCP and expenses ([●]). Not appraised. No proceeds to the promoters beyond the Rs 111.42 cr OFS."
+   },
+   "6": {
+    "status": "PASS",
+    "page": "pp. 123, 151",
+    "finding": "No revaluation reserve; the 10:1 bonus was issued out of reserves of a company that had Rs 157 cr of other equity at Mar-26."
+   },
+   "7": {
+    "status": "PASS",
+    "page": "p. 123",
+    "finding": "Goodwill Rs 1.07 cr on the 51% SSOPL acquisition (Rs 13.06 cr consideration, Mar-2025) = 0.7% of owners' equity; no capitalised development cost."
+   },
+   "8": {
+    "status": "WATCH",
+    "page": "pp. 29, 31, 37, 39-40, 55-56",
+    "finding": "Top customer 5.9% and top 10 39.1% of Q1 FY27 sales (30.3% in FY26); 8 of the top 10 are traders/distributors and indirect sales are 65-69% of sales. Top supplier 8.2%, top 10 45.4% of Q1 purchases. Imports 29.6% of FY26 purchases and 44.2% in Q1 FY27 (unhedged FX loss Rs 9.12 cr in FY26). Maharashtra and Gujarat 86.6% of Q1 sales; exports 1%."
+   },
+   "9": {
+    "status": "WATCH",
+    "page": "pp. 129-133, 506",
+    "finding": "Contingent liabilities Rs 210.2 cr at Jun-26 (103% of total equity), of which Rs 198.7 cr is letters of credit and buyer's credit (trade finance). Tax and GST disputes Rs 11.2 cr: an income-tax demand of Rs 6.61 cr (AY 2018-19) over purchases from a 'non-genuine supplier' (won at CIT(A), department in appeal); GST ITC of Rs 0.65 cr on invoices of a supplier whose registration was cancelled ab initio (demand Rs 2.07 cr); a Section 74 GST notice of Rs 1.02 cr."
+   },
+   "10": {
+    "status": "N.A.",
+    "page": "",
+    "finding": "No investor presentation reviewed."
+   },
+   "R1": {
+    "status": "WATCH",
+    "page": "pp. 69, 367-369",
+    "finding": "Statutory auditor J S Bhalja & Co: unmodified opinions, emphasis of matter on basis of preparation only. Three auditors in three years (APMH & Associates FY24, Dedhia and Associates FY25, J S Bhalja from FY26); restated FY24-25 relies on the previous auditors' reports. Subsidiary SSOPL audited by another firm."
+   },
+   "R2": {
+    "status": "WATCH",
+    "page": "pp. 504-510",
+    "finding": "No criminal proceedings or regulatory actions against the company, promoters or directors. 17 tax matters Rs 11.08 cr against the company; one recovery suit filed by the company (Rs 0.68 cr)."
+   },
+   "R3": {
+    "status": "PASS",
+    "page": "p. 201",
+    "finding": "A SEBI-registered credit rating agency appointed as monitoring agency."
+   },
+   "R4": {
+    "status": "PASS",
+    "page": "pp. 1, 548",
+    "finding": "Issue under Regulation 6(1): up to 50% QIB, at least 15% NII and at least 35% retail."
+   },
+   "R5": {
+    "status": "WATCH",
+    "page": "pp. 122, 173-174, 212",
+    "finding": "FY24 is standalone; FY25 onward consolidates the 51% subsidiary SSOPL, so FY24 is not like-for-like. After the issue Altra Agro and Altra Pharma become subsidiaries: pro forma (Altra Agro only) total equity Rs 258.5 cr and borrowings Rs 368.0 cr at Jun-26 against Rs 204.5 cr and Rs 299.4 cr. Q1 FY26 comparatives are not given."
+   },
+   "R6": {
+    "status": "OPEN",
+    "page": "",
+    "finding": "Track record of SMC Capitals not compiled this run."
+   }
+  },
+  "gaps": [
+   {
+    "item": "Offer expenses, net proceeds and GCP amount (RHP prints [●]); at the cap the fresh issue exceeds named objects plus the 25% GCP limit by Rs 20.8 cr",
+    "severity": "Medium",
+    "source": "Prospectus"
+   },
+   {
+    "item": "Anchor book (bids 16-Dec-2026)",
+    "severity": "Medium",
+    "source": "NSE / BSE anchor allocation"
+   },
+   {
+    "item": "Q1 FY26 comparatives for Q1 FY27 growth",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Reason for the Q1 FY27 fall in Altra Agro and Altra Pharma revenue",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Names of top customers and suppliers",
+    "severity": "Low",
+    "source": "Company"
+   },
+   {
+    "item": "Current peer prices (RHP uses 11-Nov-2026 closes)",
+    "severity": "Low",
+    "source": "NSE / BSE"
+   },
+   {
+    "item": "Lead-manager track record",
+    "severity": "Low",
+    "source": "Exchange data"
+   }
+  ]
+ },
+ "anchor": {
+  "inputs": {
+   "name": "Ujin Pharma Limited",
+   "board": "Mainboard",
+   "offer": 153,
+   "anchor_px": 153,
+   "issue": 293.02,
+   "emp": 0,
+   "shr": 0,
+   "qib_pct": 0.5,
+   "nii_pct": 0.15,
+   "rii_pct": 0.35,
+   "anc_pct": 0.6,
+   "mf_anc": 0.3333,
+   "ins_anc": 0.0667,
+   "bid_date": "2026-12-16",
+   "allot_date": "2026-12-22",
+   "list_date": "2026-12-24"
+  },
+  "total_shares_lakh": 765.75,
+  "overhang": [
+   [
+    "Bloomfield AIF Cat II (CCPS converted; exempt from lock-in)",
+    97.06,
+    0,
+    "p. 166; free from listing"
+   ],
+   [
+    "Other pre-issue holders (Ami Rupesh Doshi, promoter group)",
+    8.32,
+    180,
+    "pp. 160-165; six months"
+   ],
+   [
+    "Promoters' minimum contribution (20% of post-issue capital)",
+    153.15,
+    1095,
+    "pp. 164-165; three years"
+   ],
+   [
+    "Promoter shares above minimum contribution (after the OFS)",
+    315.71,
+    365,
+    "p. 165; one year"
+   ]
+  ]
+ },
+ "valuation": {
+  "inputs": {
+   "name": "Ujin Pharma Limited",
+   "basis": "Consolidated",
+   "pre_sh": 6.4706,
+   "esop": 0,
+   "fresh": 181.6,
+   "fresh_sh_fixed": 1.18691,
+   "ofs_sh": 0.72823,
+   "floor": 145,
+   "cap": 153,
+   "obj_net": 115.37,
+   "exp_pct": 0.06,
+   "gcp_pct": 0.25,
+   "ipo_capex": 0,
+   "rev0": 2194.33,
+   "rev_prev": 1628.83,
+   "ebitda0": 72.92,
+   "da0": 1.24,
+   "pat0": 42.97,
+   "nw0": 163.37,
+   "nd0": 157.77,
+   "nwc0": 226.2,
+   "nwc_prev": 149.2,
+   "capex0": 1.6,
+   "kd": 0.11
+  },
+  "drivers": {
+   "g1": [
+    0.08,
+    0.2,
+    0.3
+   ],
+   "g2": [
+    0.07,
+    0.15,
+    0.22
+   ],
+   "g3": [
+    0.06,
+    0.12,
+    0.16
+   ],
+   "g4": [
+    0.05,
+    0.1,
+    0.12
+   ],
+   "g5": [
+    0.05,
+    0.08,
+    0.1
+   ],
+   "m": [
+    0.0199,
+    0.025,
+    0.0332
+   ],
+   "nwc": [
+    0.1034,
+    0.0994,
+    0.08
+   ],
+   "roic": [
+    0.13,
+    0.16,
+    0.2
+   ]
+  },
+  "rationale": {
+   "g1": "Revenue from operations Rs 1,490.9 / 1,628.8 / 2,194.3 cr FY24-26 (+9.3%, +34.7%; CAGR 21.3%) and Rs 1,181.8 cr in Q1 FY27 alone (54% of FY26; Q1 FY26 comparatives not given) (pp. 125, 212). Volume 1.93 / 2.08 / 3.85 lakh MT and 1.46 lakh MT in Q1 FY27; FY26 growth includes a full year of SSOPL (Rs 89.5 cr). D&B (commissioned by the company): Indian chemicals consumption +10.5% a year FY26-30, solvents +6.5% (pp. 244, 270). Neutral 20% in FY27 (below the Q1 run-rate, which is not annualised) fading to 8%; Bear 8% fading to 5%; Bull 30% fading to 10%.",
+   "m": "EBITDA excluding other income Rs 29.6 / 35.4 / 72.9 cr = 1.99% / 2.18% / 3.32% of revenue FY24-26 and 3.31% in Q1 FY27 (KPI, p. 212). Gross margin 4.0% / 3.7% / 5.5%; FY26 includes SSOPL's higher-margin recycling and an inventory build in a rising market. Neutral 2.50% (FY24-26 average, house rule); Bear 1.99% (FY24); Bull 3.32% (FY26 and Q1 FY27).",
+   "nwc": "Working capital = receivables + inventories - payables: Rs 154.1 / 149.2 / 226.2 cr = 10.3% / 9.2% / 10.3% of revenue FY24-26 (p. 123); Rs 232.9 cr at Jun-26. Receivable days 75 / 82 / 62, inventory days 18 / 12 / 34, payable days 55 / 61 / 59. Neutral 9.94% (three-year average); Bear 10.34% (FY24); Bull 8%.",
+   "roic": "RoCE (issuer) 14.1% / 12.5% / 19.1% FY24-26 (p. 212); RoE 15.9% / 12.2% / 30.3%. A trading business earns its return on working capital, not on plant. Terminal ROIC 16% Neutral (near the three-year average and above WACC), 13% Bear, 20% Bull.",
+   "capex": "D&A Rs 1.24 cr and PPE purchases Rs 1.60 cr in FY26 (p. 127): the distribution business uses leased warehouses at Bhiwandi and Kandla port terminals (p. 41); PPE of Rs 20.5 cr is mainly SSOPL's plant. IPO capex 0: the Rs 83.37 cr for Altra Agro and Altra Pharma buys equity in companies whose earnings are not in this model; it is credited at cost as cash in the equity bridge (net proceeds Rs 170.70 cr at 6% expenses). Net debt input Rs 157.77 cr = Mar-26 borrowings Rs 288.78 cr + leases Rs 0.04 cr - cash Rs 0.34 cr - other bank balances Rs 115.83 cr (all fixed deposits pledged to banks as margin for letters of credit and loans, p. 404) + non-controlling interest Rs 14.09 cr - investments Rs 28.98 cr (mainly the 26% associates). Counting pledged deposits as cash is generous by up to Rs 15 a share; their interest (Rs 11.9 cr in FY26) is excluded from EBITDA. Interest saved on the Rs 32 cr repaid is not added."
+  },
+  "peers": [
+   [
+    "Shiv Texchem Ltd (per share)",
+    "Y",
+    "Chemical distribution; only like-for-like model, p. 209",
+    "As in RHP",
+    119.55,
+    1,
+    null,
+    null,
+    null,
+    49.61,
+    177.22,
+    null
+   ],
+   [
+    "Deepak Nitrite Ltd (per share)",
+    "Y",
+    "Manufacturer; overlaps Altra Agro's nitro-xylenes, p. 209",
+    "As in RHP",
+    1589.05,
+    1,
+    null,
+    null,
+    null,
+    40.36,
+    430.3,
+    null
+   ],
+   [
+    "Balaji Amines Ltd (per share)",
+    "Y",
+    "Manufacturer of solvents Ujin distributes, p. 209",
+    "As in RHP",
+    1822.45,
+    1,
+    null,
+    null,
+    null,
+    51.6,
+    664.09,
+    null
+   ],
+   [
+    "Alkyl Amines Chemicals Ltd (per share)",
+    "Y",
+    "Manufacturer of amines and acetonitrile, p. 209",
+    "As in RHP",
+    1614.3,
+    1,
+    null,
+    null,
+    null,
+    35.15,
+    299.52,
+    null
+   ]
+  ]
+ },
+ "kpi": {
+  "ebitda": [
+   29.62,
+   35.45,
+   72.92
+  ],
+  "_cite": "Issuer KPI table (p. 212): EBITDA excludes other income."
+ },
+ "earnings_quality": {
+  "_note": "Pre-tax Rs crore by year [FY24, FY25, FY26]; negative reduces profit.",
+  "adjustments": [
+   {
+    "item": "Expected-credit-loss allowance written back",
+    "short": "ECL write-back",
+    "pre_tax": [
+     0,
+     0,
+     -1.59
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "p. 127",
+    "reason": "Allowance for credit losses was a charge of Rs 4.88 cr in FY24 and Rs 2.44 cr in FY25, then a net write-back of Rs 1.59 cr in FY26 (and Rs 0.79 cr in Q1 FY27). Releases do not recur."
+   },
+   {
+    "item": "Interest on pledged bank deposits and on the loan to Altra Agro (inside other income)",
+    "short": "Deposit interest",
+    "pre_tax": [
+     -3.32,
+     -6.32,
+     -11.9
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "pp. 127, 487",
+    "reason": "Interest income Rs 3.32 / 6.32 / 11.90 cr. The deposits are margin for letters of credit, so the interest is part of the financing cost of the trade and recurs while the facilities run. Shown for information: other income was 30% of FY26 PBT."
+   },
+   {
+    "item": "Foreign-exchange loss on imports",
+    "short": "FX loss",
+    "pre_tax": [
+     0,
+     0,
+     9.12
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "p. 490",
+    "reason": "Net FX loss Rs 9.12 cr in FY26 (nil in FY25) and Rs 1.17 cr in Q1 FY27 on import payables. A recurring risk for an importer, so not adjusted; shown because it lowered FY26 profit."
+   },
+   {
+    "item": "Share of profit of associates (Altra Agro, Altra Pharma)",
+    "short": "Associates",
+    "pre_tax": [
+     0,
+     -0.22,
+     -4.17
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "p. 125",
+    "reason": "Rs 0.17 cr in FY25 and Rs 3.12 cr in FY26 after tax (7% of owners' PAT), grossed up here at the house tax rate so the test shows it net, from the 26% stakes; real but non-operating, and it becomes consolidated revenue and profit once the stakes rise to 51%."
+   }
+  ],
+  "checked": [
+   "Capex and D&A small (Rs 1.6 cr and Rs 1.2 cr in FY26); no capitalised development cost or borrowing cost found (pp. 123, 127)",
+   "Goodwill Rs 1.07 cr only; no revaluation (p. 123)",
+   "Tax: current tax 24-25% of PBT, cash tax Rs 9.4 cr in FY26 (pp. 125, 127)",
+   "Promoter pay: Rs 0.22 cr each in FY26 for the MD and the Chairman, low for a Rs 2,194 cr business; not quantified",
+   "No auditor qualifications; three auditor changes FY24-26 (pp. 69, 367-369)",
+   "Q1 FY27 is three months, not annualised; FY24 is standalone"
+  ]
+ }
+}
