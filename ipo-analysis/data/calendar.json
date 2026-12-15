@@ -1,6 +1,6 @@
 {
-  "last_scan": "2026-12-14T13:31Z",
-  "today_ist": "2026-12-14",
+  "last_scan": "2026-12-15T13:28Z",
+  "today_ist": "2026-12-15",
   "coverage": "Every IPO with a filed RHP and an announced price band. DRHPs are not covered.",
   "errors": [
     "NSE api/ipo-current-issue: HTTP 301 ",
@@ -199,8 +199,8 @@
       "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796010336388.pdf",
       "sebi_filings": [
         {
-          "date": "2026-12-04",
-          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/swara-baby-products-limited-corrigendum-to-rhp_87659.html"
+          "date": "2026-11-29",
+          "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/swara-baby-products-limited-rhp_103317.html"
         },
         {
           "date": "2026-12-04",
@@ -308,6 +308,33 @@
       "listing_date": "2026-12-11"
     },
     {
+      "company": "Integris Medtech Limited",
+      "platform": "Mainboard",
+      "exchange": "NSE, BSE",
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "listing_date": "2026-12-11",
+      "price_band": "Rs 450-473",
+      "lot_size": 31,
+      "source": "SEBI RHP (filed 28-Nov-2026); band Rs 450-473, lot 31 as reported by Ventura/BioSpectrum; not picked up before it closed",
+      "status": "Closed",
+      "slug": "integris-medtech-ltd",
+      "report": "to_do",
+      "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html",
+      "rhp_filed_on": "2026-11-28",
+      "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796106339237.PDF",
+      "sebi_filings": [
+        {
+          "date": "2026-11-28",
+          "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html"
+        },
+        {
+          "date": "2026-11-28",
+          "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html"
+        }
+      ]
+    },
+    {
       "company": "Gujarat Victory Forgings Limited",
       "platform": "Mainboard",
       "exchange": "NSE, BSE",
@@ -405,7 +432,17 @@
       "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796963161800.pdf",
       "lot_size": 42,
       "close_date": "2026-12-11",
-      "listing_date": "2026-12-16"
+      "listing_date": "2026-12-16",
+      "sebi_filings": [
+        {
+          "date": "2026-12-11",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/veritas-finance-limited-rhp_106210.html"
+        },
+        {
+          "date": "2026-12-11",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/veritas-finance-limited-rhp_106210.html"
+        }
+      ]
     },
     {
       "company": "Social Worth Technologies Limited",
@@ -417,7 +454,7 @@
       "price_band": "Rs 170-179",
       "lot_size": 83,
       "source": "SEBI RHP dated 4-Dec-2026 (corrigendum 10-Dec on retail maximum bid wording); price band Rs 170-179, lot 83, fresh Rs 750.42 cr + OFS Rs 668.39 cr from the company's announcement (as reported by Zee Business/IPO Premium); anchor 9-Dec",
-      "status": "Open",
+      "status": "Closed",
       "slug": "social-worth-technologies-ltd",
       "report": "published",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html",
@@ -425,8 +462,8 @@
       "rhp_filed_on": "2026-12-08",
       "sebi_filings": [
         {
-          "date": "2026-12-10",
-          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Social%20Worth%20Technologies%20Limited%20-Corrigendum%20to%20RHP._p.pdf"
+          "date": "2026-12-08",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html"
         },
         {
           "date": "2026-12-10",
@@ -456,8 +493,8 @@
       "rhp_filed_on": "2026-12-07",
       "sebi_filings": [
         {
-          "date": "2026-12-07",
-          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html"
+          "date": "2026-12-11",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-addendum-to-rhp_106257.html"
         },
         {
           "date": "2026-12-11",
@@ -466,6 +503,33 @@
         {
           "date": "2026-12-07",
           "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html"
+        }
+      ]
+    },
+    {
+      "company": "Oravel Stays Limited",
+      "platform": "Mainboard",
+      "exchange": "NSE, BSE",
+      "open_date": "2026-12-11",
+      "close_date": "2026-12-15",
+      "listing_date": "2026-12-18",
+      "price_band": "Rs 12-13",
+      "lot_size": 1153,
+      "source": "SEBI RHP (filed 6-Dec-2026); band Rs 12-13, lot 1,153, fresh issue Rs 3,350 cr as reported by Inc42/Groww; not picked up before it opened",
+      "status": "Open",
+      "slug": "oravel-stays-ltd",
+      "report": "to_do",
+      "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html",
+      "rhp_filed_on": "2026-12-06",
+      "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796628228140.PDF",
+      "sebi_filings": [
+        {
+          "date": "2026-12-06",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html"
+        },
+        {
+          "date": "2026-12-06",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html"
         }
       ]
     },
@@ -574,6 +638,60 @@
         {
           "date": "2026-12-11",
           "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/ujin-pharma-limited-rhp_106261.html"
+        }
+      ]
+    },
+    {
+      "company": "APPL Containers Limited",
+      "platform": "Mainboard",
+      "exchange": "NSE, BSE",
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "listing_date": "2026-12-24",
+      "price_band": "Rs 774-819",
+      "lot_size": 18,
+      "source": "SEBI RHP (dated 9-Dec, filed 11-Dec-2026); band Rs 774-819, lot 18 as reported by Groww/IPO Guru/Alice Blue",
+      "status": "Upcoming",
+      "slug": "appl-containers-ltd",
+      "report": "published",
+      "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html",
+      "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980920845.pdf",
+      "rhp_filed_on": "2026-12-11",
+      "sebi_filings": [
+        {
+          "date": "2026-12-11",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html"
+        },
+        {
+          "date": "2026-12-11",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html"
+        }
+      ]
+    },
+    {
+      "company": "Hotel Polo Towers Limited",
+      "platform": "Mainboard",
+      "exchange": "NSE, BSE",
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "listing_date": "2026-12-24",
+      "price_band": "Rs 255-268",
+      "lot_size": 55,
+      "source": "SEBI RHP (dated 11-Dec, filed 14-Dec-2026); band Rs 255-268, lot 55 as reported by Business Standard/Kotak Neo/Chittorgarh",
+      "status": "Upcoming",
+      "slug": "hotel-polo-towers-ltd",
+      "report": "published",
+      "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html",
+      "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797232909370.pdf",
+      "rhp_filed_on": "2026-12-14",
+      "sebi_filings": [
+        {
+          "date": "2026-12-14",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html"
+        },
+        {
+          "date": "2026-12-14",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html"
         }
       ]
     }
