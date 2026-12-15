@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-15T13:07Z",
+  "last_scan": "2026-12-15T13:28Z",
   "today_ist": "2026-12-15",
   "coverage": "Every IPO with a filed RHP and an announced price band. DRHPs are not covered.",
   "errors": [
@@ -653,7 +653,7 @@
       "source": "SEBI RHP (dated 9-Dec, filed 11-Dec-2026); band Rs 774-819, lot 18 as reported by Groww/IPO Guru/Alice Blue",
       "status": "Upcoming",
       "slug": "appl-containers-ltd",
-      "report": "to_do",
+      "report": "published",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html",
       "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980920845.pdf",
       "rhp_filed_on": "2026-12-11",
@@ -680,7 +680,7 @@
       "source": "SEBI RHP (dated 11-Dec, filed 14-Dec-2026); band Rs 255-268, lot 55 as reported by Business Standard/Kotak Neo/Chittorgarh",
       "status": "Upcoming",
       "slug": "hotel-polo-towers-ltd",
-      "report": "to_do",
+      "report": "published",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html",
       "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797232909370.pdf",
       "rhp_filed_on": "2026-12-14",

@@ -1,0 +1,136 @@
+{
+  "slug": "hotel-polo-towers-ltd",
+  "company": "Hotel Polo Towers Limited",
+  "platform": "Mainboard",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-12-14",
+  "doc_date": "2026-12-11",
+  "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html",
+  "sector": "Hotels and resorts (upscale and midscale, Northeast India) with cafés and restaurants",
+  "brlm": "Equirus Capital, Motilal Oswal Investment Advisors",
+  "issue_size_cr": 418.0,
+  "price_band": "Rs 255-268",
+  "open_date": "2026-12-17",
+  "close_date": "2026-12-21",
+  "allotment_date": "2026-12-22",
+  "listing_date": "2026-12-24",
+  "lot_size": 55,
+  "exchange": "NSE, BSE",
+  "depth": "Full",
+  "exit_route": "2-3 year hold (assumed)",
+  "status": "analysed",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 19.68,
+    "pat_basis": "restated consolidated profit attributable to owners (total profit Rs 21.67 cr including non-controlling interest)",
+    "eps_basic": 3.4,
+    "eps_diluted": 3.4,
+    "industry_pe": {
+      "high": 62.3,
+      "low": 33.15,
+      "avg": 46.05
+    },
+    "source": "RHP pp. 156-158 (Basis for Offer Price); PAT p. 69",
+    "note": "EPS is on 5.79 crore shares (after the June-2025 split and 3:1 bonus), before the fresh issue of about 93.3 lakh shares; on 6.72 crore post-issue shares FY26 EPS is Rs 2.93 and the P/E at Rs 268 is 91.5x. Industry P/E is the RHP's six listed hotel companies (Indian Hotels, ITC Hotels, EIH, Lemon Tree, Leela Palaces, Apeejay Surrendra Park) on 20-Nov-2026 prices; all are much larger.",
+    "pe_floor_basic": 75.0,
+    "pe_cap_basic": 78.82,
+    "pe_floor_diluted": 75.0,
+    "pe_cap_diluted": 78.82,
+    "floor": 255.0,
+    "cap": 268.0
+  },
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor bidding 16-Dec-2026; allocation not yet published"
+  },
+  "business_stage": "Scaling: a 35-year-old regional chain moving from eight hotels (459 keys) to a funded and leased pipeline of over 1,200 keys by 2030",
+  "reference_note": "Rs 255-268 and lot 55 as announced by the company and reported (Business Standard, Kotak Neo, Chittorgarh); RHP prints [●]",
+  "call": "Avoid",
+  "call_basis": "Upper band Rs 268: Neutral fair value Rs 101.9 (-62.0%), more than 30% below the price, and Bull Rs 108.9 (-59.4%) also below it, so the Avoid limb applies. Subscribe would need about Rs 113 or below; Neutral would apply between about Rs 113 and Rs 146.",
+  "headline": "The largest hotel group in the Seven Sister States, with a 39.5% EBITDA margin and a funded plan to more than double its rooms; at Rs 268 the price is 91.5x post-issue FY26 EPS (78.8x on the company's basis) against a peer median of 45.7x for national chains many times its size; Neutral fair value Rs 102, 62% below the cap.",
+  "red_flags": [
+    "P/E 91.5x post-issue FY26 EPS (company basis 78.8x) against the RHP peers' 33-62x (median 45.7x); EV/EBITDA about 32.5x FY26 including leases",
+    "Revenue Rs 89.9 / 118.0 / 131.3 cr FY24-26 (+20.8% a year); EBITDA margin 39.5% in FY26; owners' PAT Rs 19.7 cr, flat on FY25",
+    "Growth is capital-heavy: about Rs 1.2 of capex per rupee of new revenue (FY26); Rs 113 cr of the issue funds Dimapur, Melaghar, Aizawl and upgrades, with eight new hotels planned to reach 1,200+ keys by 2030",
+    "Cash conversion sound: CFO 233% of owners' PAT over FY24-26; borrowings Rs 72.6 cr and lease liabilities Rs 74.5 cr at Jun-26",
+    "73% of FY26 revenue from Northeast India; all hotels on leased or licensed land (Tura closed on lease expiry in Feb-2026)",
+    "ED/PMLA freeze on two company bank accounts since 2020, SFIO and CBI document requests over the 2011 Rose Valley transaction; no charges framed per the RHP"
+  ],
+  "swot": {
+    "strengths": [
+      "Largest hotel group by count in the Seven Sister States (p. 230)",
+      "EBITDA margin 39.5% of revenue in FY26 (pp. 69, 161)",
+      "F&B 40% of revenue, serving local diners (p. 232)",
+      "CFO 233% of owners' PAT FY24-26 (p. 70)"
+    ],
+    "weaknesses": [
+      "459 keys; FY26 revenue Rs 131 cr, a fifth of the smallest listed peer (p. 163)",
+      "All hotels on leased or licensed land; lease liabilities Rs 74.5 cr (p. 23)",
+      "73% of revenue from the Northeast; seasonal (p. 22)",
+      "Directors' pay up to Rs 4.0 cr in FY26, 20% of PAT (p. 75)"
+    ],
+    "opportunities": [
+      "Funded pipeline: Dimapur 125 rooms, Melaghar +44, Aizawl (p. 124)",
+      "Over 1,200 keys planned by 2030 (p. 232)",
+      "Northeast tourism +7.9% a year and air traffic +10.7% a year (p. 175)",
+      "ARR up 8.2% in FY26; Rs 6,436 in Q1 FY27 (p. 161)"
+    ],
+    "threats": [
+      "National chains entering Northeast capitals (p. 175)",
+      "Weather and eco-tourism restrictions (p. 22)",
+      "Lease non-renewal (p. 23)",
+      "Unresolved ED/CBI matters over the 2011 Rose Valley sale (pp. 19-20)"
+    ]
+  },
+  "files": {
+    "screening": "HOTEL_POLO_TOWERS_LTD_01_Screening.xlsx",
+    "anchor": "HOTEL_POLO_TOWERS_LTD_02_Anchor_QIB.xlsx",
+    "valuation": "HOTEL_POLO_TOWERS_LTD_03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "HOTEL_POLO_TOWERS_LTD_Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 36.2857,
+      "relative": 156.4106,
+      "blended": 96.3482,
+      "upside_floor": -0.6222,
+      "upside_cap": -0.6405
+    },
+    "neutral": {
+      "dcf": 47.3157,
+      "relative": 156.4106,
+      "blended": 101.8632,
+      "upside_floor": -0.6005,
+      "upside_cap": -0.6199
+    },
+    "flags": [
+      "AMBER: DCF and relative diverge by -69.7% - the divergence is the finding; name its cause",
+      "AMBER: TV above 75% of EV - DCF is mostly a terminal guess"
+    ],
+    "reverse_dcf": "The price asks the business to deliver 185.2 times its current free cash flow, in perpetuity.",
+    "objects_floor": null,
+    "bull": {
+      "dcf": 61.3959,
+      "relative": 156.4106,
+      "blended": 108.9033,
+      "upside_floor": -0.5729,
+      "upside_cap": -0.5936
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 5,
+    "pass": 10,
+    "open": 1
+  },
+  "focus_top": [
+    "Related-party capex & subsidiaries",
+    "Customer / supplier / geographic concentration",
+    "Contingent liabilities"
+  ],
+  "analysed_on": "2026-12-15"
+}
