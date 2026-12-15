@@ -1,0 +1,136 @@
+{
+  "slug": "appl-containers-ltd",
+  "company": "APPL Containers Limited",
+  "platform": "Mainboard",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-12-11",
+  "doc_date": "2026-12-09",
+  "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html",
+  "sector": "Shipping container manufacturing and leasing (plus plastic extrusion and rope machinery via subsidiary)",
+  "brlm": "Cumulative Capital, Shannon Advisors",
+  "issue_size_cr": 306.72,
+  "price_band": "Rs 774-819",
+  "open_date": "2026-12-17",
+  "close_date": "2026-12-21",
+  "allotment_date": "2026-12-22",
+  "listing_date": "2026-12-24",
+  "lot_size": 18,
+  "exchange": "NSE, BSE",
+  "depth": "Full",
+  "exit_route": "2-3 year hold (assumed)",
+  "status": "analysed",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 15.74,
+    "pat_basis": "restated consolidated profit for the year (no minority interest)",
+    "eps_basic": 11.74,
+    "eps_diluted": 11.74,
+    "industry_pe": {
+      "high": 48.64,
+      "low": 40.94,
+      "avg": 44.79
+    },
+    "source": "RHP pp. 148-150 (Basis for Offer Price); PAT p. 84",
+    "note": "EPS is on 1.341 crore weighted shares (bonus-adjusted; the 2025 placements fall in the year), before the fresh issue of 12,30,000 shares; on 1.496 crore post-issue shares FY26 EPS is Rs 10.52 and the P/E at Rs 819 is 77.8x. FY25 EPS was Rs 41.53 on a single 13,000-container order; the RHP's weighted average EPS is Rs 23.21. Industry P/E is the RHP's two peers (Jupiter Wagons, Kalyani Cast-Tech) on 19-Nov-2026 prices.",
+    "pe_floor_basic": 65.93,
+    "pe_cap_basic": 69.76,
+    "pe_floor_diluted": 65.93,
+    "pe_cap_diluted": 69.76,
+    "floor": 774.0,
+    "cap": 819.0
+  },
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor bidding 16-Dec-2026; allocation not yet published"
+  },
+  "business_stage": "Early growth: a 2021 plant moving from one large job-work order to many smaller direct orders",
+  "reference_note": "Rs 774-819 and lot 18 as announced by the company and reported (Groww, IPO Guru, Alice Blue); RHP prints [●]",
+  "files": {
+    "screening": "APPL_CONTAINERS_LTD_01_Screening.xlsx",
+    "anchor": "APPL_CONTAINERS_LTD_02_Anchor_QIB.xlsx",
+    "valuation": "APPL_CONTAINERS_LTD_03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "APPL_CONTAINERS_LTD_Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 111.7481,
+      "relative": 553.0449,
+      "blended": 332.3965,
+      "upside_floor": -0.5705,
+      "upside_cap": -0.5941
+    },
+    "neutral": {
+      "dcf": 197.1703,
+      "relative": 553.0449,
+      "blended": 375.1076,
+      "upside_floor": -0.5154,
+      "upside_cap": -0.542
+    },
+    "flags": [
+      "AMBER: DCF and relative diverge by -64.3% - the divergence is the finding; name its cause",
+      "RED: objects floor sits above blended fair value"
+    ],
+    "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
+    "objects_floor": 836.5736,
+    "bull": {
+      "dcf": 308.7111,
+      "relative": 553.0449,
+      "blended": 430.878,
+      "upside_floor": -0.4433,
+      "upside_cap": -0.4739
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 4,
+    "pass": 10,
+    "open": 2
+  },
+  "focus_top": [
+    "Related-party capex & subsidiaries",
+    "Customer / supplier / geographic concentration",
+    "Auditor qualifications / changes"
+  ],
+  "analysed_on": "2026-12-15",
+  "call": "Avoid",
+  "call_basis": "Upper band Rs 819: Neutral fair value Rs 375.1 (-54.2%), more than 30% below the price, and Bull Rs 430.9 (-47.4%) also below it, so the Avoid limb applies. Subscribe would need about Rs 417 or below; Neutral would apply between about Rs 431 and Rs 536.",
+  "headline": "A four-year-old Bhavnagar container maker whose FY24-25 profits came from one 13,000-container order; at Rs 819 the price is 77.8x post-issue FY26 EPS against a peer median of 44.8x, and only the one-order FY25 earnings support it; Neutral fair value Rs 375, 54% below the cap.",
+  "red_flags": [
+    "Revenue Rs 325.8 cr in FY25 fell 64% to Rs 117.6 cr in FY26 once the single 13,000-container order (82% of FY25 revenue) was delivered; plant utilisation 20.7% in FY26 and 19.9% in Q1 FY27",
+    "P/E 77.8x post-issue FY26 EPS (company basis 69.8x) against the RHP peers' 40.9-48.6x; EV/EBITDA about 50x FY26",
+    "Order book Rs 216.9 cr undelivered at 31-Oct-2026 (1.8x FY26 revenue) plus a Rs 51.5 cr lease book: the main support for a recovery",
+    "Cash conversion sound: CFO 109% of PAT over FY24-26; debt Rs 22.1 cr, net debt/equity 0.22",
+    "Directors' pay up from Rs 0.52 cr to Rs 5.21 cr in FY26 (Rs 2.01 cr in Q1 FY27); Rs 79.3 cr of FY26 purchases from promoters (subsidiary and land)",
+    "Rs 21.1 cr of unsecured loans to unnamed third parties and Rs 6.5 cr in equity mutual funds while the issue raises money for working capital; third statutory auditor in two years"
+  ],
+  "swot": {
+    "strengths": [
+      "Capacity 15,000 containers a year on 59,115 sq m at Bhavnagar; 18,850 built since 2021 (p. 249)",
+      "BIC code, ISO and Bureau Veritas approvals; 18 container types supplied (pp. 249, 318)",
+      "CFO 109% of PAT FY24-26; net debt Rs 15.3 cr at Mar-26 (p. 85)",
+      "Gross margin 37.3% in FY26 on specialised containers (p. 151)"
+    ],
+    "weaknesses": [
+      "FY24-25 revenue 81-82% from one order; FY26 revenue -64% (pp. 27, 151)",
+      "Utilisation 20.7% in FY26 (p. 32)",
+      "Liquidated damages Rs 31.6 cr for late delivery in FY24-25 (p. 36)",
+      "No long-term customer contracts (p. 27)"
+    ],
+    "opportunities": [
+      "Rs 10,000 cr Container Manufacturing Promotion Scheme approved Oct-2026 (p. 205)",
+      "Order book Rs 216.9 cr and lease book Rs 51.5 cr (pp. 127, 249)",
+      "India container market +10% a year FY27-34 (ICRA, p. 126)",
+      "Specialised containers: BESS, genset, cement tank, coil (p. 127)"
+    ],
+    "threats": [
+      "Chinese makers about 25-30% cheaper (pp. 205, 299)",
+      "Larger groups (DCM Containers, Jupiter Wagons, Kalyani Cast-Tech) and SYMCON in the same market (pp. 210, 215, 299)",
+      "Steel price swings on fixed-price orders",
+      "Execution delays carry liquidated damages"
+    ]
+  }
+}

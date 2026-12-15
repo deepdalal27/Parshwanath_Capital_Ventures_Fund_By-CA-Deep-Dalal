@@ -1,0 +1,486 @@
+{
+ "_source": "RHP dated 9-Dec-2026 (SEBI filing page, Dec-2026). Restated consolidated financial information FY24, FY25, FY26 and Q1 FY27 (three months to 30-Jun-2026, not annualised); subsidiary Aawadkrupa Plastomech acquired from the promoters on 14-Aug-2025 and consolidated for all periods under common-control accounting. Rs lakh converted to Rs crore; printed page numbers cited. Price band Rs 774-819 and lot 18 from the company's announcement as reported (Groww, IPO Guru, Alice Blue, about 11-Dec-2026); the RHP prints [●]. Fresh issue of up to 12,30,000 shares (Rs 100.74 cr at the cap) and an OFS of up to 25,15,000 shares by eight promoters (Rs 205.98 cr at the cap).",
+ "screening": {
+  "basis": {
+   "name": "APPL Containers Limited",
+   "platform": "Mainboard",
+   "stage": "RHP",
+   "doc_date": "2026-12-09",
+   "aud_to": "2026-06-30",
+   "band": "No",
+   "brlm": "Cumulative Capital, Shannon Advisors",
+   "outside": "Price band Rs 774-819 and lot 18 from the company's announcement as reported (Groww, IPO Guru, Alice Blue); RHP prints [●]",
+   "bid_cat": "Anchor",
+   "exit": "2-3 year hold (assumed)"
+  },
+  "items": {
+   "rev": [
+    243.94,
+    325.82,
+    117.56,
+    27.5
+   ],
+   "oth": [
+    0.83,
+    3.12,
+    3.67,
+    1.44
+   ],
+   "pbt": [
+    32.85,
+    65.36,
+    20.44,
+    4.33
+   ],
+   "ctax": [
+    6.31,
+    13.14,
+    3.7,
+    0.75
+   ],
+   "dtax": [
+    0.34,
+    0.3,
+    1.0,
+    0.24
+   ],
+   "pat": [
+    26.19,
+    51.92,
+    15.74,
+    3.33
+   ],
+   "cfo": [
+    26.73,
+    61.6,
+    14.32,
+    7.33
+   ],
+   "rpt_s": [
+    4.63,
+    6.64,
+    0.15,
+    0.03
+   ],
+   "rpt_p": [
+    0.0,
+    0.0,
+    79.32,
+    0.0
+   ],
+   "nw": [
+    -27.38,
+    24.53,
+    93.48,
+    96.7
+   ],
+   "recv": [
+    9.94,
+    19.99,
+    15.03,
+    14.23
+   ],
+   "inv": [
+    23.83,
+    16.58,
+    24.07,
+    36.66
+   ],
+   "pay": [
+    7.18,
+    5.53,
+    2.65,
+    12.72
+   ],
+   "cl": [
+    0.0,
+    0.97,
+    8.14,
+    4.74
+   ],
+   "gw": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reval": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cites": {
+   "rev": "pp. 84, 151 (revenue from operations; FY24-25 net of liquidated damages Rs 14.91 cr and Rs 16.73 cr, Note 31, p. 401)",
+   "oth": "pp. 84, 453 (FY26: MF sale profit Rs 0.66 cr, fair-value gain Rs 0.87 cr, lease derecognition gain Rs 0.36 cr, interest)",
+   "pbt": "p. 84",
+   "ctax": "p. 84 (incl. earlier-year adjustments)",
+   "dtax": "p. 84",
+   "pat": "p. 84 (no minority: subsidiary 100% owned)",
+   "cfo": "p. 85",
+   "rpt_s": "pp. 89-90 (sales to Global Non-Woven Fabric, Patel Strap, Adorn Textile, Rope Tech)",
+   "rpt_p": "pp. 91-92 (FY26: land bought from two promoters Rs 16.25 cr; 100% of Aawadkrupa bought from ten promoter-family holders Rs 63.05 cr)",
+   "nw": "pp. 82, 152 (Mar-24 negative after the Rs 63.05 cr acquisition liability recognised under common control)",
+   "recv": "p. 82",
+   "inv": "p. 82",
+   "pay": "pp. 82-83 (MSE + others)",
+   "cl": "p. 88 (GST demand Rs 0.97 cr under appeal; bank performance guarantees to customers)",
+   "gw": "p. 82 (none: common-control accounting)",
+   "reval": "p. 111 (none)"
+  },
+  "single": {
+   "top1c": 0.6055,
+   "top10c": 0.9039,
+   "top1s": 0.1577,
+   "fresh_net": 94.69,
+   "waca": 24.17,
+   "offer": 819
+  },
+  "checks": {
+   "1": {
+    "status": "PASS",
+    "page": "pp. 108-111, 148",
+    "finding": "Private placements at Rs 2,157 a share in Jun-Jul 2025 (Rs 23.0 cr from 20 outside investors, Rs 30.0 cr from the promoters; Rs 431.4 a share after the bonus), then a 4:1 bonus on 5-Sep-2025 (27,45,714 to 1,37,28,570 shares). EPS restated for the bonus in every year: FY26 PAT Rs 15.74 cr / EPS Rs 11.74 = 1.341 crore weighted shares (the placements fall in the year); FY25 Rs 51.92 cr / Rs 41.53 = 1.250 crore. Note: the RHP prints post-issue capital as 1,49,78,570 shares; 1,37,28,570 + 12,30,000 = 1,49,58,570, used here."
+   },
+   "2": {
+    "status": "PASS",
+    "page": "p. 85",
+    "finding": "CFO Rs 26.7 / 61.6 / 14.3 cr FY24-26 against PAT Rs 26.2 / 51.9 / 15.7 cr: cumulative CFO Rs 102.6 cr = 109% of PAT Rs 93.9 cr. Q1 FY27 CFO Rs 7.3 cr against PAT Rs 3.3 cr, helped by Rs 10.1 cr more payables and Rs 8.6 cr more other current liabilities while inventory rose Rs 12.6 cr."
+   },
+   "3": {
+    "status": "PASS",
+    "page": "pp. 84-85",
+    "finding": "Current tax Rs 6.31 / 13.14 / 3.70 cr = 19-20% / 20% / 18% of PBT; tax paid in cash Rs 7.34 / 9.52 / 6.26 cr. Deferred tax small."
+   },
+   "4": {
+    "status": "WATCH",
+    "page": "pp. 91-92, 318",
+    "finding": "FY26 related-party purchases of Rs 79.3 cr: 100% of Aawadkrupa Plastomech from ten promoter-family holders for Rs 63.05 cr (Rs 63,048 a share, two valuation reports, no share purchase agreement), and the factory land from the two senior promoters for Rs 16.25 cr. In the same year the promoters put Rs 30.0 cr back in as equity at Rs 2,157 a share. Disclosed and valued, so context rather than a deduction."
+   },
+   "5": {
+    "status": "PASS",
+    "page": "pp. 123-128",
+    "finding": "Fresh issue Rs 100.74 cr at the cap: working capital Rs 55.00 cr (Rs 5 cr in FY27, Rs 50 cr in FY28), debt repayment Rs 16.00 cr, GCP up to 25%. Named objects Rs 71.0 cr = 70% of the fresh issue; not appraised. No proceeds to the promoters beyond the Rs 205.98 cr OFS. The fresh issue is a fixed 12,30,000 shares: at 6% expenses the named objects are covered down to about Rs 614 a share, and with a full 25% GCP only above about Rs 837, so at the band GCP will be below the 25% ceiling."
+   },
+   "6": {
+    "status": "PASS",
+    "page": "p. 111",
+    "finding": "No revaluation reserve; the 4:1 bonus came out of the securities premium raised in the 2025 placements."
+   },
+   "7": {
+    "status": "PASS",
+    "page": "p. 82",
+    "finding": "No goodwill: the Aawadkrupa purchase was accounted for under common control, so the Rs 63.05 cr consideration was charged against equity (Mar-24 net worth Rs -27.4 cr)."
+   },
+   "8": {
+    "status": "WATCH",
+    "page": "pp. 27-30",
+    "finding": "Top customer 81.9% of FY25 and 81.0% of FY24 revenue (a single 13,000-container order, completed in Apr-2025); top customer 12.0% and top 10 69.9% in FY26; JSW Port Logistics 60.6% and top 10 90.4% in Q1 FY27. No long-term contracts; purchase orders only. Top supplier 15.4% and top 10 56.0% of FY26 purchases."
+   },
+   "9": {
+    "status": "PASS",
+    "page": "p. 88",
+    "finding": "Contingent liabilities Rs 4.74 cr at Jun-26 (4.9% of net worth): GST demand Rs 0.97 cr on input tax credit for FY20-21 (appealed) and bank performance guarantees to customers (JSW Port Logistics, Navkar, CONCOR and others) Rs 3.77 cr."
+   },
+   "10": {
+    "status": "N.A.",
+    "page": "",
+    "finding": "No investor presentation reviewed."
+   },
+   "R1": {
+    "status": "WATCH",
+    "page": "pp. 100-101",
+    "finding": "Three statutory auditors in two years: Talreja & Talreja resigned 17-Jan-2025 (pre-occupation); J. Vasania & Associates, reappointed for five years in Sep-2025, resigned 7-Oct-2026 (pre-occupation); MK Mohapatra & Co. (Delhi) appointed 10-Oct-2026 and signed the restated statements, KPI and WACA certificates. No qualification is disclosed in the restated statements."
+   },
+   "R2": {
+    "status": "PASS",
+    "page": "pp. 467-473",
+    "finding": "No criminal, regulatory or material civil cases against the company, promoters or directors. The promoters are complainants in cheque-bounce and cheating cases against 'My Money Solution', where the promoter family says it placed about Rs 68.4 cr in deposit schemes that were not repaid (pp. 468-470)."
+   },
+   "R3": {
+    "status": "PASS",
+    "page": "p. 146",
+    "finding": "Monitoring agency appointed for the fresh issue (gross proceeds above Rs 100 cr), reporting quarterly."
+   },
+   "R4": {
+    "status": "PASS",
+    "page": "pp. 1, 504",
+    "finding": "Issue under Regulation 6(1): up to 50% QIB, at least 15% NII and at least 35% retail."
+   },
+   "R5": {
+    "status": "WATCH",
+    "page": "pp. 82-85, 318",
+    "finding": "Aawadkrupa is consolidated for all periods under common control although it was bought in Aug-2025; FY24-25 revenue largely came from Aawadkrupa's 13,000-container tender executed by the company on job work. Liquidated damages of Rs 14.91 cr (FY24) and Rs 16.73 cr (FY25) for late delivery were deducted from revenue. Q1 FY26 comparatives are not given."
+   },
+   "R6": {
+    "status": "OPEN",
+    "page": "",
+    "finding": "Track record of Cumulative Capital and Shannon Advisors not compiled this run."
+   }
+  },
+  "gaps": [
+   {
+    "item": "Offer expenses, net proceeds and GCP amount (RHP prints [●])",
+    "severity": "Medium",
+    "source": "Prospectus"
+   },
+   {
+    "item": "Anchor book (bids 16-Dec-2026)",
+    "severity": "Medium",
+    "source": "NSE / BSE anchor allocation"
+   },
+   {
+    "item": "Borrowers of the Rs 21.08 cr unsecured 'loans to others' (Jun-26) and their terms",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Q1 FY26 comparatives for Q1 FY27",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Expected execution timetable of the Rs 216.9 cr undelivered order book",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Names of most top customers and suppliers",
+    "severity": "Low",
+    "source": "Company"
+   },
+   {
+    "item": "Current peer prices (RHP uses 19-Nov-2026 closes)",
+    "severity": "Low",
+    "source": "NSE / BSE"
+   },
+   {
+    "item": "Lead-manager track record",
+    "severity": "Low",
+    "source": "Exchange data"
+   }
+  ]
+ },
+ "anchor": {
+  "inputs": {
+   "name": "APPL Containers Limited",
+   "board": "Mainboard",
+   "offer": 819,
+   "anchor_px": 819,
+   "issue": 306.72,
+   "emp": 0,
+   "shr": 0,
+   "qib_pct": 0.5,
+   "nii_pct": 0.15,
+   "rii_pct": 0.35,
+   "anc_pct": 0.6,
+   "mf_anc": 0.3333,
+   "ins_anc": 0.0667,
+   "bid_date": "2026-12-16",
+   "allot_date": "2026-12-22",
+   "list_date": "2026-12-24"
+  },
+  "total_shares_lakh": 149.5857,
+  "overhang": [
+   [
+    "Pre-IPO investors (June-2025 placement at Rs 431.4 a share after bonus)",
+    5.3315,
+    180,
+    "pp. 110-111, 120; six months"
+   ],
+   [
+    "Promoters' minimum contribution (20% of post-issue capital)",
+    29.9171,
+    548,
+    "pp. 119-120; eighteen months"
+   ],
+   [
+    "Promoter shares above minimum contribution (after the OFS)",
+    76.8871,
+    180,
+    "p. 120; six months"
+   ]
+  ]
+ },
+ "valuation": {
+  "inputs": {
+   "name": "APPL Containers Limited",
+   "basis": "Consolidated",
+   "pre_sh": 1.372857,
+   "esop": 0,
+   "fresh": 100.737,
+   "fresh_sh_fixed": 0.123,
+   "ofs_sh": 0.2515,
+   "floor": 774,
+   "cap": 819,
+   "obj_net": 71.0,
+   "exp_pct": 0.06,
+   "gcp_pct": 0.25,
+   "ipo_capex": 0,
+   "rev0": 117.56,
+   "rev_prev": 325.82,
+   "ebitda0": 22.77,
+   "da0": 4.09,
+   "pat0": 15.74,
+   "nw0": 93.48,
+   "nd0": 15.3,
+   "nwc0": 36.45,
+   "nwc_prev": 31.04,
+   "capex0": 26.35,
+   "kd": 0.1
+  },
+  "drivers": {
+   "g1": [
+    0.15,
+    0.4,
+    0.7
+   ],
+   "g2": [
+    0.1,
+    0.25,
+    0.35
+   ],
+   "g3": [
+    0.08,
+    0.15,
+    0.2
+   ],
+   "g4": [
+    0.06,
+    0.1,
+    0.14
+   ],
+   "g5": [
+    0.05,
+    0.08,
+    0.1
+   ],
+   "m": [
+    0.155,
+    0.192,
+    0.22
+   ],
+   "nwc": [
+    0.31,
+    0.17,
+    0.12
+   ],
+   "roic": [
+    0.12,
+    0.18,
+    0.25
+   ]
+  },
+  "rationale": {
+   "g1": "Revenue from operations Rs 243.9 / 325.8 / 117.6 cr FY24-26 and Rs 27.5 cr in Q1 FY27 (p. 84). FY24-25 were one 13,000-container order (81-82% of revenue, p. 27); FY26 is the first year of diversified orders (about 15 container types, factory shut 2.5 months for repairs, p. 453). Containers sold 5,250 / 7,343 / 3,037 TEU and 686 in Q1 against capacity of 15,000 a year (pp. 153, 249). Order book at 31-Oct-2026: 5,074 containers worth Rs 235.8 cr, of which Rs 18.9 cr delivered, leaving Rs 216.9 cr = 1.8x FY26 revenue; lease book 2,200 containers worth Rs 51.5 cr (pp. 127, 249). ICRA (commissioned by the company): India container market +10% a year FY27-34 (p. 126). Neutral +40% in FY27 (about Rs 165 cr, two-thirds of the order book plus the machinery business) fading to 8%; Bear +15% (Q1 run-rate, about Rs 110 cr a year, plus modest pickup); Bull +70%.",
+   "m": "EBITDA (excluding other income) Rs 39.9 / 71.5 / 22.8 cr = 16.4% / 22.0% / 19.4% of revenue FY24-26 and 15.5% in Q1 FY27 (KPI, p. 151). FY24-25 margins are after liquidated damages (5.8% and 4.9% of contracted value) but before the FY26 rise in directors' pay (Rs 0.52 cr to Rs 5.21 cr, Rs 2.01 cr in Q1 FY27). Neutral 19.2% (FY24-26 average, house rule); Bear 15.5% (Q1 FY27); Bull 22% (FY25).",
+   "nwc": "Working capital = receivables + inventories - payables: Rs 26.6 / 31.0 / 36.5 cr = 10.9% / 9.5% / 31.0% of revenue FY24-26 (p. 82); Rs 38.2 cr at Jun-26. FY24-25 reflect one large order with advance-backed terms; FY26 reflects many small specialised orders and raw-material stocking. Neutral 17% (three-year average); Bear 31% (FY26); Bull 12%.",
+   "roic": "RoCE (issuer) 17.8% in FY26 (p. 151); FY24-25 ratios are distorted by negative and near-zero equity after the common-control acquisition liability. Fixed assets Rs 59.2 cr (PPE + CWIP + ROU) support up to 15,000 containers a year, run at about 20% in FY26. Terminal ROIC 18% Neutral, 12% Bear, 25% Bull.",
+   "capex": "D&A Rs 4.09 cr and PPE purchases Rs 26.35 cr in FY26 (pp. 84-85), of which Rs 16.25 cr was the factory land bought from the promoters; Q1 FY27 capex Rs 0.64 cr. No capex is funded from the issue (ipo_capex 0). Net debt input Rs 15.30 cr = Mar-26 borrowings Rs 24.22 cr less cash Rs 0.06 cr, earmarked deposits Rs 0.47 cr and mutual funds Rs 8.39 cr (pp. 82, 393-394). Not counted as cash: unsecured 'loans to others' Rs 14.00 cr (Rs 21.08 cr at Jun-26, borrowers not named) and unlisted equity Rs 4.30 cr; together about Rs 12 a share."
+  },
+  "peers": [
+   [
+    "Jupiter Wagons Ltd (per share)",
+    "Y",
+    "Rail wagons and containers; named by ICRA as a domestic container maker, p. 150",
+    "As in RHP",
+    195.55,
+    1,
+    null,
+    null,
+    null,
+    4.02,
+    70.03,
+    null
+   ],
+   [
+    "Kalyani Cast-Tech Ltd (per share)",
+    "Y",
+    "Container and fabrication maker, p. 150",
+    "As in RHP",
+    978.1,
+    1,
+    null,
+    null,
+    null,
+    23.89,
+    113.75,
+    null
+   ]
+  ]
+ },
+ "kpi": {
+  "ebitda": [
+   39.88,
+   71.54,
+   22.77
+  ],
+  "_cite": "Issuer KPI table (p. 151): EBITDA excludes other income."
+ },
+ "earnings_quality": {
+  "_note": "Pre-tax Rs crore by year [FY24, FY25, FY26]; negative reduces profit.",
+  "adjustments": [
+   {
+    "item": "Directors' pay at the post-FY26 level",
+    "short": "Directors' pay",
+    "pre_tax": [
+     -4.69,
+     -4.69,
+     0
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "pp. 90, 402, 454",
+    "reason": "Managerial remuneration rose from Rs 0.52 cr in FY24-25 to Rs 5.21 cr in FY26 and Rs 2.01 cr in Q1 FY27 (three months). FY24-25 profit is restated here as if the current pay had applied. FY26 already carries it; the Q1 FY27 rate (about Rs 8 cr a year) would cut FY26 profit by a further Rs 2.8 cr before tax, not included."
+   },
+   {
+    "item": "Investment and lease gains in other income",
+    "short": "Treasury gains",
+    "pre_tax": [
+     0,
+     0,
+     -1.89
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "pp. 85, 453",
+    "reason": "FY26 other income includes profit on sale of mutual funds Rs 0.66 cr, fair-value gain on equity funds Rs 0.87 cr and gain on derecognition of a lease Rs 0.36 cr; none is from the container business and they do not recur."
+   },
+   {
+    "item": "Expected-credit-loss allowance written back",
+    "short": "ECL write-back",
+    "pre_tax": [
+     0,
+     0,
+     -0.22
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "p. 85",
+    "reason": "ECL was a charge of Rs 0.05 cr in FY24 and Rs 0.29 cr in FY25, then a write-back of Rs 0.22 cr in FY26 (and Rs 0.19 cr in Q1 FY27). Releases do not recur."
+   },
+   {
+    "item": "Liquidated damages for late delivery (deducted from revenue)",
+    "short": "Liquidated damages",
+    "pre_tax": [
+     14.91,
+     16.73,
+     0
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "pp. 36, 401",
+    "reason": "Rs 14.91 cr in FY24 and Rs 16.73 cr in FY25 for delays on the 13,000-container order. One-off charges that lowered profit, but the order that earned the profit does not recur either, so not added back; shown to keep the test two-sided."
+   }
+  ],
+  "checked": [
+   "Capex Rs 26.4 cr in FY26 is mainly land bought from the promoters (Rs 16.25 cr) and plant; no capitalised development or borrowing cost found (pp. 85, 91)",
+   "No goodwill or revaluation; common-control acquisition charged to equity (p. 82)",
+   "Tax: current tax 18-20% of PBT, cash tax paid each year (pp. 84-85)",
+   "FY25 fair-value loss Rs 0.46 cr and liabilities written back Rs 0.45 cr offset; not adjusted (p. 85)",
+   "Related-party rent to promoters Rs 3.66 cr a year until FY25 ended when the company bought the land (p. 89)",
+   "Q1 FY27 is three months, not annualised"
+  ]
+ }
+}
