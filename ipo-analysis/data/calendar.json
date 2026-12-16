@@ -1,6 +1,6 @@
 {
-  "last_scan": "2026-12-15T13:28Z",
-  "today_ist": "2026-12-15",
+  "last_scan": "2026-12-16T13:24Z",
+  "today_ist": "2026-12-16",
   "coverage": "Every IPO with a filed RHP and an announced price band. DRHPs are not covered.",
   "errors": [
     "NSE api/ipo-current-issue: HTTP 301 ",
@@ -485,7 +485,7 @@
       "price_band": "Rs 120-127",
       "lot_size": 118,
       "source": "SEBI RHP (filed 7-Dec-2026); price band Rs 120-127, lot 118, ~Rs 1,329.57 cr (fresh ~Rs 425 cr + OFS) from the company's announcement (as reported by Upstox/Kotak Neo/Angel One); anchor 10-Dec",
-      "status": "Open",
+      "status": "Closed",
       "slug": "atomberg-technologies-ltd",
       "report": "published",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html",
@@ -516,7 +516,7 @@
       "price_band": "Rs 12-13",
       "lot_size": 1153,
       "source": "SEBI RHP (filed 6-Dec-2026); band Rs 12-13, lot 1,153, fresh issue Rs 3,350 cr as reported by Inc42/Groww; not picked up before it opened",
-      "status": "Open",
+      "status": "Closed",
       "slug": "oravel-stays-ltd",
       "report": "to_do",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html",
@@ -534,6 +534,56 @@
       ]
     },
     {
+      "company": "Alps Digital Devices Limited",
+      "platform": "SME",
+      "exchange": "NSE Emerge",
+      "open_date": "2026-12-15",
+      "close_date": "2026-12-17",
+      "price_band": "Rs 112-118",
+      "source": "aggregator reports (Chittorgarh/IPO Guru/ipoji) only; official SME feeds blocked (NSE API redirect, BSE API denied); RHP not fetched, missed before opening",
+      "status": "Open",
+      "slug": "alps-digital-devices-ltd",
+      "report": "to_do"
+    },
+    {
+      "company": "Meta Tech Ventures Limited",
+      "platform": "SME",
+      "exchange": "BSE SME",
+      "open_date": "2026-12-15",
+      "close_date": "2026-12-17",
+      "price_band": "Rs 77",
+      "source": "aggregator reports (Chittorgarh/IPO Guru/ipoji) only; official SME feeds blocked (NSE API redirect, BSE API denied); RHP not fetched, missed before opening",
+      "status": "Open",
+      "slug": "meta-tech-ventures-ltd",
+      "report": "to_do"
+    },
+    {
+      "company": "Paptech Corp Limited",
+      "platform": "SME",
+      "exchange": "BSE SME",
+      "open_date": "2026-12-15",
+      "close_date": "2026-12-17",
+      "price_band": "Rs 95-100",
+      "source": "aggregator reports (Chittorgarh/IPO Guru/ipoji) only; official SME feeds blocked (NSE API redirect, BSE API denied); RHP not fetched, missed before opening",
+      "status": "Open",
+      "slug": "paptech-corp-ltd",
+      "report": "to_do"
+    },
+    {
+      "company": "Dasra Healthcare Limited",
+      "platform": "SME",
+      "exchange": "NSE Emerge",
+      "close_date": "2026-12-17",
+      "price_band": "Rs 184-194",
+      "source": "aggregator reports (Chittorgarh/IPO Guru/ipoji) only; official SME feeds blocked (NSE API redirect, BSE API denied); RHP not fetched, missed before opening",
+      "status": "Open",
+      "slug": "dasra-healthcare-ltd",
+      "report": "to_do",
+      "open_date": "2026-12-15",
+      "listing_date": "2026-12-22",
+      "lot_size": 600
+    },
+    {
       "company": "Sillverton Industries Limited",
       "platform": "Mainboard",
       "exchange": "NSE, BSE",
@@ -543,7 +593,7 @@
       "price_band": "Rs 68-72",
       "lot_size": 208,
       "source": "SEBI RHP (filed 11-Dec-2026); price band Rs 68-72, lot 208, fresh Rs 255.80 cr + OFS Rs 169.20 cr from the company's announcement (as reported by BusinessToday/IPO Guru); anchor 15-Dec",
-      "status": "Upcoming",
+      "status": "Open",
       "slug": "sillverton-industries-ltd",
       "report": "published",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sillverton-industries-limited-rhp_106247.html",
@@ -570,7 +620,7 @@
       "price_band": "Rs 104-110",
       "lot_size": 136,
       "source": "SEBI RHP (filed 11-Dec-2026); price band Rs 104-110, lot 136, fresh Rs 1,365 cr + OFS Rs 750 cr from the company's announcement (as reported by IPO Guru/Chittorgarh); anchor 15-Dec",
-      "status": "Upcoming",
+      "status": "Open",
       "slug": "svatantra-microfin-ltd",
       "report": "published",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html",
@@ -694,6 +744,61 @@
           "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html"
         }
       ]
+    },
+    {
+      "company": "Harit Industries Limited",
+      "platform": "SME",
+      "exchange": "NSE Emerge",
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "listing_date": "2026-12-24",
+      "price_band": "Rs 114-120",
+      "lot_size": 1200,
+      "source": "NSE archive RHP_HARITIND.zip (RHP dated 11-Dec-2026; bid lot 1,200, minimum bid 2,400); band Rs 114-120 and Rs 70 cr fresh issue as reported by Chittorgarh/IPO Guru/IndiaIPO",
+      "status": "Upcoming",
+      "slug": "harit-industries-ltd",
+      "report": "published",
+      "rhp_zip": "https://nsearchives.nseindia.com/content/ipo/RHP_HARITIND.zip"
+    },
+    {
+      "company": "Anjali LabTech Limited",
+      "platform": "Mainboard",
+      "exchange": "NSE, BSE",
+      "open_date": "2026-12-18",
+      "close_date": "2026-12-22",
+      "listing_date": "2026-12-28",
+      "price_band": "Rs 512-539",
+      "lot_size": 27,
+      "source": "SEBI RHP (dated 14-Dec, filed 15-Dec-2026); band Rs 512-539, lot 27, ~Rs 1,100 cr (fresh Rs 925 cr + OFS Rs 175 cr) from the company's announcement as reported by BusinessToday/Kotak Neo/Groww; anchor 17-Dec",
+      "status": "Upcoming",
+      "slug": "anjali-labtech-ltd",
+      "report": "published",
+      "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html",
+      "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797332001156.PDF",
+      "rhp_filed_on": "2026-12-15",
+      "sebi_filings": [
+        {
+          "date": "2026-12-15",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html"
+        },
+        {
+          "date": "2026-12-15",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html"
+        }
+      ]
+    },
+    {
+      "company": "Apar Advertisers Limited",
+      "platform": "SME",
+      "exchange": "BSE SME",
+      "open_date": "2026-12-18",
+      "close_date": "2026-12-22",
+      "listing_date": "2026-12-28",
+      "price_band": "Rs 71-75",
+      "source": "Band Rs 71-75, ~Rs 18.74 cr fresh issue, lot reported as 1,600 as reported by ipoji/Alice Blue/Bajaj Broking; RHP not reachable (bsesme.com unreachable from this environment)",
+      "status": "Upcoming",
+      "slug": "apar-advertisers-ltd",
+      "report": "to_do"
     }
   ]
 }
