@@ -1,0 +1,475 @@
+{
+ "_source": "Harit Industries Limited, Red Herring Prospectus dated 11-Dec-2026 (NSE Emerge), Restated Consolidated Financial Information (company plus wholly owned subsidiaries Krishna Fancyfab Pvt Ltd and Sangeeta Texdyes Pvt Ltd) for FY24-FY26 and the five months to 31-Aug-2026, audited by Maheshwari & Co. (FRN 105834W), read from the RHP file at nsearchives.nseindia.com/content/ipo/RHP_HARITIND.zip. Page numbers are the RHP's printed pages (F- for the financial statements). Price band Rs 114-120 appears in the RHP's shareholding table (p. 26) and Basis for Issue Price (p. 142) and was reported by Chittorgarh/IPO Guru/IndiaIPO; bid lot 1,200 shares (minimum bid 2,400) is from the RHP's definitions.",
+ "screening": {
+  "basis": {
+   "name": "Harit Industries Limited",
+   "platform": "SME",
+   "stage": "RHP",
+   "doc_date": "2026-12-11",
+   "aud_to": "2026-08-31",
+   "band": "Yes",
+   "brlm": "Indorient Financial Services Limited",
+   "outside": "None material: band and lot are in the RHP; dates from aggregator reports",
+   "bid_cat": "NII / Individual",
+   "exit": "2-3 year hold (assumed)"
+  },
+  "items": {
+   "rev": [
+    118.2569,
+    128.8424,
+    140.1058,
+    65.6277
+   ],
+   "oth": [
+    0.8314,
+    1.2371,
+    0.6909,
+    0.1621
+   ],
+   "pbt": [
+    8.9846,
+    14.9022,
+    17.1456,
+    8.1424
+   ],
+   "ctax": [
+    1.5458,
+    2.6556,
+    3.0778,
+    1.5042
+   ],
+   "dtax": [
+    0.0918,
+    0.0723,
+    -0.0323,
+    -0.0684
+   ],
+   "pat": [
+    7.347,
+    12.1743,
+    14.1001,
+    6.7066
+   ],
+   "cfo": [
+    8.2733,
+    16.5277,
+    9.4625,
+    -1.1669
+   ],
+   "rpt_s": [
+    5.6071,
+    5.9251,
+    4.3837,
+    1.3035
+   ],
+   "rpt_p": [
+    0.8745,
+    0.0725,
+    0.1032,
+    0.0
+   ],
+   "nw": [
+    27.0026,
+    39.1769,
+    63.677,
+    70.3836
+   ],
+   "recv": [
+    21.4903,
+    24.4739,
+    32.3376,
+    33.7582
+   ],
+   "inv": [
+    26.3237,
+    28.7662,
+    32.2042,
+    37.1022
+   ],
+   "pay": [
+    4.3536,
+    4.2225,
+    9.6743,
+    5.5716
+   ],
+   "cl": [
+    56.4003,
+    51.8776,
+    56.0945,
+    58.4848
+   ],
+   "gw": [
+    11.4073,
+    11.4073,
+    11.4672,
+    11.4592
+   ],
+   "reval": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cites": {
+   "rev": "Restated summary P&L p. 93; revenue split p. 222 (job work 49.9%, branded 19.4%, white label 18.8%, private label 6.7% in FY26)",
+   "oth": "p. 93; mainly interest income Rs 0.58 cr in FY26 (cash flow p. 94)",
+   "pbt": "p. 93 (after extraordinary items of Rs 0.08 cr in FY26, Rs 0.11 cr in FY25)",
+   "ctax": "p. 93 (FY24 includes Rs 0.003 cr of earlier-year tax)",
+   "dtax": "p. 93",
+   "pat": "p. 93",
+   "cfo": "Restated summary cash flow p. 94",
+   "rpt_s": "Note 40, pp. F-55: sales and job work to Jai Bhavani Furnishing, Pratik Panels, Harit Fabtex (India) and Daphne Multitrading (promoter-family and group entities)",
+   "rpt_p": "Note 40, p. F-55: purchases and job work from Daphne Multitrading, Shyamjyot Fabtex and Harit Fabtex",
+   "nw": "Restated summary balance sheet p. 92; KPI table p. 145",
+   "recv": "p. 92",
+   "inv": "p. 92",
+   "pay": "p. 92 (MSME + others)",
+   "cl": "p. 92 (short-term borrowings, trade payables, other current liabilities, short-term provisions)",
+   "gw": "p. 92: goodwill on consolidation Rs 11.41 cr from the acquisitions of Sangeeta Texdyes (Oct-2022, under CIRP) and Krishna Fancyfab (Feb-2023), plus small software intangibles"
+  },
+  "single": {
+   "top1c": null,
+   "top10c": 0.3049,
+   "top1s": null,
+   "geo": null,
+   "fresh_net": 58.8,
+   "waca": 3.22,
+   "offer": 120.0
+  },
+  "checks": {
+   "1": {
+    "status": "PASS",
+    "page": "pp. 39, 141-142, 152",
+    "finding": "Share count reconciles: 10,00,000 shares after the 2023-24 split and consolidation; a 13:1 bonus (resolution 11-Dec-2025) gives 1,40,00,000; 8,32,000 shares allotted by preferential issue at Rs 125 on 29-Jan-2026 (Rs 10.40 cr) give the pre-issue 1,48,32,000. FY26 EPS Rs 9.97 = PAT Rs 1,410.01 lakh / 141.4 lakh weighted shares; on year-end shares it is Rs 9.51. Fresh issue Rs 69.9984 cr / Rs 120 = 58,33,200 shares; post-issue 2,06,65,200."
+   },
+   "2": {
+    "status": "WATCH",
+    "page": "pp. 92, 94",
+    "finding": "CFO Rs 34.26 cr against PAT Rs 33.62 cr over FY24-26 (102%), but negative (-Rs 1.17 cr) in the five months to Aug-26 as inventory rose Rs 4.90 cr and payables fell Rs 4.10 cr. Operating working capital is Rs 68.34 cr, 48.8% of FY26 revenue (receivables 84 days, inventory 84 days, Rs 9.92 cr of GST and other balances with government)."
+   },
+   "3": {
+    "status": "WATCH",
+    "page": "p. 93",
+    "finding": "FY26 tax Rs 3.05 cr on PBT Rs 17.15 cr, an effective 17.8% (17.6% in the five months); the RHP's tax-benefit statement lists additional depreciation among available deductions. The model uses the house 25.17% rate."
+   },
+   "4": {
+    "status": "WATCH",
+    "page": "pp. F-54 to F-56",
+    "finding": "The promoters' family businesses Harit Fabtex (India) and Jai Bhavani Furnishing (from which Pankaj Mishra exited in 2020-22) remain related parties: sales to them and other group entities Rs 5.61 / 5.93 / 4.38 cr (FY24-26). Group companies lent heavily in the past: loans taken of Rs 22.75 cr (FY24) and Rs 26.98 cr (FY25) from Harit Concepts, Jai Bhavani, Daphne Multitrading, Harit Fabtex and Pratik Panels, largely repaid. Rent paid to group entities and NM Homes; director pay Rs 1.22 cr in FY26 (8.6% of PAT)."
+   },
+   "5": {
+    "status": "WATCH",
+    "page": "pp. 126, 136",
+    "finding": "Objects: Rs 48.78 cr repayment of borrowings (61% of Rs 79.71 cr debt at Mar-26) and GCP capped at the lower of 15% of gross proceeds or Rs 10 cr. Issue expenses print [\u25cf]; with a fixed Rs 70.00 cr issue, objects plus the GCP cap leave at least Rs 11.22 cr (16% of the issue) for expenses, or else more goes to debt. No capex object. Issue size is amount-fixed, so there is no objects-per-share floor."
+   },
+   "7": {
+    "status": "WATCH",
+    "page": "p. 92",
+    "finding": "Goodwill on consolidation Rs 11.41 cr, 17.9% of FY26 net worth, from the two subsidiary acquisitions (one bought out of insolvency). Not amortised in the restated statements; an impairment would cut book value."
+   },
+   "8": {
+    "status": "PASS",
+    "page": "p. 45",
+    "finding": "Top five customers 18.67% and top ten 30.49% of FY26 revenue (19.37% / 30.15% in the five months). All sales domestic (note 21, p. F-40)."
+   },
+   "9": {
+    "status": "PASS",
+    "page": "p. 29",
+    "finding": "Contingent liabilities Rs 0.11 cr at Aug-26 (MPCB bank guarantee Rs 0.08 cr, unrecognised past service cost Rs 0.03 cr); an income-tax reassessment for AY 2019-20 at subsidiary Krishna Fancyfab with no demand raised. Litigation total small (criminal and regulatory cases of Rs 0.17 cr against the company, p. 28)."
+   },
+   "10": {
+    "status": "N.A.",
+    "page": "",
+    "finding": "No investor presentation reviewed."
+   },
+   "R1": {
+    "status": "PASS",
+    "page": "p. 323",
+    "finding": "Restated consolidated statements examined by Maheshwari & Co. (FRN 105834W), the statutory auditor; KPIs certified by the same firm (p. 145)."
+   },
+   "R5": {
+    "status": "PASS",
+    "page": "cover, p. 378",
+    "finding": "NSE in-principle approval dated 10-Jun-2026; market maker Allwin Securities (Rs 3.51 cr reservation). Net issue allocation: individuals at least 74%, NII at least 25%, QIB at most 1%."
+   },
+   "R6": {
+    "status": "WATCH",
+    "page": "p. 378",
+    "finding": "Indorient Financial Services lists 11 SME issues since Mar-2024. Its three latest (Om Galaxy, Liqvd Digital, Green Asia Impex; Sep-Oct 2026) were 3.3%, 45.6% and 18.0% below issue price at 30 days; earlier issues were mixed (Chatha Foods +73%, ATC Energies -11% at 30 days)."
+   }
+  },
+  "gaps": [
+   {
+    "item": "Issue expenses and GCP amount (RHP prints [\u25cf]); implied at least 16% of the issue given the objects and the Rs 10 cr GCP cap",
+    "severity": "Medium",
+    "source": "Prospectus"
+   },
+   {
+    "item": "Bid/issue and listing dates taken from aggregator reports (Chittorgarh/IPO Guru); the RHP prints the dates on the cover but the notice was not read",
+    "severity": "Low",
+    "source": "NSE Emerge notice"
+   },
+   {
+    "item": "Five-month FY26 comparatives not given, so the growth in the stub cannot be measured against the same months",
+    "severity": "Low",
+    "source": "Company"
+   },
+   {
+    "item": "Completion cost and timing of the Saravali MIDC processing unit (CWIP Rs 24.95 cr at Aug-26)",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Terms of past group-company loans and of sales to Jai Bhavani Furnishing and Harit Fabtex",
+    "severity": "Medium",
+    "source": "Company / auditor"
+   }
+  ]
+ },
+ "anchor": {
+  "inputs": {
+   "name": "Harit Industries Limited",
+   "board": "SME",
+   "offer": 120,
+   "anchor_px": 120,
+   "issue": 69.9984,
+   "emp": 0,
+   "shr": 0,
+   "qib_pct": 0.01,
+   "nii_pct": 0.25,
+   "rii_pct": 0.74,
+   "anc_pct": 0.6,
+   "mf_anc": 0.3333,
+   "ins_anc": 0.0667,
+   "bid_date": "2026-12-17",
+   "allot_date": "2026-12-22",
+   "list_date": "2026-12-24"
+  },
+  "total_shares_lakh": 206.652,
+  "overhang": [
+   [
+    "Promoters' minimum contribution (20% of post-issue capital)",
+    41.3304,
+    1095,
+    "Capital Structure pp. 110-125"
+   ],
+   [
+    "Promoters' excess holding, first half",
+    49.4744,
+    365,
+    "Capital Structure pp. 110-125"
+   ],
+   [
+    "Promoters' excess holding, second half",
+    49.4745,
+    730,
+    "Capital Structure pp. 110-125"
+   ],
+   [
+    "Pre-issue non-promoter shareholders (Rs 125 preferential allottees)",
+    8.0407,
+    365,
+    "pp. 26, 152"
+   ]
+  ]
+ },
+ "valuation": {
+  "inputs": {
+   "name": "Harit Industries Limited",
+   "basis": "Consolidated",
+   "pre_sh": 1.4832,
+   "esop": 0,
+   "fresh": 69.9984,
+   "fresh_sh_fixed": 0,
+   "ofs_sh": 0,
+   "floor": 114,
+   "cap": 120,
+   "obj_net": 48.78,
+   "exp_pct": 0.16,
+   "gcp_pct": 0.1429,
+   "ipo_capex": 0,
+   "rev0": 140.1058,
+   "rev_prev": 128.8424,
+   "ebitda0": 24.5692,
+   "da0": 3.1962,
+   "pat0": 14.1001,
+   "nw0": 63.677,
+   "nd0": 79.2768,
+   "nwc0": 68.3434,
+   "nwc_prev": 56.7786,
+   "capex0": 6.0,
+   "kd": 0.09,
+   "w_pb": 0,
+   "w_eve": 0
+  },
+  "drivers": {
+   "g1": [
+    0.05,
+    0.1,
+    0.14
+   ],
+   "g2": [
+    0.05,
+    0.1,
+    0.13
+   ],
+   "g3": [
+    0.05,
+    0.09,
+    0.12
+   ],
+   "g4": [
+    0.05,
+    0.08,
+    0.1
+   ],
+   "g5": [
+    0.05,
+    0.07,
+    0.09
+   ],
+   "m": [
+    0.15,
+    0.17,
+    0.18
+   ],
+   "nwc": [
+    0.5,
+    0.45,
+    0.4
+   ],
+   "roic": [
+    0.15,
+    0.15,
+    0.17
+   ]
+  },
+  "rationale": {
+   "g1": "Revenue from operations Rs 118.26 / 128.84 / 140.11 cr (+8.9%, +8.7%; p. 93); five months to Aug-26 Rs 65.63 cr, 12% ahead of the FY26 monthly run-rate (Q2 is the design-launch season, so not annualised). Dyeing runs at 96-99% of capacity and weaving at 67% (p. 58); the Saravali MIDC processing unit in CWIP (Rs 24.95 cr, p. F-33) adds processing capacity. Neutral 10% then 10 / 9 / 8 / 7%; Bear 5% (below the FY24-26 trend); Bull 14% fading to 9%.",
+   "m": "EBITDA excluding other income (KPI table p. 145) 13.09% / 17.11% / 17.54% of revenue, 17.39% in the five months. Half of revenue is dyeing job work, where coal and chemicals drive cost. Neutral 17% (the FY25-26 level); Bear 15%; Bull 18%.",
+   "nwc": "Operating working capital (inventory, receivables, short-term loans and advances, other current assets less trade payables, other current liabilities and short-term provisions; p. 92) Rs 53.48 / 56.78 / 68.34 cr, 45.2% / 44.1% / 48.8% of revenue. Other current assets include Rs 9.92 cr of balances with government authorities (input tax credit) and Rs 3.10 cr of supplier advances (note 20, p. F-40). Neutral 45% (the FY24-25 level); Bear 50%; Bull 40%.",
+   "roic": "ROCE 17.18% / 23.98% / 16.73% pre-tax (p. 145), about 12.5% after tax in FY26 on capital that includes Rs 11.41 cr of goodwill. The model WACC is about 15% (small listed company, cost of debt 9%); terminal ROIC is set at 15%, about WACC, in Bear and Neutral, so terminal growth neither adds nor destroys value; Bull 17% (FY25-26 pre-tax ROCE after tax at the low statutory rate).",
+   "capex": "Capex Rs 9.93 / 1.70 / 37.71 cr (p. 94) against D&A Rs 2.35 / 2.85 / 3.20 cr. FY26 is inflated by the purchase of the Saravali processing unit (CWIP Rs 23.05 cr at Mar-26). capex0 set at Rs 6.0 cr (about 4.3% of revenue, 1.9x D&A) for completing that unit and adding looms as weaving is partly outsourced at peak; the remaining CWIP completion cost is not disclosed.",
+   "nd0": "Borrowings Rs 37.35 cr long-term + Rs 42.36 cr short-term = Rs 79.71 cr at Mar-26 (debt/equity 1.25x, p. 145) less cash Rs 0.43 cr = Rs 79.28 cr. The issue repays Rs 48.78 cr.",
+   "kd": "FY26 finance cost Rs 5.03 cr (interest Rs 4.83 cr) on average borrowings of about Rs 68.6 cr is 7.3%; FY25 9.1%. Taken at 9.0% given the new term loans and the capitalised borrowing cost in the stub.",
+   "fresh": "Fresh issue fixed at Rs 6,999.84 lakh (58,33,200 shares at Rs 120; 61,40,210 at Rs 114); no offer for sale. Expenses taken at 16%, the minimum consistent with Rs 48.78 cr of objects and the Rs 10 cr GCP cap (p. 126).",
+   "relative": "Relative value uses peer P/E only. RHP peers (pp. 143-144), FY26, prices of 1-Dec-2026: Orbit Exports (CMP Rs 259.49, EPS Rs 12.29, P/E 21.11x, NAV Rs 115.97), Himatsingka Seide (Rs 66.35, EPS Rs 4.93, 13.46x, NAV Rs 170.25) and Shree Karni Fabcom (Rs 521.75, EPS Rs 21.08, 24.75x, NAV Rs 160.92). All three used; peers entered per share (shares = 1)."
+  },
+  "peers": [
+   [
+    "Orbit Exports Ltd (per share)",
+    "Y",
+    "Fabrics / home furnishing - RHP peer",
+    "Consolidated",
+    259.49,
+    1,
+    null,
+    null,
+    null,
+    12.29,
+    115.97,
+    null
+   ],
+   [
+    "Himatsingka Seide Ltd (per share)",
+    "Y",
+    "Home textiles - RHP peer, much larger and leveraged",
+    "Consolidated",
+    66.35,
+    1,
+    null,
+    null,
+    null,
+    4.93,
+    170.25,
+    null
+   ],
+   [
+    "Shree Karni Fabcom Ltd (per share)",
+    "Y",
+    "Fabric manufacturing and processing - RHP peer",
+    "Standalone",
+    521.75,
+    1,
+    null,
+    null,
+    null,
+    21.08,
+    160.92,
+    null
+   ]
+  ]
+ },
+ "kpi": {
+  "ebitda": [
+   15.475,
+   22.0502,
+   24.5692
+  ],
+  "_cite": "EBITDA (PAT + tax + interest expense + D&A + extraordinary items, less other income) Rs 15.48 / 22.05 / 24.57 cr; margins 13.09% / 17.11% / 17.54% (KPI table p. 145); five months Rs 11.41 cr (17.39%)."
+ },
+ "earnings_quality": {
+  "_note": "Pre-tax Rs crore by year [FY24, FY25, FY26].",
+  "adjustments": [
+   {
+    "item": "Liabilities written back under the Sangeeta Texdyes resolution plan",
+    "short": "resolution-plan write-back",
+    "pre_tax": [
+     -0.3819,
+     0,
+     0
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "p. 94",
+    "reason": "Rs 0.38 cr written back in FY24 after the insolvency acquisition; one-off."
+   },
+   {
+    "item": "Profit on sale of fixed assets",
+    "short": "asset-sale gains",
+    "pre_tax": [
+     -0.0401,
+     -0.1233,
+     -0.0557
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "p. 94",
+    "reason": "Rs 0.04 / 0.12 / 0.06 cr; not recurring."
+   },
+   {
+    "item": "Extraordinary items charged",
+    "short": "extraordinary items",
+    "pre_tax": [
+     0,
+     0.1078,
+     0.0837
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "p. 93",
+    "reason": "Charges of Rs 0.11 cr (FY25) and Rs 0.08 cr (FY26) shown below operating profit as extraordinary; added back as non-recurring."
+   },
+   {
+    "item": "Interest income from group companies",
+    "short": "group interest income",
+    "pre_tax": [
+     0,
+     -0.2992,
+     -0.1841
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "p. F-55",
+    "reason": "Interest from Harit Concepts, Harit Fabtex and Daphne Multitrading of Rs 0.30 / 0.18 cr; shown for information because the loans are running down."
+   }
+  ],
+  "checked": [
+   "Effective tax 17.8% in FY26 (p. 93), below the 25.17% house rate; not adjusted, the model uses 25.17%",
+   "Borrowing cost of Rs 0.82 cr capitalised in the five months to Aug-26 on the Saravali unit (p. F-33); none flagged in FY24-26 PAT",
+   "Goodwill Rs 11.41 cr not amortised (p. 92); no impairment charged",
+   "Director remuneration Rs 1.22 cr in FY26 for the two promoter directors (p. F-56), 8.6% of PAT; not adjusted"
+  ]
+ }
+}

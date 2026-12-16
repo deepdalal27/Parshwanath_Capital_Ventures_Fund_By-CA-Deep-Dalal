@@ -1,0 +1,133 @@
+{
+  "slug": "harit-industries-ltd",
+  "company": "Harit Industries Limited",
+  "platform": "SME",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-12-11",
+  "doc_url": "https://nsearchives.nseindia.com/content/ipo/RHP_HARITIND.zip",
+  "sector": "Home textiles: curtain and upholstery fabric, readymade curtains and fabric dyeing job work (Bhiwandi, Thane)",
+  "brlm": "Indorient Financial Services Limited",
+  "issue_size_cr": 70.0,
+  "price_band": "Rs 114-120",
+  "open_date": "2026-12-17",
+  "close_date": "2026-12-21",
+  "allotment_date": "2026-12-22",
+  "listing_date": "2026-12-24",
+  "lot_size": 1200,
+  "exchange": "NSE Emerge",
+  "depth": "Snapshot",
+  "status": "analysed",
+  "exit_route": "2-3 year hold (assumed)",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 14.1001,
+    "pat_basis": "consolidated",
+    "eps_basic": 9.97,
+    "eps_diluted": 9.97,
+    "industry_pe": {
+      "high": 24.75,
+      "low": 13.46,
+      "avg": 19.77
+    },
+    "source": "RHP pp. 141-142 (Basis for Issue Price); PAT p. 93",
+    "note": "EPS Rs 9.97 is on 141.4 lakh weighted shares (the Rs 125 preferential allotment of Jan-2026 counted for two months). On the 1.48 crore year-end shares FY26 EPS is Rs 9.51; on the 2.07 crore post-issue shares (at Rs 120) it is Rs 6.82, a P/E of 17.6x at Rs 120. The RHP itself prints P/E 11.43x at Rs 114 and 12.04x at Rs 120. Industry P/E is the average of Orbit Exports (21.11x), Himatsingka Seide (13.46x) and Shree Karni Fabcom (24.75x).",
+    "pe_floor_basic": 11.43,
+    "pe_cap_basic": 12.04,
+    "pe_floor_diluted": 11.43,
+    "pe_cap_diluted": 12.04,
+    "floor": 114.0,
+    "cap": 120.0
+  },
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "QIB portion capped at 1% of the net issue (RHP definitions, p. 9); no meaningful anchor book"
+  },
+  "analysed_on": "2026-12-16",
+  "doc_date": "2026-12-11",
+  "registrar": "Bigshare Services Private Limited",
+  "call": "Neutral",
+  "business_stage": "Growing, capital-hungry (integrated curtain-fabric maker and dyeing job-worker, revenue +9% a year FY24-26, dyeing near full capacity, working capital about 45-49% of revenue)",
+  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the Rs 120 upper band: the Neutral value of Rs 98 is 18.5% below the price, inside the -10% to -30% band, so the call is Neutral. The Bull value (Rs 105) is also below the price. At the Rs 114 floor the Neutral value is 14.2% below, still Neutral. The call would read Subscribe at about Rs 104 or below and Avoid above about Rs 148. The blend hides a wide gap: the DCF gives Rs 52 because working capital absorbs most of the cash the business earns, while the RHP's peers at 21.1x give Rs 144.",
+  "reference_note": "Upper band Rs 120 (fresh issue fixed at Rs 69.9984 cr = 58,33,200 shares; no OFS). At Rs 120: market cap Rs 248.0 cr post-issue; P/E 17.6x on FY26 PAT on post-issue shares (12.04x on the company's EPS of Rs 9.97 on weighted pre-issue shares); P/B 1.8x on the RHP's post-issue NAV of Rs 67.93; EV/EBITDA about 10.9x. RHP peers Orbit Exports 21.1x, Himatsingka Seide 13.5x, Shree Karni Fabcom 24.8x. Pre-IPO investors paid Rs 125 a share in Jan-2026, above the band.",
+  "headline": "A Bhiwandi curtain-fabric maker and fabric dyer (FY26 revenue Rs 140 cr, EBITDA margin 17.5%, PAT Rs 14.1 cr) priced at 17.6x FY26 earnings after the issue, below its listed peers; our fair value is Rs 98 (Neutral) because about 45% of every rupee of revenue is tied up in working capital, so profit has turned into little free cash.",
+  "red_flags": [
+    "Operating working capital Rs 68.34 cr, 48.8% of FY26 revenue; CFO negative (-Rs 1.17 cr) in the five months to Aug-26",
+    "Debt Rs 79.71 cr at Mar-26 (1.25x equity); the issue repays Rs 48.78 cr of it",
+    "Goodwill Rs 11.41 cr (18% of net worth) from two acquisitions, one bought out of insolvency",
+    "Promoter-family businesses (Jai Bhavani Furnishing, Harit Fabtex) are related-party customers and past lenders; group loans of Rs 22.8-27.0 cr a year in FY24-25",
+    "Issue expenses not stated in the RHP; objects plus the Rs 10 cr GCP cap imply at least 16% of the issue for expenses; BRLM's three latest issues were 3-46% below issue price at 30 days"
+  ],
+  "swot": {
+    "strengths": [
+      "Integrated from weaving to finishing; own brands The Home and NM Homes (19% of revenue)",
+      "EBITDA margin up from 13.1% to 17.5% in two years",
+      "Wide customer base: top ten customers 30% of revenue, 1,303 clients in FY26",
+      "CFO 102% of PAT over FY24-26"
+    ],
+    "weaknesses": [
+      "Working capital 45-49% of revenue",
+      "Debt 1.25x equity before the issue",
+      "Half of revenue is dyeing job work for others",
+      "Rs 11.41 cr of acquisition goodwill"
+    ],
+    "opportunities": [
+      "New Saravali MIDC processing unit adds dyeing capacity (units now at 96-99%)",
+      "Debt repayment from the issue cuts interest cost (Rs 5.03 cr in FY26)",
+      "Organised home-furnishing retail growth in smaller cities"
+    ],
+    "threats": [
+      "Coal, dye and yarn price swings",
+      "Pollution-control and effluent rules for dye houses",
+      "Cheaper imports and large integrated players"
+    ]
+  },
+  "focus_top": [
+    "Cash flow vs profit",
+    "Current vs deferred tax",
+    "Related-party capex & subsidiaries"
+  ],
+  "files": {
+    "screening": "HARIT_INDUSTRIES_LTD_01_Screening.xlsx",
+    "anchor": "HARIT_INDUSTRIES_LTD_02_Anchor_QIB.xlsx",
+    "valuation": "HARIT_INDUSTRIES_LTD_03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "HARIT_INDUSTRIES_LTD_Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 36.5936,
+      "relative": 144.0626,
+      "blended": 90.3281,
+      "upside_floor": -0.2076,
+      "upside_cap": -0.2473
+    },
+    "neutral": {
+      "dcf": 51.6513,
+      "relative": 144.0626,
+      "blended": 97.857,
+      "upside_floor": -0.1416,
+      "upside_cap": -0.1845
+    },
+    "flags": [
+      "AMBER: DCF and relative diverge by -64.1% - the divergence is the finding; name its cause"
+    ],
+    "reverse_dcf": "The price asks the business to deliver 165.2 times its current free cash flow, in perpetuity.",
+    "objects_floor": null,
+    "bull": {
+      "dcf": 66.8162,
+      "relative": 144.0626,
+      "blended": 105.4394,
+      "upside_floor": -0.0751,
+      "upside_cap": -0.1213
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 6,
+    "pass": 5,
+    "open": 5
+  }
+}
