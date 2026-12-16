@@ -1,0 +1,480 @@
+{
+ "_source": "RHP dated 14-Dec-2026 (filed with SEBI 15-Dec-2026). Restated consolidated financial information FY24, FY25, FY26 and Q1 FY27 (three months to 30-Jun-2026, not annualised); Rs million converted to Rs crore; printed page numbers cited. PAT is profit attributable to owners of the parent (non-controlling interest Rs 0.00 / -0.04 / -0.13 cr FY24-26). Price band Rs 512-539 and lot 27 from the company's announcement as reported (BusinessToday, Kotak Neo, Groww, 15-Dec-2026); the RHP prints [\u25cf]. Fresh issue of Rs 925.00 cr and an OFS of Rs 175.00 cr by three promoter-group members (share counts [\u25cf] in the RHP; at the cap the fresh issue is about 1.716 crore shares and the OFS about 32.47 lakh shares).",
+ "screening": {
+  "basis": {
+   "name": "Anjali LabTech Limited",
+   "platform": "Mainboard",
+   "stage": "RHP",
+   "doc_date": "2026-12-14",
+   "aud_to": "2026-06-30",
+   "band": "No",
+   "brlm": "IIFL Capital Services, Axis Capital",
+   "outside": "Price band Rs 512-539 and lot 27 from the company's announcement as reported (BusinessToday, Kotak Neo, Groww); RHP prints [\u25cf]",
+   "bid_cat": "Anchor",
+   "exit": "2-3 year hold (assumed)"
+  },
+  "items": {
+   "rev": [
+    223.19,
+    472.5,
+    615.51,
+    239.06
+   ],
+   "oth": [
+    4.67,
+    5.98,
+    8.88,
+    6.56
+   ],
+   "pbt": [
+    110.69,
+    175.06,
+    241.29,
+    96.83
+   ],
+   "ctax": [
+    19.39,
+    28.57,
+    34.98,
+    19.38
+   ],
+   "dtax": [
+    1.24,
+    -0.3,
+    5.39,
+    -0.14
+   ],
+   "pat": [
+    90.06,
+    146.82,
+    201.05,
+    77.61
+   ],
+   "cfo": [
+    108.15,
+    49.62,
+    306.95,
+    59.8
+   ],
+   "rpt_s": [
+    0.0,
+    0.0,
+    0.01,
+    0.0
+   ],
+   "rpt_p": [
+    1.9,
+    1.8,
+    1.44,
+    0.57
+   ],
+   "nw": [
+    172.33,
+    318.56,
+    518.96,
+    596.5
+   ],
+   "recv": [
+    29.17,
+    103.83,
+    162.76,
+    156.41
+   ],
+   "inv": [
+    68.93,
+    104.28,
+    128.81,
+    138.88
+   ],
+   "pay": [
+    54.86,
+    75.15,
+    69.97,
+    87.69
+   ],
+   "cl": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "gw": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reval": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cites": {
+   "rev": "pp. 92, 242 (FY26: MPCVD machines Rs 196.0 cr, polished LGDs incl. wafers Rs 244.9 cr, LGD jewellery Rs 111.0 cr, colour-enhancement services Rs 34.1 cr, machine parts and scrap Rs 29.5 cr)",
+   "oth": "pp. 92-93 (FY26: interest Rs 2.09 cr, unrealised FX gain Rs 2.31 cr, government-grant amortisation Rs 2.48 cr)",
+   "pbt": "p. 92 (FY24 and FY25 include share of profit of the associate Anjali Fiber India LLP Rs 0.36 / 1.33 cr)",
+   "ctax": "p. 92 (current tax incl. prior-year adjustment Rs 0.32 cr FY26, Rs 2.69 cr Q1 FY27); manufacturing income taxed at 17.16% (s.115BAB), other income at 25.17%, p. 376",
+   "dtax": "p. 92",
+   "pat": "p. 92 (attributable to owners of the parent; total PAT Rs 90.06 / 146.79 / 200.92 cr and Rs 77.58 cr in Q1 FY27)",
+   "cfo": "p. 93 (FY26 includes a Rs 166.2 cr rise in other current liabilities, mainly customer advances; Rs 46.5 cr reversed in Q1 FY27)",
+   "rpt_s": "p. 97 (FY26: sale of product to a KMP Rs 0.01 cr)",
+   "rpt_p": "pp. 97-98 (rent to promoters, relatives and a common-control company; job work from Cord Robotics India LLP Rs 1.20 / 0.90 cr FY24-25; capital goods from Jeet Technovision Rs 0.63 cr FY24); remuneration shown separately",
+   "nw": "p. 91 (equity attributable to owners); the RHP's NAV is Rs 34.60 a share at Mar-26 (p. 152)",
+   "recv": "p. 91",
+   "inv": "p. 91",
+   "pay": "p. 91 (MSE + others)",
+   "cl": "p. 96 and Note 50, p. 395: no contingent liabilities at any reporting date",
+   "gw": "p. 91 (no goodwill; other intangibles Rs 0.30 cr at Mar-26)",
+   "reval": "p. 91 (investment property carried at cost Rs 92.91 cr; fair value Rs 215.86 cr not booked, p. 362)"
+  },
+  "single": {
+   "top1c": 0.319,
+   "top10c": 0.5937,
+   "geo": 0.6589,
+   "fresh_net": 878.75,
+   "waca": 0,
+   "offer": 539
+  },
+  "gaps": [
+   {
+    "item": "Terms with Kira Diam Tech / Vgrown Diam LLP (pricing, any exclusivity, order pipeline) behind the machine segment's profit",
+    "severity": "High",
+    "source": "Company"
+   },
+   {
+    "item": "Offer expenses and net proceeds (RHP prints [\u25cf]); 5% assumed",
+    "severity": "Medium",
+    "source": "Prospectus"
+   },
+   {
+    "item": "Anchor book (bids 17-Dec-2026)",
+    "severity": "Medium",
+    "source": "NSE / BSE anchor allocation"
+   },
+   {
+    "item": "Q1 FY26 comparatives for Q1 FY27",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Utilisation plan for the 608 installed captive machines not in production at Sep-2026",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Whether Muegge GmbH appeals the Dubai dismissal",
+    "severity": "Low",
+    "source": "Company / court records"
+   },
+   {
+    "item": "Current Goldiam price (RHP uses 9-Dec-2026 close)",
+    "severity": "Low",
+    "source": "NSE"
+   }
+  ],
+  "checks": {
+   "1": {
+    "status": "PASS",
+    "page": "pp. 92, 111-119, 151-152",
+    "finding": "Face value split from Rs 10 to Rs 5 and a 7,499:1 bonus (14,99,80,000 shares) on 29-Mar-2025; EPS restated for both in every year. FY26 owners' PAT Rs 201.05 cr / EPS Rs 13.40 = 15.0 crore shares = the 15,00,00,000 shares outstanding. No shares issued below the offer price in the last year (p. 113); weighted average cost of shares transacted in the last three years Rs 0.23 (p. 120). Promoters and promoter group hold 99.53%; three individuals hold the other 7.05 lakh shares."
+   },
+   "2": {
+    "status": "PASS",
+    "page": "p. 93",
+    "finding": "CFO Rs 108.2 / 49.6 / 307.0 cr FY24-26 against owners' PAT Rs 90.1 / 146.8 / 201.1 cr: cumulative CFO Rs 464.7 cr = 106% of PAT. The pattern is lumpy: FY25 CFO was 34% of PAT as receivables rose Rs 75.2 cr and inventory Rs 35.3 cr; FY26 was 153% because customer advances (contract liabilities) rose from Rs 4.8 cr to Rs 155.7 cr (p. 373). Q1 FY27 CFO Rs 59.8 cr (77% of PAT) after Rs 46.5 cr of those advances unwound. Free cash flow after capex: Rs 15.8 / -90.9 / 92.1 cr FY24-26 (FY24 after Rs 92.9 cr spent on investment land) and -39.8 cr in Q1 FY27."
+   },
+   "3": {
+    "status": "PASS",
+    "page": "pp. 92, 376",
+    "finding": "Effective tax 18.6% / 16.1% / 16.7% of PBT FY24-26 (19.9% in Q1 FY27 with a Rs 2.69 cr prior-year charge). Manufacturing income is taxed at 17.16% under the new-manufacturing-company regime (s.115BAB) and other income at 25.17% (p. 376). Cash tax paid Rs 9.4 / 28.9 / 46.5 cr."
+   },
+   "4": {
+    "status": "PASS",
+    "page": "pp. 97-99, 133, 281",
+    "finding": "Related-party dealings are small against revenue: rent to promoters, relatives and a common-control company Rs 1.4 cr in FY26; job work from Cord Robotics India LLP (promoter-group partner) Rs 1.20 / 0.90 cr in FY24-25; no related-party sales. Promoter-family pay (Rajnikant, Sandipkumar and Gopal Radadiya plus salaries to two relatives) Rs 2.8 / 2.9 / 4.9 cr FY24-26 and Rs 1.8 cr in Q1 FY27. The Aasta facility land, where the 1,800 IPO-funded machines will go, is leased from promoter Sandipkumar Radadiya to June 2034 (p. 133); solar-project land at Bharan is leased from promoter Rajnikant Radadiya to 2052 (p. 281). Disclosed and at stated arm's-length terms; context, not a deduction."
+   },
+   "5": {
+    "status": "WATCH",
+    "page": "pp. 130-145",
+    "finding": "Fresh issue Rs 925 cr: components for 1,800 captive MPCVD machines at the Aasta facility Rs 514.97 cr (FY27-28), Anjali Corporate House at Kosmada Rs 74.27 cr (FY27-29) and debt repayment Rs 75.00 cr; named objects Rs 664.24 cr = 72% of gross. General corporate purposes up to 25% of gross. Not appraised; component orders not yet placed and quotations may expire (p. 42). The company had 912 captive machines installed at 30-Sep-2026, of which 304 were in production (p. 133), so the new machines add to capacity that is not yet fully used. The corporate office (8% of the fresh issue) is not revenue-generating. Monitoring agency to be appointed for the gross proceeds."
+   },
+   "6": {
+    "status": "PASS",
+    "page": "pp. 91, 362",
+    "finding": "No revaluation reserve. Investment property (freehold land at Bhimpore, Surat, bought in FY24 for Rs 92.91 cr) is carried at cost; the registered valuer's fair value of Rs 215.86 cr is disclosed but not booked. The land earns no rent and development needs a KHUDA NOC (p. 362)."
+   },
+   "7": {
+    "status": "PASS",
+    "page": "p. 91",
+    "finding": "No goodwill. Owners' equity Rs 519.0 cr at Mar-26 against borrowings Rs 137.8 cr, lease liabilities Rs 34.3 cr and cash and bank balances Rs 142.5 cr (fixed deposits Rs 135.8 cr)."
+   },
+   "8": {
+    "status": "WATCH",
+    "page": "pp. 23-25, 33, 385-387",
+    "finding": "Customer concentration is central to the case. Every MPCVD machine sold to a third party in FY24 and FY26 (and 80% in FY25, 100% in Q1 FY27) went to one customer group, Kira Diam Tech (formerly V-Grown Tech, part of Kiran Gems) and Vgrown Diam LLP: Rs 119.9 / 111.4 / 196.0 cr FY24-26 and Rs 92.8 cr in Q1 FY27, which is 53.7% / 23.6% / 31.8% / 38.8% of revenue. The machine segment earned 89% / 59% / 65% of segment profit FY24-26 and 81% in Q1 FY27 at a 71-79% segment margin (pp. 385-387). The RHP describes sales as spot orders or purchase orders, not long-term contracts (p. 24), and Kira Diam is also the largest LGD grower in the RHP's competitor table (Rs 1,600 cr revenue, p. 231). The customer is not a related party (p. 25). Top 10 customers 59-70% of revenue; the US is 60% of export revenue in FY26 and faces an additional 10% tariff from July 2026, with a further 17-25% proposed (p. 26)."
+   },
+   "9": {
+    "status": "PASS",
+    "page": "pp. 44-46, 395",
+    "finding": "No contingent liabilities at any reporting date (Note 50, p. 395). Litigation: six tax matters and one statutory notice against the company (Rs 0.02 cr), tax matters against directors (Rs 0.83 cr) and promoters (Rs 9.50 cr), and an income-tax search at Diyora & Bhanderi Corporation, a firm in which promoter Sandipkumar Radadiya was previously a partner (p. 46). A Rs 116.3 cr claim by Muegge GmbH (a German equipment maker) against Neuron International DMCC, a FY25 machine customer, and the company was dismissed by a Dubai court on 17-Nov-2026; an appeal remains possible (p. 46)."
+   },
+   "10": {
+    "status": "N.A.",
+    "page": "",
+    "finding": "No investor presentation reviewed."
+   },
+   "R1": {
+    "status": "PASS",
+    "page": "p. 103",
+    "finding": "Ashish Bhoola & Co. (Surat) ceased as auditor on 28-Feb-2025 'owing to the business expansion of the company'; M S K C & Associates LLP appointed to the casual vacancy on 24-Mar-2025 and re-appointed on 20-Sep-2025. No qualification is disclosed in the restated statements."
+   },
+   "R2": {
+    "status": "PASS",
+    "page": "pp. 44-46",
+    "finding": "No SEBI or stock-exchange action against the promoters in the last five years. Delays in depositing statutory dues by the company and its subsidiary Geer Jewellery during FY24-Q1 FY27 are disclosed (p. 46)."
+   },
+   "R3": {
+    "status": "PASS",
+    "page": "p. 131",
+    "finding": "Monitoring agency to be appointed for the gross proceeds of the fresh issue (ICDR requirement for issues above Rs 100 cr)."
+   },
+   "R4": {
+    "status": "PASS",
+    "page": "cover, p. 482",
+    "finding": "Issue under Regulation 6(1): up to 50% QIB, at least 15% NII and at least 35% retail; no employee reservation."
+   },
+   "R5": {
+    "status": "WATCH",
+    "page": "pp. 32, 155, 241",
+    "finding": "Polished LGD realisation fell from about Rs 14,205 a carat in FY25 to Rs 6,784 in FY26 (-52%) as the company sold more sub-one-carat stones and industry supply rose; segment revenue was flat despite volumes doubling, and the polished segment margin fell from 21.2% (FY25) to 15.5% (FY26) and 4.8% in Q1 FY27 (pp. 32, 385-387). In-house rough costs Rs 411-439 a carat against Rs 1,437-1,889 bought in (p. 241). The RHP's EBITDA excludes other income and is on revenue from operations, as used here; PBT and PAT margins are on total income (p. 155)."
+   },
+   "R6": {
+    "status": "PASS",
+    "page": "p. 467",
+    "finding": "IIFL Capital Services and Axis Capital, two of the most active mainboard BRLMs; the RHP's past-issue table is summarised in Appendix B."
+   }
+  }
+ },
+ "anchor": {
+  "inputs": {
+   "name": "Anjali LabTech Limited",
+   "board": "Mainboard",
+   "offer": 539,
+   "anchor_px": 539,
+   "issue": 1100.0,
+   "emp": 0,
+   "shr": 0,
+   "qib_pct": 0.5,
+   "nii_pct": 0.15,
+   "rii_pct": 0.35,
+   "anc_pct": 0.6,
+   "mf_anc": 0.3333,
+   "ins_anc": 0.0667,
+   "bid_date": "2026-12-17",
+   "allot_date": "2026-12-23",
+   "list_date": "2026-12-28"
+  },
+  "total_shares_lakh": 1671.6141,
+  "overhang": [
+   [
+    "Pre-IPO non-promoter shareholders (three individuals)",
+    7.05,
+    180,
+    "p. 119; six months"
+   ],
+   [
+    "Promoters' minimum contribution (20% of post-issue capital)",
+    334.3228,
+    1095,
+    "p. 121; three years"
+   ],
+   [
+    "Promoter and promoter-group shares above minimum contribution (after the OFS)",
+    1126.1596,
+    365,
+    "p. 121; one year"
+   ]
+  ]
+ },
+ "valuation": {
+  "inputs": {
+   "name": "Anjali LabTech Limited",
+   "basis": "Consolidated",
+   "pre_sh": 15.0,
+   "esop": 0,
+   "fresh": 925.0,
+   "fresh_sh_fixed": 0,
+   "ofs_sh": 0.324675,
+   "floor": 512,
+   "cap": 539,
+   "obj_net": 664.24,
+   "exp_pct": 0.05,
+   "gcp_pct": 0.232,
+   "ipo_capex": 0,
+   "rev0": 615.51,
+   "rev_prev": 472.5,
+   "ebitda0": 264.22,
+   "da0": 20.07,
+   "pat0": 201.05,
+   "nw0": 518.96,
+   "nd0": -63.46,
+   "nwc0": 65.91,
+   "nwc_prev": 128.14,
+   "capex0": 214.86,
+   "tax": 0.1716
+  },
+  "drivers": {
+   "g1": [
+    -0.15,
+    0.25,
+    0.45
+   ],
+   "g2": [
+    0.0,
+    0.18,
+    0.3
+   ],
+   "g3": [
+    0.05,
+    0.15,
+    0.22
+   ],
+   "g4": [
+    0.05,
+    0.12,
+    0.15
+   ],
+   "g5": [
+    0.05,
+    0.1,
+    0.12
+   ],
+   "m": [
+    0.35,
+    0.4375,
+    0.46
+   ],
+   "nwc": [
+    0.271,
+    0.136,
+    0.03
+   ],
+   "roic": [
+    0.18,
+    0.25,
+    0.35
+   ]
+  },
+  "rationale": {
+   "g1": "Revenue from operations Rs 223.2 / 472.5 / 615.5 cr FY24-26 (+111.7%, +30.3%; p. 155) and Rs 239.1 cr in Q1 FY27 (not annualised), of which Rs 92.8 cr was machines to one customer group (p. 33). Machines sold 994 / 1,152 / 1,446 and 720 in Q1 FY27; polished carats 0.72 / 1.73 / 3.61 lakh at a realisation that halved in FY26 (p. 32). Wazir (commissioned by the company): Indian rough LGD output 17-19 m carats in FY26, projected +21-24% a year to FY30; global LGD trade fell from US$5.6 bn (CY22) to US$3.3 bn (CY24) on oversupply (pp. 68, 133). Neutral 25% / 18% / 15% / 12% / 10% (jewellery, colour services and parts growing, polished flat-to-up on volume, machines at about the FY26 run-rate); Bear -15% then 0-5% (the machine customer pauses and LGD prices keep falling); Bull 45% / 30% / 22% / 15% / 12% (machine orders hold at the Q1 FY27 pace and the captive capacity fills).",
+   "m": "EBITDA (RHP definition: excludes other income and associate profit) Rs 109.9 / 184.6 / 264.2 cr = 49.2% / 39.1% / 42.9% of revenue FY24-26 and 42.6% in Q1 FY27 (p. 155). Segment margins FY26: machines 77.0%, polished 15.5%, jewellery 6.3%, colour services 64.5% (pp. 385-387). Neutral 43.75% (FY24-26 average, house rule); Bear 35% (machine share falls, polished at its Q1 FY27 margin); Bull 46%.",
+   "nwc": "Operating working capital = receivables + inventories - trade payables - customer advances: Rs 6.8 / 128.1 / 65.9 cr = 3.0% / 27.1% / 10.7% of revenue FY24-26 (pp. 91, 373); Rs 108.4 cr at Jun-26 as advances fell to Rs 99.2 cr. Neutral 13.6% (three-year average); Bear 27.1% (FY25, no advances); Bull 3.0% (FY24).",
+   "roic": "RoCE (issuer definition) 80.9% / 58.0% / 46.2% FY24-26 and 14.3% in Q1 FY27 not annualised (p. 155), falling as captive capacity is added. Terminal ROIC 25% Neutral, 18% Bear, 35% Bull. WACC 14.6% on house CAPM inputs; tax 17.16% (s.115BAB, p. 376).",
+   "capex": "D&A Rs 20.07 cr and PPE payments Rs 214.86 cr in FY26 (Rs 140.50 cr FY25; Rs 99.58 cr in Q1 FY27), p. 93; captive machine capex Rs 78.3 / 107.4 cr FY25-26 (p. 133); CWIP Rs 96.4 cr at Jun-26. Growth capex per rupee of extra revenue (k) is implied from FY26 at 1.36 and charged on every year's revenue growth; it already reflects the build-out of captive growing capacity. The issue's machine and corporate-house capex (Rs 589.24 cr) funds the same expansion, so it is not charged a second time (ipo_capex 0; charging both pushed the Neutral and Bull terminal value above 100% of EV). All net proceeds are credited in the equity bridge. Net debt input -Rs 63.46 cr = Mar-26 borrowings Rs 137.83 cr + lease liabilities Rs 34.32 cr + non-controlling interest -Rs 0.16 cr - cash Rs 6.72 cr - other bank balances Rs 135.81 cr - investment land at cost Rs 92.91 cr (a non-operating asset; fair value Rs 215.86 cr), pp. 91, 362."
+  },
+  "peers": [
+   [
+    "Goldiam International Ltd (per share)",
+    "Y",
+    "Indirect peer named in the RHP: polished LGDs and LGD jewellery, export-led; no MPCVD machines or wafers (pp. 31, 153)",
+    "Consolidated (as in RHP)",
+    283.35,
+    1,
+    null,
+    null,
+    null,
+    11.57,
+    97.95,
+    0.2508
+   ]
+  ]
+ },
+ "kpi": {
+  "ebitda": [
+   109.87,
+   184.64,
+   264.22
+  ],
+  "_cite": "RHP EBITDA (p. 155): PBT + finance cost + D&A - other income - share of associate profit."
+ },
+ "earnings_quality": {
+  "_note": "Pre-tax Rs crore by year [FY24, FY25, FY26]; negative reduces profit.",
+  "tax": 0.1716,
+  "adjustments": [
+   {
+    "item": "Unrealised foreign-exchange gain in other income",
+    "short": "Unrealised FX gain",
+    "pre_tax": [
+     0,
+     -0.06,
+     -2.31
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "p. 93",
+    "reason": "Change in unrealised FX gain Rs 0.06 cr (FY25) and Rs 2.31 cr (FY26), mainly on export receivables; it reverses if the rupee strengthens."
+   },
+   {
+    "item": "Share of profit of the former associate Anjali Fiber India LLP",
+    "short": "Associate profit",
+    "pre_tax": [
+     -0.36,
+     -1.33,
+     0
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "pp. 92, 362",
+    "reason": "The Rs 9.99 cr investment was sold in FY25; the associate profit does not recur."
+   },
+   {
+    "item": "Loss on sale of property, plant and equipment",
+    "short": "PPE sale loss",
+    "pre_tax": [
+     0,
+     1.9,
+     0
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "p. 93",
+    "reason": "A one-off FY25 charge, added back to keep the test two-sided."
+   },
+   {
+    "item": "Promoter-family pay at the FY26 level",
+    "short": "Promoter pay",
+    "pre_tax": [
+     -2.14,
+     -2.02,
+     0
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "pp. 98-99",
+    "reason": "Pay to the three executive directors and salaries to two relatives were Rs 2.76 / 2.88 / 4.90 cr FY24-26 (Rs 1.79 cr in Q1 FY27 alone). FY24-25 are restated as if the FY26 level had applied."
+   },
+   {
+    "item": "Government grant amortised to other income",
+    "short": "Grant amortisation",
+    "pre_tax": [
+     0,
+     0,
+     -2.48
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "p. 93",
+    "reason": "Rs 2.48 cr in FY26 and Rs 1.99 cr in Q1 FY27; deferred capital grants recognised over the life of the assets, so recurring while the assets run. Shown for information."
+   }
+  ],
+  "checked": [
+   "Interest income Rs 2.9 / 2.8 / 2.1 cr on fixed deposits, recurring while customer advances are held (p. 93)",
+   "Expected credit loss provision rose to Rs 3.87 cr in FY26 (Rs 0.87 cr in Q1 FY27) as receivables grew; charged in profit, not adjusted (p. 93)",
+   "No goodwill, no revaluation, no exceptional items (pp. 91-92)",
+   "Tax at the 17.16% s.115BAB rate is a statutory rate for the company's manufacturing income, not a temporary holiday (p. 376)",
+   "Q1 FY27 is three months, not annualised"
+  ]
+ }
+}

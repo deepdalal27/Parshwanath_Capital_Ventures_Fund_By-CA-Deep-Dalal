@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-15T13:28Z",
+  "updated": "2026-12-16T13:24Z",
   "issuers": [
+    {
+      "slug": "anjali-labtech-ltd",
+      "company": "Anjali LabTech Limited",
+      "platform": "Mainboard",
+      "stage": "RHP",
+      "filed_on": "2026-12-15",
+      "analysed_on": "2026-12-16",
+      "sector": "Lab-grown diamonds: MPCVD machines, polished LGDs and LGD jewellery",
+      "brlm": "IIFL Capital Services, Axis Capital",
+      "issue_size_cr": 1100.0,
+      "price_band": "Rs 512-539",
+      "open_date": "2026-12-18",
+      "close_date": "2026-12-22",
+      "allotment_date": "2026-12-23",
+      "listing_date": "2026-12-28",
+      "lot_size": 27,
+      "exchange": "NSE, BSE",
+      "depth": "Full",
+      "rhp_read": true,
+      "company_pe": {
+        "period": "FY26",
+        "pat_cr": 201.05,
+        "pat_basis": "restated consolidated profit attributable to owners of the parent (total PAT Rs 200.92 cr)",
+        "eps_basic": 13.4,
+        "eps_diluted": 13.4,
+        "industry_pe": {
+          "high": 24.49,
+          "low": 24.49,
+          "avg": 24.49
+        },
+        "source": "RHP pp. 151-153 (Basis for Offer Price); PAT p. 92",
+        "note": "EPS is on 15.0 crore shares (after the March-2025 split and 7,499:1 bonus), before the fresh issue of about 1.72 crore shares at the cap; on 16.72 crore post-issue shares FY26 EPS is Rs 12.03 and the P/E at Rs 539 is 44.8x. The industry P/E is a single company, Goldiam International (9-Dec-2026 close), which the RHP calls an indirect peer; it says no direct listed peer exists in India or abroad.",
+        "pe_floor_basic": 38.21,
+        "pe_cap_basic": 40.22,
+        "pe_floor_diluted": 38.21,
+        "pe_cap_diluted": 40.22,
+        "floor": 512.0,
+        "cap": 539.0
+      },
+      "call": "Avoid",
+      "business_stage": "Scaling: a five-year-old company (incorporated May 2021) moving from selling MPCVD machines to growing, polishing and setting its own lab-grown diamonds, with 912 captive machines installed and 1,800 more funded by the issue",
+      "headline": "India's largest MPCVD-machine maker earns most of its profit from machines sold to one customer group at 77% segment margins, while its polished-diamond business has seen prices halve; at Rs 539 the price is 44.8x post-issue FY26 EPS (40.2x on the company's basis) against 24.5x for its one listed indirect peer, and the Neutral fair value of Rs 235 is 56% below the cap.",
+      "red_flags": [
+        "P/E 44.8x post-issue FY26 EPS (company basis 40.2x) against Goldiam's 24.5x, the RHP's only listed peer; EV/EBITDA about 30.5x FY26",
+        "Revenue Rs 223 / 473 / 616 cr FY24-26 (+66% a year); EBITDA margin 42.9% in FY26; owners' PAT Rs 201 cr (+37%)",
+        "One customer group (Kira Diam Tech / Vgrown) bought every third-party MPCVD machine in FY26 and Q1 FY27; machines were 65% of FY26 segment profit and 81% in Q1 FY27",
+        "Polished LGD realisation fell 52% to Rs 6,784 a carat in FY26; polished segment margin 21.2% (FY25) to 4.8% (Q1 FY27)",
+        "Rs 515 cr of the Rs 925 cr fresh issue buys components for 1,800 more captive machines; 304 of 912 installed machines were in production at Sep-2026",
+        "CFO 106% of PAT over FY24-26, helped by Rs 156 cr of customer advances at Mar-26; net cash after counting fixed deposits"
+      ],
+      "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html",
+      "status": "analysed",
+      "counts": {
+        "fail": 0,
+        "watch": 3,
+        "pass": 12,
+        "open": 1
+      },
+      "focus_top": [
+        "Objects arithmetic as price floor",
+        "Customer / supplier / geographic concentration",
+        "SME conditions"
+      ],
+      "neutral": {
+        "dcf": 192.4565,
+        "relative": 276.9928,
+        "blended": 234.7246,
+        "upside_floor": -0.5416,
+        "upside_cap": -0.5645
+      },
+      "bear": 198.9248,
+      "bull": 268.2387,
+      "pdf": "ANJALI_LABTECH_LTD_Report.pdf",
+      "pe_reported": 44.81,
+      "pe_adjusted": 45.25,
+      "eq_material": false
+    },
     {
       "slug": "appl-containers-ltd",
       "company": "APPL Containers Limited",
@@ -153,6 +230,82 @@
       "pdf": "CARLSBERG_INDIA_LTD_Report.pdf",
       "pe_reported": 45.81,
       "pe_adjusted": 48.04,
+      "eq_material": false
+    },
+    {
+      "slug": "harit-industries-ltd",
+      "company": "Harit Industries Limited",
+      "platform": "SME",
+      "stage": "RHP",
+      "filed_on": "2026-12-11",
+      "analysed_on": "2026-12-16",
+      "sector": "Home textiles: curtain and upholstery fabric, readymade curtains and fabric dyeing job work (Bhiwandi, Thane)",
+      "brlm": "Indorient Financial Services Limited",
+      "issue_size_cr": 70.0,
+      "price_band": "Rs 114-120",
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "allotment_date": "2026-12-22",
+      "listing_date": "2026-12-24",
+      "lot_size": 1200,
+      "exchange": "NSE Emerge",
+      "depth": "Snapshot",
+      "rhp_read": true,
+      "company_pe": {
+        "period": "FY26",
+        "pat_cr": 14.1001,
+        "pat_basis": "consolidated",
+        "eps_basic": 9.97,
+        "eps_diluted": 9.97,
+        "industry_pe": {
+          "high": 24.75,
+          "low": 13.46,
+          "avg": 19.77
+        },
+        "source": "RHP pp. 141-142 (Basis for Issue Price); PAT p. 93",
+        "note": "EPS Rs 9.97 is on 141.4 lakh weighted shares (the Rs 125 preferential allotment of Jan-2026 counted for two months). On the 1.48 crore year-end shares FY26 EPS is Rs 9.51; on the 2.07 crore post-issue shares (at Rs 120) it is Rs 6.82, a P/E of 17.6x at Rs 120. The RHP itself prints P/E 11.43x at Rs 114 and 12.04x at Rs 120. Industry P/E is the average of Orbit Exports (21.11x), Himatsingka Seide (13.46x) and Shree Karni Fabcom (24.75x).",
+        "pe_floor_basic": 11.43,
+        "pe_cap_basic": 12.04,
+        "pe_floor_diluted": 11.43,
+        "pe_cap_diluted": 12.04,
+        "floor": 114.0,
+        "cap": 120.0
+      },
+      "call": "Neutral",
+      "business_stage": "Growing, capital-hungry (integrated curtain-fabric maker and dyeing job-worker, revenue +9% a year FY24-26, dyeing near full capacity, working capital about 45-49% of revenue)",
+      "headline": "A Bhiwandi curtain-fabric maker and fabric dyer (FY26 revenue Rs 140 cr, EBITDA margin 17.5%, PAT Rs 14.1 cr) priced at 17.6x FY26 earnings after the issue, below its listed peers; our fair value is Rs 98 (Neutral) because about 45% of every rupee of revenue is tied up in working capital, so profit has turned into little free cash.",
+      "red_flags": [
+        "Operating working capital Rs 68.34 cr, 48.8% of FY26 revenue; CFO negative (-Rs 1.17 cr) in the five months to Aug-26",
+        "Debt Rs 79.71 cr at Mar-26 (1.25x equity); the issue repays Rs 48.78 cr of it",
+        "Goodwill Rs 11.41 cr (18% of net worth) from two acquisitions, one bought out of insolvency",
+        "Promoter-family businesses (Jai Bhavani Furnishing, Harit Fabtex) are related-party customers and past lenders; group loans of Rs 22.8-27.0 cr a year in FY24-25",
+        "Issue expenses not stated in the RHP; objects plus the Rs 10 cr GCP cap imply at least 16% of the issue for expenses; BRLM's three latest issues were 3-46% below issue price at 30 days"
+      ],
+      "doc_url": "https://nsearchives.nseindia.com/content/ipo/RHP_HARITIND.zip",
+      "status": "analysed",
+      "counts": {
+        "fail": 0,
+        "watch": 6,
+        "pass": 5,
+        "open": 5
+      },
+      "focus_top": [
+        "Cash flow vs profit",
+        "Current vs deferred tax",
+        "Related-party capex & subsidiaries"
+      ],
+      "neutral": {
+        "dcf": 51.6513,
+        "relative": 144.0626,
+        "blended": 97.857,
+        "upside_floor": -0.1416,
+        "upside_cap": -0.1845
+      },
+      "bear": 90.3281,
+      "bull": 105.4394,
+      "pdf": "HARIT_INDUSTRIES_LTD_Report.pdf",
+      "pe_reported": 17.59,
+      "pe_adjusted": 17.56,
       "eq_material": false
     },
     {
