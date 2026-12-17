@@ -48,8 +48,13 @@ fund manager. DRHPs are not covered.
      resignation for cause, fraud or regulatory action against the company or promoters, undisclosed related-party
      dealings, misstated figures, profits that have not converted to cash over a full cycle with no business reason,
      or proceeds that benefit promoters. Only a material issue can make a check `FAIL`; anything else is `WATCH` at most.
-   - **Valuation without a strict stance.** House defaults: company-specific premium 0%, no discount to the peer median,
-     DCF:relative blend 50:50 (70:30 when no listed peer exists). In the Neutral case use through-cycle (three-year
+   - **Valuation without a strict stance.** House defaults (recalibrated 17-Dec-2026 after a back-test of the 15 listed
+     IPOs covered, which showed the old model below market price for 14 of 15): company-specific premium 0%, no discount
+     to the peer median, cost of equity = 6.5% + 1.0 x 6% + 1% size premium only below Rs 1,000 cr post-issue market cap,
+     terminal growth 6% reached after a five-year fade (Y6-Y10), peer P/E and EV/EBITDA scaled by a growth factor
+     ((1 + issuer five-year revenue CAGR) / (1 + peer growth))^5 bounded 0.75-1.60 (peer growth 12% unless the peer set's
+     growth is cited; set `peer_g` for low-growth sectors), relative weights P/E 40 / EV/EBITDA 40 / P/B 20, and a
+     DCF:relative blend of 30:70 (100% DCF when no listed peer exists). In the Neutral case use through-cycle (three-year
      average) margins and working-capital intensity, not the worst year; the Bear case carries the stress. Terminal ROIC in
      the Neutral case is not set below WACC unless the business has never earned its cost of capital. When DCF and relative
      diverge, explain why in plain words and give the market's pricing of peers its due weight; a trough-year DCF does
@@ -172,7 +177,8 @@ post-issue dilution (ROE post-money, promoter WACA); related parties in full; ma
 forensics); corporate record; industry (who paid for the industry report).
 
 **Valuation**: restated financials, never annualise a stub. Bear / Neutral / Bull drivers each with a rationale and page cite.
-DCF and relative shown separately, then blended 50:50 (70:30 if there are no listed peers). Terminal growth 4.50%.
+DCF and relative shown separately, then blended 30:70 DCF:relative (100% DCF if no listed peers). Terminal growth 6%
+after a five-year fade; relative P/E and EV/EBITDA scaled by the bounded growth factor (hard rule 6).
 Apply the investor's lens in hard rule 6 (through-cycle Neutral case, no company-specific premium or peer discount by default).
 P/E, EV/EBITDA and P/B, no EV/Sales. Peers matched on business model, disclosed as ours if the document gives none.
 Use of proceeds funds capex in Neutral and Bull only. Report the divergence between DCF and relative when above 25%.
