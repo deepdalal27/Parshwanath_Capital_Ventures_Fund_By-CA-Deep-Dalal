@@ -45,14 +45,14 @@
     "mf_share": null,
     "source": "QIB portion capped at 1% of the net issue (RHP definitions, p. 9); no meaningful anchor book"
   },
-  "analysed_on": "2026-12-16",
+  "analysed_on": "2026-12-17",
   "doc_date": "2026-12-11",
   "registrar": "Bigshare Services Private Limited",
-  "call": "Neutral",
+  "call": "Subscribe",
   "business_stage": "Growing, capital-hungry (integrated curtain-fabric maker and dyeing job-worker, revenue +9% a year FY24-26, dyeing near full capacity, working capital about 45-49% of revenue)",
-  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the Rs 120 upper band: the Neutral value of Rs 98 is 18.5% below the price, inside the -10% to -30% band, so the call is Neutral. The Bull value (Rs 105) is also below the price. At the Rs 114 floor the Neutral value is 14.2% below, still Neutral. The call would read Subscribe at about Rs 104 or below and Avoid above about Rs 148. The blend hides a wide gap: the DCF gives Rs 52 because working capital absorbs most of the cash the business earns, while the RHP's peers at 21.1x give Rs 144.",
+  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the Rs 120 upper band: the Neutral value of Rs 110.4 (DCF Rs 77.3 and peer-P/E value Rs 124.6 blended 30:70) is 8.0% below the price, within the -10% line, so the call is Subscribe. It is borderline, two points inside the line: above about Rs 123 it would read Neutral, and Avoid only above about Rs 158. The Bull value (Rs 130.2) is above the price. At the Rs 114 floor the Neutral value is 3.1% below. The call rests on the peer P/E leg (RHP peers' median 21.1x, scaled by a growth factor of 0.86 because Neutral revenue growth of 8.8% a year is below the 12% assumed for peers); the DCF alone gives Rs 77, 36% below the price, because working capital absorbs most of the cash the business earns. Re-issued 17-Dec-2026 under the recalibrated house model (previously Neutral at Rs 98). No material issue found in the RHP.",
   "reference_note": "Upper band Rs 120 (fresh issue fixed at Rs 69.9984 cr = 58,33,200 shares; no OFS). At Rs 120: market cap Rs 248.0 cr post-issue; P/E 17.6x on FY26 PAT on post-issue shares (12.04x on the company's EPS of Rs 9.97 on weighted pre-issue shares); P/B 1.8x on the RHP's post-issue NAV of Rs 67.93; EV/EBITDA about 10.9x. RHP peers Orbit Exports 21.1x, Himatsingka Seide 13.5x, Shree Karni Fabcom 24.8x. Pre-IPO investors paid Rs 125 a share in Jan-2026, above the band.",
-  "headline": "A Bhiwandi curtain-fabric maker and fabric dyer (FY26 revenue Rs 140 cr, EBITDA margin 17.5%, PAT Rs 14.1 cr) priced at 17.6x FY26 earnings after the issue, below its listed peers; our fair value is Rs 98 (Neutral) because about 45% of every rupee of revenue is tied up in working capital, so profit has turned into little free cash.",
+  "headline": "A Bhiwandi curtain-fabric maker and fabric dyer (FY26 revenue Rs 140 cr, EBITDA margin 17.5%, PAT Rs 14.1 cr) priced at 17.6x FY26 earnings after the issue, below its listed peers; our Neutral-case fair value is Rs 110, 8% below the Rs 120 cap (a borderline Subscribe); about 45% of every rupee of revenue is tied up in working capital, so profit has turned into little free cash.",
   "red_flags": [
     "Operating working capital Rs 68.34 cr, 48.8% of FY26 revenue; CFO negative (-Rs 1.17 cr) in the five months to Aug-26",
     "Debt Rs 79.71 cr at Mar-26 (1.25x equity); the issue repays Rs 48.78 cr of it",
@@ -98,30 +98,30 @@
   },
   "model": {
     "bear": {
-      "dcf": 36.5936,
-      "relative": 144.0626,
-      "blended": 90.3281,
-      "upside_floor": -0.2076,
-      "upside_cap": -0.2473
+      "dcf": 52.8011,
+      "relative": 108.047,
+      "blended": 91.4732,
+      "upside_floor": -0.1976,
+      "upside_cap": -0.2377
     },
     "neutral": {
-      "dcf": 51.6513,
-      "relative": 144.0626,
-      "blended": 97.857,
-      "upside_floor": -0.1416,
-      "upside_cap": -0.1845
+      "dcf": 77.3274,
+      "relative": 124.5893,
+      "blended": 110.4107,
+      "upside_floor": -0.0315,
+      "upside_cap": -0.0799
     },
     "flags": [
-      "AMBER: DCF and relative diverge by -64.1% - the divergence is the finding; name its cause"
+      "AMBER: DCF and relative diverge by -37.9% - the divergence is the finding; name its cause"
     ],
     "reverse_dcf": "The price asks the business to deliver 165.2 times its current free cash flow, in perpetuity.",
     "objects_floor": null,
     "bull": {
-      "dcf": 66.8162,
-      "relative": 144.0626,
-      "blended": 105.4394,
-      "upside_floor": -0.0751,
-      "upside_cap": -0.1213
+      "dcf": 104.0082,
+      "relative": 141.4105,
+      "blended": 130.1898,
+      "upside_floor": 0.142,
+      "upside_cap": 0.0849
     }
   },
   "counts": {
@@ -129,5 +129,6 @@
     "watch": 6,
     "pass": 5,
     "open": 5
-  }
+  },
+  "first_analysed_on": "2026-12-16"
 }

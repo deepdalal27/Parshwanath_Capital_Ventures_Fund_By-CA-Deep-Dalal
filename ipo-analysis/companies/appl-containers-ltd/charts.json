@@ -1,7 +1,7 @@
 {
  "slug": "appl-containers-ltd",
  "company": "APPL Containers Limited",
- "generated": "2026-12-15T13:15Z",
+ "generated": "2026-12-17T10:11Z",
  "kpis": [
   {
    "label": "Revenue FY26",
@@ -57,10 +57,10 @@
   },
   {
    "label": "Blended value (Neutral)",
-   "value": 375.1076,
+   "value": 555.2239,
    "fmt": "rs",
    "sub": "vs reference",
-   "subval": -0.542,
+   "subval": -0.3221,
    "subfmt": "pct"
   },
   {
@@ -98,7 +98,7 @@
   {
    "level": "GUARD",
    "title": "Valuation model guard",
-   "detail": "AMBER: DCF and relative diverge by -64.3% - the divergence is the finding; name its cause",
+   "detail": "AMBER: DCF and relative diverge by -55.1% - the divergence is the finding; name its cause",
    "page": ""
   },
   {
@@ -381,46 +381,46 @@
   "reference_note": "Rs 774-819 and lot 18 as announced by the company and reported (Groww, IPO Guru, Alice Blue); RHP prints [●]",
   "scenarios": {
    "bear": {
-    "dcf": 111.7481,
-    "relative": 553.0449,
-    "blended": 332.3965,
-    "upside_floor": -0.5705,
-    "upside_cap": -0.5941
+    "dcf": 145.0844,
+    "relative": 509.9397,
+    "blended": 400.4831,
+    "upside_floor": -0.4826,
+    "upside_cap": -0.511
    },
    "neutral": {
-    "dcf": 197.1703,
-    "relative": 553.0449,
-    "blended": 375.1076,
-    "upside_floor": -0.5154,
-    "upside_cap": -0.542
+    "dcf": 298.8322,
+    "relative": 665.1061,
+    "blended": 555.2239,
+    "upside_floor": -0.2827,
+    "upside_cap": -0.3221
    },
    "bull": {
-    "dcf": 308.7111,
-    "relative": 553.0449,
-    "blended": 430.878,
-    "upside_floor": -0.4433,
-    "upside_cap": -0.4739
+    "dcf": 518.0068,
+    "relative": 741.577,
+    "blended": 674.5059,
+    "upside_floor": -0.1285,
+    "upside_cap": -0.1764
    }
   },
   "objects_floor": 836.5736,
-  "wacc": 0.1446,
-  "tv_share": 0.6147,
+  "wacc": 0.115,
+  "tv_share": 0.5462,
   "reverse": {
    "sentence": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
    "levers": [
     {
      "label": "Lever 1 - implied perpetual growth on current FCFF",
      "required": "n.m. (FCF negative)",
-     "actual": 0.045
+     "actual": 0.06
     },
     {
      "label": "Lever 2 - implied WACC at terminal g",
      "required": "n.m. (FCF negative)",
-     "actual": 0.1446
+     "actual": 0.115
     },
     {
      "label": "Lever 3 - required EBIT margin (steady state)",
-     "required": 1.6545292240185647,
+     "required": 1.013025700815405,
      "actual": 0.1589
     },
     {
@@ -476,54 +476,54 @@
  "sensitivity": {
   "wacc_g": {
    "rows": [
-    0.1246,
-    0.1346,
-    0.1446,
-    0.1546,
-    0.1646
+    0.095,
+    0.105,
+    0.115,
+    0.125,
+    0.135
    ],
    "cols": [
-    0.035,
-    0.04,
-    0.045,
     0.05,
-    0.055
+    0.055,
+    0.06,
+    0.065,
+    0.07
    ],
    "values": [
     [
-     225.8283,
-     228.9794,
-     232.4837,
-     236.4122,
-     240.8563
+     386.8224,
+     405.1787,
+     428.6854,
+     459.9205,
+     503.5275
     ],
     [
-     208.4361,
-     210.5508,
-     212.8652,
-     215.4145,
-     218.2433
+     327.6275,
+     337.526,
+     349.5554,
+     364.5152,
+     383.6627
     ],
     [
-     194.2209,
-     195.64,
-     197.1703,
-     198.8293,
-     200.6387
+     286.4731,
+     292.1616,
+     298.8322,
+     306.7797,
+     316.4302
     ],
     [
-     182.3857,
-     183.3265,
-     184.3259,
-     185.3923,
-     186.5357
+     256.1598,
+     259.5562,
+     263.4345,
+     267.9154,
+     273.1631
     ],
     [
-     172.3793,
-     172.9852,
-     173.6178,
-     174.2806,
-     174.9777
+     232.8752,
+     234.9445,
+     237.2574,
+     239.8662,
+     242.8392
     ]
    ]
   },
@@ -544,39 +544,39 @@
    ],
    "values": [
     [
-     187.1951,
-     196.5983,
-     206.0015,
-     215.4047,
-     224.808
+     277.4809,
+     293.7334,
+     309.9859,
+     326.2384,
+     342.4909
     ],
     [
-     182.7795,
-     192.1827,
-     201.5859,
-     210.9891,
-     220.3923
+     271.904,
+     288.1565,
+     304.409,
+     320.6615,
+     336.914
     ],
     [
-     178.3638,
-     187.7671,
-     197.1703,
-     206.5735,
-     215.9767
+     266.3271,
+     282.5797,
+     298.8322,
+     315.0847,
+     331.3372
     ],
     [
-     173.9482,
-     183.3515,
-     192.7547,
-     202.1579,
-     211.5611
+     260.7503,
+     277.0028,
+     293.2553,
+     309.5078,
+     325.7603
     ],
     [
-     169.5326,
-     178.9359,
-     188.3391,
-     197.7423,
-     207.1455
+     255.1734,
+     271.4259,
+     287.6784,
+     303.931,
+     320.1835
     ]
    ]
   }

@@ -1,7 +1,7 @@
 {
  "slug": "svatantra-microfin-ltd",
  "company": "Svatantra Microfin Limited",
- "generated": "2026-12-13T13:22Z",
+ "generated": "2026-12-17T10:12Z",
  "kpis": [
   {
    "label": "Revenue FY26",
@@ -57,10 +57,10 @@
   },
   {
    "label": "Blended value (Neutral)",
-   "value": 79.7365,
+   "value": 111.4786,
    "fmt": "rs",
    "sub": "vs reference",
-   "subval": -0.2751,
+   "subval": 0.0134,
    "subfmt": "pct"
   },
   {
@@ -100,6 +100,12 @@
    "title": "Firm means of finance",
    "detail": "Industry report (CRISIL) commissioned and paid for by the company; the 'second-largest, fastest-growing NBFC-MFI' claims come from it.",
    "page": "p. 122"
+  },
+  {
+   "level": "GUARD",
+   "title": "Valuation model guard",
+   "detail": "AMBER: DCF and relative diverge by 29.9% - the divergence is the finding; name its cause",
+   "page": ""
   },
   {
    "level": "GUARD",
@@ -369,51 +375,51 @@
   "reference_note": "Band Rs 104-110, lot 136 (company announcement as reported; RHP prints [●]). At Rs 110: about 92.72 crore post-issue shares, market cap about Rs 10,199 cr; P/E 15.7x FY26 PAT (8.6x trailing twelve months to Sep-26); company's own P/E 12.0x basic (weighted pre-issue shares); P/B 1.7x on Mar-26 net worth plus net fresh proceeds.",
   "scenarios": {
    "bear": {
-    "dcf": 47.2505,
-    "relative": 82.847,
-    "blended": 65.0488,
-    "upside_floor": -0.3745,
-    "upside_cap": -0.4086
+    "dcf": 68.1251,
+    "relative": 79.903,
+    "blended": 76.3696,
+    "upside_floor": -0.2657,
+    "upside_cap": -0.3057
    },
    "neutral": {
-    "dcf": 76.626,
-    "relative": 82.847,
-    "blended": 79.7365,
-    "upside_floor": -0.2333,
-    "upside_cap": -0.2751
+    "dcf": 132.8909,
+    "relative": 102.3019,
+    "blended": 111.4786,
+    "upside_floor": 0.0719,
+    "upside_cap": 0.0134
    },
    "bull": {
-    "dcf": 118.2368,
-    "relative": 82.847,
-    "blended": 100.5419,
-    "upside_floor": -0.0333,
-    "upside_cap": -0.086
+    "dcf": 225.4421,
+    "relative": 114.5874,
+    "blended": 147.8438,
+    "upside_floor": 0.4216,
+    "upside_cap": 0.344
    }
   },
   "objects_floor": null,
-  "wacc": 0.162,
-  "tv_share": 0.9659,
+  "wacc": 0.125,
+  "tv_share": 0.7759,
   "reverse": {
    "sentence": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
    "levers": [
     {
      "label": "Lever 1 - implied perpetual growth on current FCFF",
      "required": "n.m. (FCF negative)",
-     "actual": 0.045
+     "actual": 0.06
     },
     {
      "label": "Lever 2 - implied WACC at terminal g",
      "required": "n.m. (FCF negative)",
-     "actual": 0.162
+     "actual": 0.125
     },
     {
      "label": "Lever 3 - required EBIT margin (steady state)",
-     "required": 0.4180166026507988,
+     "required": 0.26016494530808365,
      "actual": 0.2073
     },
     {
      "label": "Lever 4 - required NWC % of revenue (steady state)",
-     "required": "Unreachable: needs negative working capital",
+     "required": 0.4798176852567762,
      "actual": 0.9938
     }
    ]
@@ -464,54 +470,54 @@
  "sensitivity": {
   "wacc_g": {
    "rows": [
-    0.142,
-    0.152,
-    0.162,
-    0.172,
-    0.182
+    0.105,
+    0.115,
+    0.125,
+    0.135,
+    0.145
    ],
    "cols": [
-    0.035,
-    0.04,
-    0.045,
     0.05,
-    0.055
+    0.055,
+    0.06,
+    0.065,
+    0.07
    ],
    "values": [
     [
-     91.873,
-     92.9092,
-     94.025,
-     95.2335,
-     96.5505
+     182.8269,
+     190.6971,
+     200.2516,
+     212.1223,
+     227.3016
     ],
     [
-     83.1138,
-     83.7657,
-     84.4549,
-     85.1869,
-     85.9684
+     150.6021,
+     155.0376,
+     160.2314,
+     166.4109,
+     173.9047
     ],
     [
-     75.84,
-     76.2268,
-     76.626,
-     77.0392,
-     77.4685
+     127.368,
+     129.9495,
+     132.8909,
+     136.282,
+     140.2457
     ],
     [
-     69.721,
-     69.9225,
-     70.1218,
-     70.3183,
-     70.5119
+     109.9232,
+     111.4423,
+     113.1342,
+     115.0362,
+     117.1965
     ],
     [
-     64.5164,
-     64.5876,
-     64.6477,
-     64.6956,
-     64.7298
+     96.417,
+     97.3012,
+     98.2656,
+     99.3251,
+     100.4987
     ]
    ]
   },
@@ -532,39 +538,39 @@
    ],
    "values": [
     [
-     72.6546,
-     76.9716,
-     81.2886,
-     85.6056,
-     89.9225
+     123.1563,
+     131.1724,
+     139.1885,
+     147.2045,
+     155.2206
     ],
     [
-     70.3233,
-     74.6403,
-     78.9573,
-     83.2743,
-     87.5912
+     120.0075,
+     128.0236,
+     136.0397,
+     144.0557,
+     152.0718
     ],
     [
-     67.992,
-     72.309,
-     76.626,
-     80.943,
-     85.2599
+     116.8587,
+     124.8748,
+     132.8909,
+     140.9069,
+     148.923
     ],
     [
-     65.6607,
-     69.9777,
-     74.2947,
-     78.6117,
-     82.9287
+     113.7099,
+     121.726,
+     129.7421,
+     137.7581,
+     145.7742
     ],
     [
-     63.3294,
-     67.6464,
-     71.9634,
-     76.2804,
-     80.5974
+     110.5611,
+     118.5772,
+     126.5933,
+     134.6093,
+     142.6254
     ]
    ]
   }

@@ -1,7 +1,7 @@
 {
  "slug": "sillverton-industries-ltd",
  "company": "Sillverton Industries Limited",
- "generated": "2026-12-13T13:14Z",
+ "generated": "2026-12-17T10:10Z",
  "kpis": [
   {
    "label": "Revenue FY26",
@@ -57,10 +57,10 @@
   },
   {
    "label": "Blended value (Neutral)",
-   "value": 45.699,
+   "value": 58.0934,
    "fmt": "rs",
    "sub": "vs reference",
-   "subval": -0.3653,
+   "subval": -0.1931,
    "subfmt": "pct"
   },
   {
@@ -110,13 +110,7 @@
   {
    "level": "GUARD",
    "title": "Valuation model guard",
-   "detail": "AMBER: DCF and relative diverge by -63.5% - the divergence is the finding; name its cause",
-   "page": ""
-  },
-  {
-   "level": "GUARD",
-   "title": "Valuation model guard",
-   "detail": "AMBER: TV above 75% of EV - DCF is mostly a terminal guess",
+   "detail": "AMBER: DCF and relative diverge by -32.2% - the divergence is the finding; name its cause",
    "page": ""
   },
   {
@@ -371,46 +365,46 @@
   "reference_note": "Band Rs 68-72, lot 208 (company announcement as reported; RHP prints [●]). At Rs 72: 28.10 crore shares after the issue (24.55 crore pre-issue + 3.55 crore fresh), market cap Rs 2,023 cr; P/E 19.9x FY26 PAT on post-issue shares; company's own P/E 17.4x (pre-issue shares, EPS Rs 4.14); P/B 2.6x post-issue net worth; EV/EBITDA 12.7x FY26.",
   "scenarios": {
    "bear": {
-    "dcf": 16.9198,
-    "relative": 66.9477,
-    "blended": 41.9337,
-    "upside_floor": -0.3833,
-    "upside_cap": -0.4176
+    "dcf": 27.1214,
+    "relative": 52.8466,
+    "blended": 45.1291,
+    "upside_floor": -0.3363,
+    "upside_cap": -0.3732
    },
    "neutral": {
-    "dcf": 24.4504,
-    "relative": 66.9477,
-    "blended": 45.699,
-    "upside_floor": -0.328,
-    "upside_cap": -0.3653
+    "dcf": 43.5851,
+    "relative": 64.3112,
+    "blended": 58.0934,
+    "upside_floor": -0.1457,
+    "upside_cap": -0.1931
    },
    "bull": {
-    "dcf": 40.3696,
-    "relative": 66.9477,
-    "blended": 53.6586,
-    "upside_floor": -0.2109,
-    "upside_cap": -0.2547
+    "dcf": 73.7377,
+    "relative": 71.7976,
+    "blended": 72.3797,
+    "upside_floor": 0.0644,
+    "upside_cap": 0.0053
    }
   },
   "objects_floor": null,
-  "wacc": 0.1431,
-  "tv_share": 0.8365,
+  "wacc": 0.1135,
+  "tv_share": 0.7324,
   "reverse": {
    "sentence": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
    "levers": [
     {
      "label": "Lever 1 - implied perpetual growth on current FCFF",
      "required": "n.m. (FCF negative)",
-     "actual": 0.045
+     "actual": 0.06
     },
     {
      "label": "Lever 2 - implied WACC at terminal g",
      "required": "n.m. (FCF negative)",
-     "actual": 0.1431
+     "actual": 0.1135
     },
     {
      "label": "Lever 3 - required EBIT margin (steady state)",
-     "required": 0.3568848563610833,
+     "required": 0.22060135619735663,
      "actual": 0.1375
     },
     {
@@ -466,54 +460,54 @@
  "sensitivity": {
   "wacc_g": {
    "rows": [
-    0.1231,
-    0.1331,
-    0.1431,
-    0.1531,
-    0.1631
+    0.0935,
+    0.1035,
+    0.1135,
+    0.1235,
+    0.1335
    ],
    "cols": [
-    0.035,
-    0.04,
-    0.045,
     0.05,
-    0.055
+    0.055,
+    0.06,
+    0.065,
+    0.07
    ],
    "values": [
     [
-     31.961,
-     32.6542,
-     33.4228,
-     34.2824,
-     35.2531
+     65.9893,
+     70.6223,
+     76.6085,
+     84.6608,
+     96.0998
     ],
     [
-     27.5075,
-     27.9394,
-     28.4089,
-     28.9231,
-     29.4903
+     50.9428,
+     53.3256,
+     56.2346,
+     59.8751,
+     64.575
     ],
     [
-     23.9125,
-     24.173,
-     24.4504,
-     24.7473,
-     25.0671
+     40.7597,
+     42.059,
+     43.5851,
+     45.4082,
+     47.6306
     ],
     [
-     20.9562,
-     21.1019,
-     21.2525,
-     21.409,
-     21.5721
+     33.4448,
+     34.1722,
+     35.0016,
+     35.9593,
+     37.0813
     ],
     [
-     18.4875,
-     18.555,
-     18.6208,
-     18.6847,
-     18.7465
+     27.9599,
+     28.3663,
+     28.8181,
+     29.3253,
+     29.9009
     ]
    ]
   },
@@ -534,39 +528,39 @@
    ],
    "values": [
     [
-     21.1586,
-     24.3021,
-     27.4455,
-     30.5889,
-     33.7323
+     36.6729,
+     41.9806,
+     47.2882,
+     52.5959,
+     57.9035
     ],
     [
-     19.6611,
-     22.8045,
-     25.9479,
-     29.0914,
-     32.2348
+     34.8214,
+     40.129,
+     45.4367,
+     50.7443,
+     56.052
     ],
     [
-     18.1635,
-     21.3069,
-     24.4504,
-     27.5938,
-     30.7372
+     32.9698,
+     38.2775,
+     43.5851,
+     48.8928,
+     54.2004
     ],
     [
-     16.666,
-     19.8094,
-     22.9528,
-     26.0962,
-     29.2397
+     31.1183,
+     36.4259,
+     41.7336,
+     47.0412,
+     52.3489
     ],
     [
-     15.1684,
-     18.3118,
-     21.4552,
-     24.5987,
-     27.7421
+     29.2667,
+     34.5744,
+     39.882,
+     45.1897,
+     50.4973
     ]
    ]
   }

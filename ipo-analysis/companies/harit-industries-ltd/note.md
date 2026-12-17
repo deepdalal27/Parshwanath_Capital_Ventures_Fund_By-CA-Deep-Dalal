@@ -6,6 +6,8 @@
 >
 > Judged at the **upper band, Rs 120**. Holding period assumed: 2-3 years. Grey market premium is not used. Written from an investor's point of view under the Fund's standing rules. Depth: **SME snapshot** (the nine parts, shorter).
 
+> **Method update, 17-Dec-2026.** Re-issued under the recalibrated house valuation model (back-tested on the 15 listed IPOs we covered: the old model sat below market for 14 of 15). Previous call: Neutral (Neutral fair value Rs 97.9); now: Subscribe (Rs 110.4). Business analysis and RHP figures are unchanged.
+
 ## 1. Business of the company
 
 - **What it does:** an integrated **home-textile** maker in Bhiwandi (Thane): it weaves, dyes, prints, embroiders and finishes **fabric for curtains and upholstery** and makes **readymade curtains**. It also **dyes fabric for other textile firms on job work**, mainly for apparel and curtain makers (pp. 219-221).
@@ -143,6 +145,8 @@ Source: RHP pp. 141-142 (Basis for Issue Price); PAT p. 93. The RHP prints the i
 | EBITDA | 24.6 | 26.2 | 28.8 | 31.4 | 33.9 | 36.3 |
 | Free cash flow to firm | 1.6 | 12.5 | 7.9 | 9.7 | 11.6 | 13.8 |
 
+Beyond Y5, growth fades from 7% to the 6% terminal rate over Y6-Y10, and free cash flow to the firm rises from Rs 14.9 cr to Rs 20.3 cr.
+
 ## 7. Valuation: DCF and peer comparison (P2P)
 
 ### Peer comparison (P2P)
@@ -166,33 +170,34 @@ The RHP's peer set (pp. 143-144), FY26 figures, prices as of 1-Dec-2026:
 - **Net proceeds: about Rs 58.8 cr**, with expenses taken at 16%: the RHP prints [●], and Rs 48.78 cr of objects plus the Rs 10 cr GCP cap leave at least that much for expenses.
 
 **Cost of capital (house CAPM):**
-- Risk-free 6.5%, beta 1.10, ERP 7.0%, size premium 2.0%: cost of equity 16.2%.
+- Risk-free 6.5%, beta 1.0, ERP 6.0%, size premium 1.0% (post-issue market cap Rs 248 cr, below Rs 1,000 cr): cost of equity 13.5%.
 - Pre-tax cost of debt 9.0%.
-- **WACC 14.31%**; terminal growth 4.50%; terminal ROIC 15%.
-- Terminal value is 71% of enterprise value.
+- **WACC 12.15%**; terminal growth 6%, reached after a five-year fade (Y6-Y10, 6.8% stepping down to 6.2%); terminal ROIC 15%.
+- Terminal value is 59% of enterprise value.
 
-**Relative method:** peer P/E only (median 21.1x).
+**Relative method:** peer P/E only (median 21.1x), scaled by a growth factor: ((1 + Harit's five-year revenue growth) / (1 + 12% assumed peer growth))^5, bounded 0.75-1.60. Neutral growth averages 8.8% a year, so the factor is 0.86: Rs 124.6 a share against Rs 144.1 unadjusted (21.1x on post-issue FY26 EPS of Rs 6.82). Bear growth of 5.0% hits the 0.75 floor; Bull growth of 11.6% gives 0.98.
 
 | Rs per share | Bear | Neutral | Bull |
 |---|---:|---:|---:|
-| DCF | 36.59 | 51.65 | 66.82 |
-| Relative (peer P/E) | 144.06 | 144.06 | 144.06 |
-| **Fair value (50:50 blend)** | **90.33** | **97.86** | **105.44** |
-| Against Rs 120 (upper band) | -24.7% | -18.5% | -12.1% |
-| Against Rs 114 (floor) | -20.8% | -14.2% | -7.5% |
+| DCF | 52.80 | 77.33 | 104.01 |
+| Growth factor | 0.75 | 0.86 | 0.98 |
+| Relative (peer P/E x growth factor) | 108.05 | 124.59 | 141.41 |
+| **Fair value (30:70 DCF:relative)** | **91.47** | **110.41** | **130.19** |
+| Against Rs 120 (upper band) | -23.8% | -8.0% | +8.5% |
+| Against Rs 114 (floor) | -19.8% | -3.1% | +14.2% |
 
 - **Scenario drivers:**
   - Growth: Bear 5%, Neutral 7-10%, Bull 9-14% a year.
   - EBITDA margin: 15% / 17% / 18%.
   - Working capital: 50% / 45% / 40% of revenue.
-  - Terminal ROIC: 15% / 15% / 17%. The after-tax return in FY26 (about 12.5%) is below the 14.3% WACC, so terminal ROIC is set at about WACC: terminal growth neither adds nor destroys value.
+  - Terminal ROIC: 15% / 15% / 17%. The after-tax return in FY26 (about 12.5%) is close to the 12.15% WACC; a terminal ROIC of 15% is a little above it, so terminal growth adds modest value.
 - **Sensitivity (Neutral DCF):**
-  - WACC 12.3-16.3% gives Rs 69-40.
-  - EBITDA margin 15-19% (at 45% working capital) gives Rs 41-62.
-  - Working capital 39-51% (at 17% margin) gives Rs 57-47.
-- **Why DCF and peers diverge (-64%):** the DCF charges for the working capital the business needs (about Rs 0.45 per rupee of extra revenue), for capex and for Rs 79 cr of debt. FY26 free cash flow to the firm was only Rs 1.6 cr against Rs 16.0 cr of operating profit after tax. The peer P/E prices reported profit only. **The divergence is the finding:** on reported earnings the price looks cheap; on cash it does not.
+  - WACC 10.15-14.15% (terminal growth 6%) gives Rs 121-55; across terminal growth of 5-7% as well, Rs 137-55.
+  - EBITDA margin 15-19% (at 45% working capital) gives Rs 62-93.
+  - Working capital 39-51% (at 17% margin) gives Rs 83-71.
+- **Why DCF and peers diverge (-38%):** the DCF charges for the working capital the business needs (about Rs 0.45 per rupee of extra revenue), for capex and for Rs 79 cr of debt. FY26 free cash flow to the firm was only Rs 1.6 cr against Rs 16.0 cr of operating profit after tax. The peer P/E prices reported profit only (scaled down by the 0.86 growth factor). **The divergence is the finding:** on reported earnings the price looks cheap; on cash it does not.
 - **Objects floor:** not applicable, because the issue is fixed in rupees rather than shares. The objects are debt repayment and general purposes, not assets with resale value.
-- **Reverse DCF at Rs 120:** the price asks the business to deliver 165 times its current free cash flow in perpetuity, or a steady-state EBIT margin of about 34% against 15.3% today. Working capital alone cannot close the gap. **In plain words: the price assumes the business throws off far more cash than it ever has.**
+- **Reverse DCF at Rs 120:** the price asks the business to deliver 165 times its current free cash flow in perpetuity, or a steady-state EBIT margin of about 25% against 15.3% today. Working capital alone cannot close the gap. **In plain words: the price assumes the business throws off far more cash than it ever has.**
 
 ## 8. Areas to watch and growth drivers
 
@@ -210,8 +215,8 @@ The RHP's peer set (pp. 143-144), FY26 figures, prices as of 1-Dec-2026:
 
 ### What would change our view
 
-- **Upward:** working capital brought below 35% of revenue with the 17% margin intact would lift the Neutral DCF toward Rs 65-70. A price near Rs 104 or below would read Subscribe.
-- **Downward:** a return to the FY24 margin (13.1%), new group-company loans, or a price above about Rs 148 (Avoid).
+- **Upward:** working capital brought down to 35% of revenue with the 17% margin intact would lift the Neutral DCF to about Rs 87 and the fair value to about Rs 113.
+- **Downward:** a return to the FY24 margin (13.1%) would cut the Neutral DCF to about Rs 47 and the fair value to about Rs 101 (15.5% below the cap, a Neutral call); new group-company loans. On price, the call turns Neutral above about Rs 123 and Avoid above about Rs 158.
 
 ### Risks
 
@@ -222,7 +227,7 @@ The RHP's peer set (pp. 143-144), FY26 figures, prices as of 1-Dec-2026:
 
 ## 9. Conclusion
 
-**Neutral at Rs 120 (upper band).**
+**Subscribe at Rs 120 (upper band), borderline.**
 
 **The investment case:**
 - An integrated curtain-fabric maker and dyer with a wide customer base and a rising share of own-brand sales.
@@ -235,9 +240,9 @@ The RHP's peer set (pp. 143-144), FY26 figures, prices as of 1-Dec-2026:
 - The five months to Aug-26 show negative operating cash flow.
 - Rs 11.41 cr of goodwill, family businesses still trading and lending with the company, and issue expenses that look high.
 
-**Valuation.** Fair value Rs 90 / **Rs 98** / Rs 105 (Bear / Neutral / Bull).
+**Valuation.** Fair value Rs 91 / **Rs 110** / Rs 130 (Bear / Neutral / Bull), DCF and peer P/E blended 30:70.
 
-**Call rule.** The Neutral value is 18.5% below the upper band, inside the -10% to -30% band, so the call is **Neutral**. At the Rs 114 floor the Neutral value is 14.2% below, still Neutral. No material issue was found in the RHP; the call follows from valuation. The decision turns on whether the business can grow without tying up more cash.
+**Call rule.** The Neutral value is 8.0% below the upper band, within the -10% line, so the Subscribe limb applies and the call is **Subscribe**, but only by two points: above about Rs 123 it would read Neutral. The Bull value (Rs 130) is above the price. At the Rs 114 floor the Neutral value is 3.1% below. No material issue was found in the RHP; the call follows from valuation. It rests on the peer P/E leg: the DCF alone (Rs 77) is 36% below the price, because working capital absorbs most of the cash. The decision turns on whether the business can grow without tying up more cash.
 
 ## Appendix A: Offer, anchor book and lock-ins
 

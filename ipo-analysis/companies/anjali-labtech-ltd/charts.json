@@ -1,7 +1,7 @@
 {
  "slug": "anjali-labtech-ltd",
  "company": "Anjali LabTech Limited",
- "generated": "2026-12-16T13:20Z",
+ "generated": "2026-12-17T10:12Z",
  "kpis": [
   {
    "label": "Revenue FY26",
@@ -57,10 +57,10 @@
   },
   {
    "label": "Blended value (Neutral)",
-   "value": 234.7246,
+   "value": 312.2359,
    "fmt": "rs",
    "sub": "vs reference",
-   "subval": -0.5645,
+   "subval": -0.4207,
    "subfmt": "pct"
   },
   {
@@ -88,18 +88,6 @@
    "title": "SME conditions",
    "detail": "Polished LGD realisation fell from about Rs 14,205 a carat in FY25 to Rs 6,784 in FY26 (-52%) as the company sold more sub-one-carat stones and industry supply rose; segment revenue was flat despite volumes doubling, and the polished segment margin fell from 21.2% (FY25) to 15.5% (FY26) and 4.8% in Q1 FY27 (pp. 32, 385-387). In-house rough costs Rs 411-439 a carat against Rs 1,437-1,889 bought in (p. 241). The RHP's EBITDA excludes other income and is on revenue from operations, as used here; PBT and PAT margins are on total income (p. 155).",
    "page": "pp. 32, 155, 241"
-  },
-  {
-   "level": "GUARD",
-   "title": "Valuation model guard",
-   "detail": "AMBER: DCF and relative diverge by -30.5% - the divergence is the finding; name its cause",
-   "page": ""
-  },
-  {
-   "level": "GUARD",
-   "title": "Valuation model guard",
-   "detail": "AMBER: TV above 75% of EV - DCF is mostly a terminal guess",
-   "page": ""
   },
   {
    "level": "GAP",
@@ -385,46 +373,46 @@
   "reference_note": "Rs 512-539 and lot 27 as announced by the company and reported (BusinessToday, Kotak Neo, Groww, 15-Dec-2026); RHP prints [●]",
   "scenarios": {
    "bear": {
-    "dcf": 120.8569,
-    "relative": 276.9928,
-    "blended": 198.9248,
-    "upside_floor": -0.6115,
-    "upside_cap": -0.6309
+    "dcf": 152.6732,
+    "relative": 227.9013,
+    "blended": 205.3328,
+    "upside_floor": -0.599,
+    "upside_cap": -0.619
    },
    "neutral": {
-    "dcf": 192.4565,
-    "relative": 276.9928,
-    "blended": 234.7246,
-    "upside_floor": -0.5416,
-    "upside_cap": -0.5645
+    "dcf": 309.3398,
+    "relative": 313.4771,
+    "blended": 312.2359,
+    "upside_floor": -0.3902,
+    "upside_cap": -0.4207
    },
    "bull": {
-    "dcf": 259.4847,
-    "relative": 276.9928,
-    "blended": 268.2387,
-    "upside_floor": -0.4761,
-    "upside_cap": -0.5023
+    "dcf": 464.1896,
+    "relative": 394.8125,
+    "blended": 415.6256,
+    "upside_floor": -0.1882,
+    "upside_cap": -0.2289
    }
   },
   "objects_floor": null,
-  "wacc": 0.1462,
-  "tv_share": 0.8121,
+  "wacc": 0.1166,
+  "tv_share": 0.7087,
   "reverse": {
    "sentence": "The price asks the business to deliver 115.8 times its current free cash flow, in perpetuity.",
    "levers": [
     {
      "label": "Lever 1 - implied perpetual growth on current FCFF",
-     "required": 0.13635159071393846,
-     "actual": 0.045
+     "required": 0.10700510129429615,
+     "actual": 0.06
     },
     {
      "label": "Lever 2 - implied WACC at terminal g",
-     "required": 0.05402726567002859,
-     "actual": 0.1462
+     "required": 0.0691568436461534,
+     "actual": 0.1166
     },
     {
      "label": "Lever 3 - required EBIT margin (steady state)",
-     "required": 1.8680668061587582,
+     "required": 1.111042695699738,
      "actual": 0.3967
     },
     {
@@ -480,54 +468,54 @@
  "sensitivity": {
   "wacc_g": {
    "rows": [
-    0.1262,
-    0.1362,
-    0.1462,
-    0.1562,
-    0.1662
+    0.0966,
+    0.1066,
+    0.1166,
+    0.1266,
+    0.1366
    ],
    "cols": [
-    0.035,
-    0.04,
-    0.045,
     0.05,
-    0.055
+    0.055,
+    0.06,
+    0.065,
+    0.07
    ],
    "values": [
     [
-     222.7636,
-     228.1073,
-     234.0743,
-     240.7872,
-     248.4033
+     411.181,
+     437.7004,
+     471.3893,
+     515.6546,
+     576.4675
     ],
     [
-     202.7174,
-     206.6144,
-     210.9089,
-     215.6702,
-     220.9845
+     338.9508,
+     354.2141,
+     372.6958,
+     395.5575,
+     424.5956
     ],
     [
-     186.4118,
-     189.3041,
-     192.4565,
-     195.9095,
-     199.7127
+     288.9143,
+     298.3181,
+     309.3398,
+     322.45,
+     338.3215
     ],
     [
-     172.9143,
-     175.0899,
-     177.4388,
-     179.9853,
-     182.7589
+     252.3416,
+     258.4156,
+     265.3675,
+     273.4111,
+     282.836
     ],
     [
-     161.577,
-     163.2302,
-     165.0,
-     166.9016,
-     168.9527
+     224.5393,
+     228.5991,
+     233.1616,
+     238.3321,
+     244.2477
     ]
    ]
   },
@@ -548,39 +536,39 @@
    ],
    "values": [
     [
-     187.229,
-     191.6354,
-     196.0417,
-     200.448,
-     204.8543
+     298.1494,
+     306.0758,
+     314.0021,
+     321.9285,
+     329.8549
     ],
     [
-     185.4364,
-     189.8428,
-     194.2491,
-     198.6554,
-     203.0617
+     295.8182,
+     303.7446,
+     311.671,
+     319.5974,
+     327.5237
     ],
     [
-     183.6439,
-     188.0502,
-     192.4565,
-     196.8628,
-     201.2691
+     293.4871,
+     301.4135,
+     309.3398,
+     317.2662,
+     325.1926
     ],
     [
-     181.8513,
-     186.2576,
-     190.6639,
-     195.0702,
-     199.4765
+     291.1559,
+     299.0823,
+     307.0087,
+     314.9351,
+     322.8615
     ],
     [
-     180.0587,
-     184.465,
-     188.8713,
-     193.2776,
-     197.6839
+     288.8248,
+     296.7512,
+     304.6775,
+     312.6039,
+     320.5303
     ]
    ]
   }

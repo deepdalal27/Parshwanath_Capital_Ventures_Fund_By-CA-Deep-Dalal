@@ -14,6 +14,8 @@
 > - **Industry data:** from a Dun & Bradstreet report commissioned and paid for by the company.
 > - **Holding period and GMP:** a 2-3 year hold is assumed. Grey market premium is not used.
 
+> **Method update, 17-Dec-2026.** Re-issued under the recalibrated house valuation model (back-tested on the 15 listed IPOs we covered: the old model sat below market for 14 of 15). Previous call: Neutral (Neutral fair value Rs 117.5); now: Subscribe (Rs 159.2). Business analysis and RHP figures are unchanged.
+
 ## 1. Business of the company
 
 **The name says pharma; the business is chemical trading.** Ujin Pharma (a Mumbai partnership, Ujin Pharma Chem, from 2005; a company since May-2024) imports and buys solvents, speciality chemicals, acids, monomers, pharmaceutical raw materials and nutraceuticals and resells them to manufacturers and traders (pp. 1, 29).
@@ -249,15 +251,15 @@ These are the RHP's listed peers at the closes of 11-Nov-2026, on diluted FY26 E
 
 P/B is price over the RHP's NAV per share. For Deepak Nitrite that gives 3.69x; the RHP prints 3.29x.
 
-**Relative value: Rs 186.5 a share.** This weights two legs 2:1:
-- **P/E leg:** the median P/E (37.3x) on post-issue FY26 EPS of Rs 5.61, **Rs 209.6**;
-- **P/B leg:** the median P/B (3.22x) on post-issue net worth, **Rs 140.4**.
+**Relative value (Neutral): Rs 192.4 a share.** This weights two legs 2:1:
+- **P/E leg:** the median P/E (37.3x) on post-issue FY26 EPS of Rs 5.61 is Rs 209.6. Scaled by the growth factor of **1.04**, it gives **Rs 218.3**. The factor compares our Neutral five-year revenue CAGR of **12.9%** with the 12% house default for peers ((1.129 / 1.12)^5, bounded at 0.75-1.60). It is 0.77 in Bear (6.2% CAGR) and 1.29 in Bull (17.8%).
+- **P/B leg:** the median P/B (3.22x) on post-issue net worth, **Rs 140.4**, not growth-adjusted.
 
 There is no EV/EBITDA leg, because the RHP does not give peers' EBITDA and net debt.
 
 **This is generous to the issuer, and deliberately so.** We use all four RHP peers, as the company does, so the market's pricing of Indian chemicals gets its due weight. But three of the four make chemicals at manufacturing margins. The one distributor, Shiv Texchem, trades at **2.4x earnings and 0.67x book**.
-- **Shiv Texchem alone:** the relative value would be **Rs 18.8** and the Neutral blend **Rs 33.7** (78% below the cap).
-- **The three manufacturers alone:** the relative value would be **Rs 201.0** and the blend **Rs 124.8** (18.4% below).
+- **Shiv Texchem alone:** the relative value would be **Rs 19.2** and the Neutral blend **Rs 38.0** (75% below the cap).
+- **The three manufacturers alone:** the relative value would be **Rs 207.2** and the blend **Rs 169.5** (10.8% above).
 
 The price sits between the two ways the market values chemical earnings, much closer to the manufacturers' end.
 
@@ -265,11 +267,12 @@ At Rs 153: market cap **Rs 1,171.6 cr**; EV about **Rs 1,173.6 cr**; **EV/EBITDA
 
 ### DCF and fair value
 
-- **WACC:** **14.6%** on house inputs:
-  - cost of equity 16.2%: risk-free 6.5%, beta 1.10, ERP 7%, size premium 2% for a market cap near Rs 1,200 cr;
+- **WACC:** **11.6%** on house inputs:
+  - cost of equity 12.5%: risk-free 6.5%, beta 1.0, ERP 6%; no size premium, because the post-issue market cap (Rs 1,172 cr at the cap) is above the Rs 1,000 cr line;
   - pre-tax cost of debt 11% (finance cost on average borrowings, BBB rating);
   - debt weight 20%.
-- **Terminal growth:** 4.5%; the terminal value is **77% of the DCF** (Neutral), because early free cash flow is consumed by working capital.
+- **Terminal growth:** 6%, reached after a five-year fade. Growth steps down from 8% in FY31 to 7.7% in FY32 and 6.3% in FY36, when Neutral revenue is about Rs 5,651 cr and free cash flow about Rs 70 cr. The terminal value is set at FY36 and is **66% of the DCF enterprise value** (Neutral), because early free cash flow is consumed by working capital.
+- **Blend:** 30% DCF and 70% relative (house weights).
 - **Net debt and proceeds:** net debt is **Rs 157.8 cr**:
   - Mar-26 borrowings Rs 288.8 cr, less pledged deposits and cash of Rs 116.2 cr;
   - plus the minority's Rs 14.1 cr in SSOPL;
@@ -277,24 +280,27 @@ At Rs 153: market cap **Rs 1,171.6 cr**; EV about **Rs 1,173.6 cr**; **EV/EBITDA
 
   Net proceeds of Rs 170.7 cr (6% expenses) are credited. Counting pledged deposits as cash is generous by up to Rs 15 a share.
 
-| Scenario | DCF (Rs) | Relative (Rs) | Fair value 50:50 (Rs) | vs Rs 153 | vs Rs 145 |
+| Scenario | DCF (Rs) | Relative (Rs) | Fair value 30:70 (Rs) | vs Rs 153 | vs Rs 145 |
 |---|---:|---:|---:|---:|---:|
-| Bear | 30.4 | 186.5 | 108.5 | -29.1% | -25.2% |
-| Neutral | 48.6 | 186.5 | 117.5 | -23.2% | -18.9% |
-| Bull | 92.7 | 186.5 | 139.6 | -8.7% | -3.7% |
+| Bear | 45.2 | 153.9 | 121.3 | -20.7% | -16.4% |
+| Neutral | 81.8 | 192.4 | 159.2 | +4.0% | +9.8% |
+| Bull | 164.0 | 226.5 | 207.7 | +35.8% | +43.3% |
 
-**Why the methods differ (DCF 74% below relative).**
+The relative value differs by scenario because the P/E leg carries each scenario's growth factor.
+
+**Why the methods differ (DCF 57.5% below relative).**
 - **What a trader earns:** at 2.5% EBITDA margins, a business turning over Rs 2,194 cr earns Rs 55 cr of EBITDA. About 10% of every extra rupee of sales has to be held in working capital.
 - **Cash today:** FY26 free cash flow was **negative (Rs -23.7 cr)**, so no cash-flow multiple can be stated. The price assumes cash generation turns positive and grows.
-- **Margin needed:** in steady state, the price at Rs 153 needs an **EBIT margin of about 9.5%**, against 3.3% achieved in FY26. A distributor has not shown that margin.
+- **Margin needed:** in steady state, the price at Rs 153 needs an **EBIT margin of about 6.0%**, against 3.3% achieved in FY26. A distributor has not shown that margin.
 - **Where the relative leg comes from:** it borrows the 35-46x P/Es that the market pays for manufacturers. The DCF says that, as a distributor, the company's cash flows support far less.
 - **Objects floor:** the fresh issue is a fixed number of shares. At prices below about **Rs 141**, the named objects (Rs 115.4 cr) plus the maximum GCP would not be covered. The band is set where the objects get funded, not where fair value lies; the RED guard in the workbook marks this.
 
 **Sensitivity:**
-- **WACC and growth:** the Neutral DCF ranges from **Rs 39 to Rs 65** across WACC 12.6-16.6% and terminal growth 3.5-5.5%.
-- **Margin:** each point of EBITDA margin moves it by about **Rs 25**.
-- **Working capital:** each 3 points of working-capital intensity moves it by about Rs 12.
-- **Bull reach:** even the Bull DCF (FY26 margin held, 30% growth) is Rs 92.7.
+- **WACC and growth:** the Neutral DCF ranges from **Rs 58 to Rs 155** across WACC 9.6-13.6% and terminal growth 5-7%.
+- **Margin:** each point of EBITDA margin moves it by about **Rs 43**.
+- **Working capital:** each 3 points of working-capital intensity moves it by about Rs 16.
+- **Bull reach:** the Bull DCF (FY26 margin held, 30% growth) is Rs 164.0, the only DCF case above the price.
+- **Peer multiples:** a fall of about 16% in the peers' multiples would take the Neutral value past the -10% line.
 
 ## 8. Areas to watch and growth drivers
 
@@ -320,14 +326,14 @@ At Rs 153: market cap **Rs 1,171.6 cr**; EV about **Rs 1,173.6 cr**; **EV/EBITDA
 
 - **Better:**
   - two more quarters of EBITDA margin at or above 3% with positive CFO;
-  - Altra Agro and Altra Pharma back to FY26 revenue levels;
-  - or a price at or below about **Rs 131** (the Subscribe line).
+  - or Altra Agro and Altra Pharma back to FY26 revenue levels.
 - **Worse:**
   - margin back to 2-2.2% as solvent prices fall;
   - CFO negative again in FY27;
   - a further rise in borrowings;
   - an adverse ruling on the supplier-genuineness cases;
-  - or heavy selling by the unlocked pre-IPO investor.
+  - heavy selling by the unlocked pre-IPO investor;
+  - or a de-rating of the manufacturer peers: multiples about 16% lower would move the call to Neutral.
 
 ### Risks
 
@@ -340,12 +346,13 @@ At Rs 153: market cap **Rs 1,171.6 cr**; EV about **Rs 1,173.6 cr**; **EV/EBITDA
 
 ## 9. Conclusion
 
-**Neutral.** Judged at the **Rs 153 upper band**, the Neutral fair value is **Rs 117.5** (DCF Rs 48.6, relative Rs 186.5, blended 50:50).
-- **Which limb applied:** the fair value is **23.2% below the price**, between the -10% and -30% lines, so the Neutral limb of the call rule applies. The Bull value (Rs 139.6) is also below the price, so that limb does not apply.
-- **At the floor:** at Rs 145 the Neutral value is 18.9% below.
-- **Thresholds:** it would read **Subscribe at about Rs 131 or below**. It would turn to Avoid above about Rs 168.
+**Subscribe.** Judged at the **Rs 153 upper band**, the Neutral fair value is **Rs 159.2** (DCF Rs 81.8, relative Rs 192.4, blended 30:70).
+- **Which limb applied:** the fair value is **4.0% above the price**, inside the -10% line, so the Subscribe limb of the call rule applies. Bull is Rs 207.7 (+35.8%) and Bear Rs 121.3 (-20.7%).
+- **At the floor:** at Rs 145 the Neutral value is 9.8% above.
+- **Thresholds:** the call stays **Subscribe up to about Rs 177**. Above that it would read Neutral, and Avoid only above about Rs 227.
+- **How firm it is:** the value rests on the manufacturers' multiples. The DCF alone is Rs 81.8, 47% below the price; on the one listed distributor's multiples the blend would be Rs 38.0.
 
-Three things decide it:
+Three things to weigh against it:
 - **A trader priced partly as a manufacturer.**
   - **The business:** 96% of sales are traded chemicals at a 2-3.3% EBITDA margin.
   - **The price:** 27.3x post-issue FY26 EPS.

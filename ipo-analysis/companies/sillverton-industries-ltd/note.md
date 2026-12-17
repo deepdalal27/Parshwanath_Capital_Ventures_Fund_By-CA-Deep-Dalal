@@ -14,6 +14,8 @@
 > - **Industry data:** from a CRISIL Intelligence report commissioned and paid for by the company.
 > - **Holding period and GMP:** a 2-3 year hold is assumed. Grey market premium is not used.
 
+> **Method update, 17-Dec-2026.** Re-issued under the recalibrated house valuation model (back-tested on the 15 listed IPOs we covered: the old model sat below market for 14 of 15). Previous call: Avoid (Neutral fair value Rs 45.7); now: Neutral (Rs 58.1). Business analysis and RHP figures are unchanged.
+
 ## 1. Business of the company
 
 Sillverton (formerly Silverton Pulp and Papers, incorporated 1995) makes paper at one site in **Muzaffarnagar, Uttar Pradesh**, mainly from **waste paper and pulp**: writing and printing (W&P) paper, kraft paper, cupstock paper and, since Jan-2026, speciality grades (light-weight coated paper, super-calendered and clay-coated kraft, grease-proof and wet-strength label paper) for flexible packaging. It also runs a small packaged-drinking-water bottling line.
@@ -161,7 +163,7 @@ So the reported P/E is broadly right, but it rests on a year in which profit did
 - **Growth:** the new line gives volume headroom without major new capex (the W&P and speciality line ran at 41% in FY26 and 53% in H1 FY27). The H1 FY27 run-rate (x2) is Rs 1,279 cr, 23% above FY26; Neutral takes 18% for FY27, as H1 includes Rs 17.2 cr of incentive.
 - **Margin:** the Neutral margin is the three-year average, below H1 FY27's 20.4%. Paper prices and waste-paper costs decide which end holds.
 - **Capex:** the model uses Rs 0.55 of capex per rupee of extra revenue, in line with net fixed assets of Rs 580 cr against FY26 revenue of Rs 1,036 cr. Reported FY26 capex of Rs 253.6 cr built capacity ahead of revenue; taken at face value it would imply Rs 6 of capex for every rupee of new revenue.
-- **Projection (Neutral):** revenue about **Rs 1,223 cr in FY27 and Rs 1,741 cr by FY31**, EBITDA Rs 186 cr rising to Rs 265 cr. Free cash flow is **Rs 19 cr in FY27, rising to Rs 77 cr by FY31**, because working capital absorbs much of the profit.
+- **Projection (Neutral):** revenue about **Rs 1,223 cr in FY27 and Rs 1,741 cr by FY31**, EBITDA Rs 186 cr rising to Rs 265 cr. Free cash flow is **Rs 19 cr in FY27, rising to Rs 77 cr by FY31**, because working capital absorbs much of the profit. Beyond FY31, growth fades from 7% to the 6% terminal rate over FY32-36, and free cash flow rises from Rs 84 cr to Rs 119 cr.
 
 These are our scenarios, not company guidance; the RHP gives no forecasts.
 
@@ -181,36 +183,39 @@ The RHP's listed peers, at the NSE close of 27-Nov-2026 (pp. 159-161). The indus
 | **Median** | **23.4** | **1.14** | |
 | **Sillverton at Rs 72** | **19.9 post-issue / 17.4 company basis** | **2.60 (post-issue)** | **18.9%** |
 
-**Relative value: Rs 66.9 a share.** This is the peer median P/E (23.4x) on post-issue FY26 EPS, **Rs 84.6**, weighted 2:1 with the peer median P/B (1.14x) on post-issue net worth, **Rs 31.6**.
+**Relative value: Rs 64.3 a share (Neutral).** This is the peer median P/E (23.4x) on post-issue FY26 EPS (Rs 3.61), scaled by a growth factor of 0.95, **Rs 80.7**, weighted 2:1 with the peer median P/B (1.14x) on post-issue net worth, **Rs 31.6**.
+- **Growth factor:** ((1 + the issuer's five-year revenue growth) / (1 + 12% assumed peer growth))^5, bounded 0.75-1.60; the P/B leg is not adjusted. Neutral growth is 10.9% a year, so the factor is 0.95. It moves with the scenario: Bear 0.75 (the floor; 5.6% growth), relative Rs 52.8; Bull 1.09 (13.9% growth), relative Rs 71.8.
 - **Peers are at trough earnings.** Their P/Es look high because their profits are low (RoNW 3-5%); at normal profits their P/Es would be much lower. Sillverton's P/E of 19.9x is therefore not cheap against a cycle-adjusted peer multiple.
 - **The P/B leg works the other way.** Peers trade near book value because they earn little on it. Sillverton earns 19% on equity, so 1.1x book understates it.
-- **On P/E alone,** the relative value is Rs 84.6, and the blended fair value would be about **Rs 54.5**, still 24% below the cap.
+- **On P/E alone,** the relative value is Rs 80.7 (Neutral, after the growth factor), and the blended fair value would be about **Rs 69.5**, 3.4% below the cap, which would read Subscribe. The P/B leg is what holds the call at Neutral; given the trough-earnings point above, we keep it.
 
 At Rs 72: market cap **Rs 2,023 cr**; EV about Rs 2,120 cr after crediting net proceeds against net debt, **EV/EBITDA 12.7x** FY26.
 
 ### DCF and fair value
 
-- **WACC:** 14.3% on house inputs (risk-free 6.5%, beta 1.10, ERP 7%, size 2%, debt at 9%, 20% debt weight).
-- **Terminal growth:** 4.5%; the terminal value is **84% of the DCF** (Neutral).
+- **WACC:** 11.3% on house inputs (risk-free 6.5%, beta 1.0, equity risk premium 6%; no size premium, as the market cap at the cap, Rs 2,023 cr, is above Rs 1,000 cr; debt at 9%, 20% debt weight).
+- **Terminal growth:** 6%, reached after a five-year fade (FY32-36, growth stepping down from 6.8% to 6.2%); the terminal value is **73% of the DCF** (Neutral).
 - **Net debt and proceeds:** net debt of Rs 336.8 cr (Rs 320.4 cr at Mar-26 plus Rs 16.4 cr still to be spent on the objects) is deducted, and the Rs 240.5 cr net fresh issue is added.
 
-| Scenario | DCF (Rs) | Relative (Rs) | Fair value 50:50 (Rs) | vs Rs 72 | vs Rs 68 |
+| Scenario | DCF (Rs) | Relative (Rs) | Fair value 30:70 (Rs) | vs Rs 72 | vs Rs 68 |
 |---|---:|---:|---:|---:|---:|
-| Bear | 16.9 | 66.9 | 41.9 | -41.8% | -38.3% |
-| Neutral | 24.5 | 66.9 | 45.7 | -36.5% | -32.8% |
-| Bull | 40.4 | 66.9 | 53.7 | -25.5% | -21.1% |
+| Bear | 27.1 | 52.8 | 45.1 | -37.3% | -33.6% |
+| Neutral | 43.6 | 64.3 | 58.1 | -19.3% | -14.6% |
+| Bull | 73.7 | 71.8 | 72.4 | +0.5% | +6.4% |
 
-**Why the methods differ (DCF 63% below relative).**
+Fair value is 30% DCF and 70% relative value (house weights).
+
+**Why the methods differ (DCF 32% below relative).**
 - **Cash, not profit:** at 24% working capital, every Rs 100 of new revenue ties up Rs 24. At 18% growth and a 15% margin, much of the operating profit goes into inventory and receivables, so free cash flow is thin for the first three years.
-- **Cost of capital:** a 14.3% WACC on a commodity business with a 15% margin and terminal ROIC of 16% leaves little value above invested capital.
-- **Peer pricing:** the relative leg takes peers' trough-earnings P/Es as given.
+- **Cost of capital:** an 11.3% WACC on a commodity business with a 15% margin and terminal ROIC of 16% leaves limited value above invested capital.
+- **Peer pricing:** the relative leg takes peers' trough-earnings P/Es as given (scaled by the 0.95 growth factor).
 
 **Sensitivity:**
-- The Neutral DCF ranges from **Rs 18.5 to Rs 35.3** across WACC 12.3-16.3% and terminal growth 3.5-5.5%.
-- One point of EBITDA margin moves it by about Rs 3, and three points of working capital by about Rs 1.5.
-- No reasonable input brings the DCF near the price.
+- The Neutral DCF ranges from **Rs 28.0 to Rs 96.1** across WACC 9.35-13.35% and terminal growth 5-7%.
+- One point of EBITDA margin moves it by about Rs 5.3, and three points of working capital by about Rs 1.9.
+- At the model WACC no terminal growth in that range lifts the DCF above Rs 48; it reaches the price only at a WACC about two points lower (9.35%) with terminal growth of 6% or more.
 
-**Reverse DCF:** FY26 free cash flow was negative, so no implied multiple can be stated. In steady state, Rs 72 needs an EBIT margin of about 36% (against 13.75% in FY26) at the Neutral working capital. In plain words, the price assumes a much better business than the record shows: higher margins than any year to date and a large release of working capital.
+**Reverse DCF:** FY26 free cash flow was negative, so no implied multiple can be stated. In steady state, Rs 72 needs an EBIT margin of about 22% (against 13.75% in FY26) at the Neutral working capital. In plain words, the price assumes a better business than the record shows: higher margins than any year to date. Working capital cannot close the gap on its own; at the Neutral margin it would have to turn negative.
 
 ## 8. Areas to watch and growth drivers
 
@@ -231,7 +236,7 @@ At Rs 72: market cap **Rs 2,023 cr**; EV about Rs 2,120 cr after crediting net p
 
 ### What would change our view
 
-- **Better:** two quarters of CFO above PAT with inventory back below 70 days; a margin above 18% excluding incentives; or a price near Rs 51 (Subscribe line) or Rs 65 (Neutral line).
+- **Better:** two quarters of CFO above PAT with inventory back below 70 days; a margin above 18% excluding incentives; or a price of about Rs 64.5 or below (Subscribe line).
 - **Worse:** a margin back near 13-14% as paper prices weaken; an adverse ruling in the Water Act case; or further related-party purchases.
 
 ### Risks
@@ -244,9 +249,9 @@ At Rs 72: market cap **Rs 2,023 cr**; EV about Rs 2,120 cr after crediting net p
 
 ## 9. Conclusion
 
-**Avoid.** Judged at the **Rs 72 upper band**, the Neutral fair value is **Rs 45.7** (DCF Rs 24.5, relative Rs 66.9, blended 50:50), **36.5% below the price**, beyond the -30% line. The **Bull value of Rs 53.7 is also below the price** (-25.5%), so the Avoid limb of the call rule applies. At the Rs 68 floor the Neutral value is 32.8% below. It would read **Neutral at about Rs 65 or below** and **Subscribe at about Rs 51 or below**.
+**Neutral.** Judged at the **Rs 72 upper band**, the Neutral fair value is **Rs 58.1** (DCF Rs 43.6, relative Rs 64.3, blended 30:70), **19.3% below the price**, between the -10% and -30% lines, so the Neutral limb of the call rule applies. The **Bull value of Rs 72.4 is at the price** (+0.5%), which on its own would also keep the call at Neutral rather than Avoid. At the Rs 68 floor the Neutral value is 14.6% below. It would read **Subscribe at about Rs 64.5 or below**, and Avoid only above about Rs 83.
 
-Three things decide it:
+Three things keep it from Subscribe:
 - **Profit without cash.** FY24-26 CFO was half of PAT, FY26 free cash flow was Rs -220 cr, and working capital doubled to 29% of revenue.
 - **Flat earnings.** FY26 PAT (Rs 101.6 cr) was below FY25 (Rs 103.8 cr) and includes Rs 14.2 cr of a new state incentive. H1 FY27 is better, but it is six months.
 - **What the issue buys.** The money repays debt for projects already built; it does not add capacity. At 19.9x post-issue earnings, the price sits near the peer median, but peer P/Es are inflated by trough profits.

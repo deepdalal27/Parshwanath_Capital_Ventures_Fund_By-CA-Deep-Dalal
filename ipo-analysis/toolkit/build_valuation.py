@@ -30,7 +30,7 @@ def build(path, scenario=2, facts=None):
     cv = wb.active
     cv.title = "Cover"
     title(cv, "Peer Comps & Valuation Model")
-    for i, t in enumerate([
+    lines = [
         "Sheets: Assumptions (only input sheet) > Peers > Relative > DCF > ReverseDCF > Sensitivity > Summary.",
         "Scenario toggle: Assumptions!C5 (1 = Bear, 2 = Neutral, 3 = Bull). Every driver needs a rationale and page cite.",
         "DCF and relative values are shown separately, then blended 30:70 DCF:relative (100% DCF if no listed peers).",
@@ -43,10 +43,11 @@ def build(path, scenario=2, facts=None):
         "",
         "Colours: blue = input | black = formula | green = link | yellow = key cell.",
         sample_banner(facts),
-        "", DISCLAIMER]):
+        "", DISCLAIMER]
+    for i, t in enumerate(lines):
         cv[f"A{i + 4}"] = t
-    cv["A14"].font = F_BOLD
-    cv["A16"].font = F_BOLD
+    for i in (len(lines) - 3, len(lines) - 1):  # sample banner and firm disclaimer, wherever the list ends
+        cv[f"A{i + 4}"].font = F_BOLD
     widths(cv, {"A": 120})
 
     # ------------------------------------------------------------ Assumptions

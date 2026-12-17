@@ -15,6 +15,8 @@
 > - **Industry data:** from a CRISIL Intelligence report commissioned and paid for by the company.
 > - **Holding period and GMP:** a 2-3 year hold is assumed. Grey market premium is not used.
 
+> **Method update, 17-Dec-2026.** Re-issued under the recalibrated house valuation model (back-tested on the 15 listed IPOs we covered: the old model sat below market for 14 of 15). Previous call: Neutral (Neutral fair value Rs 336.6); now: Subscribe (Rs 419.6). Business analysis and RHP figures are unchanged.
+
 ## 1. Business of the company
 
 Carlsberg India (incorporated 2006 as South Asia Breweries) brews and sells beer under licensed Carlsberg Group brands: **Carlsberg, Tuborg, Holsten and Kronenbourg 1664 Blanc**. It does not own these brands. It holds exclusive Indian licences from Carlsberg South Asia (CSAPL) and Carlsberg Breweries A/S (pp. 22-23).
@@ -238,12 +240,12 @@ These are the RHP's listed peers at the NSE close of 10-Dec-2026, on diluted FY2
 | **Median (used)** | **71.6** | **10.00** | | | |
 | **Carlsberg India at Rs 425** | **45.8** | **11.00 (on total equity)** | **24.9%** | **18.2%** | |
 
-**Relative value: Rs 571.4 a share.** This weights two legs 2:1:
-- **P/E leg:** the median P/E (71.6x) on FY26 EPS, **Rs 664.0**;
-- **P/B leg:** the median P/B (10.0x) on net worth, **Rs 386.2**.
+**Relative value (Neutral): Rs 540.3 a share.** This weights two legs 2:1:
+- **P/E leg:** the median P/E (71.6x) on FY26 EPS is Rs 664.0. Scaled by the growth factor of **0.93**, it gives **Rs 617.3**. The factor compares our Neutral five-year revenue CAGR of **10.4%** with the 12% house default for peers ((1.104 / 1.12)^5, bounded at 0.75-1.60). It is 0.77 in Bear (6.4% CAGR) and 1.04 in Bull (13.0%).
+- **P/B leg:** the median P/B (10.0x) on net worth, **Rs 386.2**, not growth-adjusted.
 
 There is no EV/EBITDA leg, because the RHP does not give peers' EBITDA and net debt.
-- **Why only two peers:** Radico and Allied are IMFL distillers with ageing inventory and ENA costs; their 100x+ P/Es price a different growth story. With all four peers, the relative value would be **Rs 741.7**. With United Breweries alone it would be **Rs 613.3**.
+- **Why only two peers:** Radico and Allied are IMFL distillers with ageing inventory and ENA costs; their 100x+ P/Es price a different growth story. With all four peers, the Neutral relative value would be **Rs 701.5**. With United Breweries alone it would be **Rs 577.1**.
 - **United Breweries' P/E sits on low earnings.** At 83x on a 9% EBITDA margin, it is not a multiple to apply to a business earning 18%. On market cap to net revenue, United Breweries is about **3.7x** and Carlsberg India at Rs 425 is **6.3x**.
 - **Not cheap against peers:** Carlsberg's lower P/E reflects higher margins, not a lower price for its sales.
 
@@ -251,27 +253,30 @@ At Rs 425: market cap **Rs 24,485 cr**; EV about **Rs 23,335 cr** after Rs 1,150
 
 ### DCF and fair value
 
-- **WACC:** **14.2%** on house inputs (risk-free 6.5%, beta 1.10, ERP 7%). The size premium is 0 and the debt weight 0 for a debt-free company with a Rs 24,485 cr market cap.
-- **Terminal growth:** 4.5%; the terminal value is **68% of the DCF** (Neutral).
+- **WACC:** **12.5%** on house inputs (risk-free 6.5%, beta 1.0, ERP 6%). The size premium is 0 (it applies only below a Rs 1,000 cr market cap) and the debt weight 0 for a debt-free company with a Rs 24,485 cr market cap.
+- **Terminal growth:** 6%, reached after a five-year fade. Growth steps down from 8% in FY31 to 7.7% in FY32 and 6.3% in FY36, when Neutral revenue is about Rs 20,014 cr and free cash flow about Rs 819 cr. The terminal value is set at FY36 and is **57% of the DCF enterprise value** (Neutral).
 - **Net debt and proceeds:** net cash of Rs 1,150 cr at Mar-26 is added (cash rose to Rs 1,766 cr by Sep-26, but the FY26 base is kept). Nothing is credited for proceeds: it is an OFS.
+- **Blend:** 30% DCF and 70% relative (house weights).
 
-| Scenario | DCF (Rs) | Relative (Rs) | Fair value 50:50 (Rs) | vs Rs 425 | vs Rs 404 |
+| Scenario | DCF (Rs) | Relative (Rs) | Fair value 30:70 (Rs) | vs Rs 425 | vs Rs 404 |
 |---|---:|---:|---:|---:|---:|
-| Bear | 76.0 | 571.4 | 323.7 | -23.8% | -19.9% |
-| Neutral | 101.9 | 571.4 | 336.6 | -20.8% | -16.7% |
-| Bull | 128.1 | 571.4 | 349.7 | -17.7% | -13.4% |
+| Bear | 95.6 | 471.2 | 358.5 | -15.6% | -11.3% |
+| Neutral | 138.0 | 540.3 | 419.6 | -1.3% | +3.9% |
+| Bull | 182.0 | 590.8 | 468.2 | +10.2% | +15.9% |
 
-**Why the methods differ (DCF 82% below relative).** The market prices Indian alcobev earnings at 60-100x; a cash-flow model at a 14.2% cost of capital does not. The divergence comes down to four points:
-- **Growth needed:** at Rs 425 the price is **51.7 times FY26 free cash flow**. In perpetuity, that needs free-cash-flow growth of about **12.0% a year** (we assume 4.5% terminal), or a WACC of about **6.5%** (we use 14.2%), or an EBIT margin of about **39% of gross revenue** (7.2% in FY26).
+The relative value differs by scenario because the P/E leg carries each scenario's growth factor.
+
+**Why the methods differ (DCF 74.5% below relative).** The market prices Indian alcobev earnings at 60-100x; a cash-flow model at a 12.5% cost of capital does not. The divergence comes down to four points:
+- **Growth needed:** at Rs 425 the price is **51.7 times FY26 free cash flow**. In perpetuity, that needs free-cash-flow growth of about **10.4% a year** (we assume 6% terminal), or a WACC of about **8.0%** (we use 12.5%), or an EBIT margin of about **27% of gross revenue** (7.2% in FY26).
 - **Excise leaves little margin:** more than half of every rupee of gross revenue goes to the state. A 7-8% margin on gross revenue leaves modest cash per rupee of sales, however strong the brand.
 - **Licensed, not owned:** the brand economics sit with the licensor, and royalty can be reset at renewal.
-- **Peer pricing:** the relative leg accepts sector multiples as given. The DCF says those multiples assume growth well above CRISIL's 9.5-10.5%.
+- **Peer pricing:** the relative leg accepts sector multiples as given. The DCF says those multiples assume growth like CRISIL's 9.5-10.5% lasting indefinitely, not fading to 6%.
 
 **Sensitivity:**
-- The Neutral DCF ranges from **Rs 85 to Rs 133** across WACC 12.2-16.2% and terminal growth 3.5-5.5%.
-- One point of EBITDA margin on gross revenue (about 2.2 points on net revenue) moves it by about Rs 14.
+- The Neutral DCF ranges from **Rs 106 to Rs 220** across WACC 10.5-14.5% and terminal growth 5-7%.
+- One point of EBITDA margin on gross revenue (about 2.2 points on net revenue) moves it by about Rs 20.
 - No reasonable input brings the DCF near the price.
-- **The fair value rests on the relative leg:** with all four RHP peers, the Neutral blended value would be about **Rs 422**, within 1% of the cap.
+- **The fair value rests on the relative leg:** with all four RHP peers, the Neutral blended value would be about **Rs 532** (25% above the cap); with United Breweries alone, about **Rs 445**. A de-rating of about 10% in the two peers' multiples would take the Neutral value below the -10% line.
 
 ## 8. Areas to watch and growth drivers
 
@@ -295,12 +300,12 @@ At Rs 425: market cap **Rs 24,485 cr**; EV about **Rs 23,335 cr** after Rs 1,150
 
 - **Better:**
   - net revenue growth above 15% with the EBITDA margin back above 18% of net revenue;
-  - a longer licence term or a royalty fixed in the articles or approved by public shareholders;
-  - or a price near **Rs 374** (the Subscribe line).
+  - or a longer licence term or a royalty fixed in the articles or approved by public shareholders.
 - **Worse:**
   - a royalty increase or new group charges;
   - a prolonged Alwar shutdown or another state excise shock;
-  - or EBITDA margins stuck near H1 FY27's 16%.
+  - EBITDA margins stuck near H1 FY27's 16%;
+  - or a de-rating of United Breweries and United Spirits: multiples about 10% lower would take the Neutral value to about **Rs 382**, past the -10% line (a Neutral call).
 
 ### Risks
 
@@ -313,15 +318,16 @@ At Rs 425: market cap **Rs 24,485 cr**; EV about **Rs 23,335 cr** after Rs 1,150
 
 ## 9. Conclusion
 
-**Neutral.** Judged at the **Rs 425 upper band**, the Neutral fair value is **Rs 336.6** (DCF Rs 101.9, relative Rs 571.4, blended 50:50).
-- **Which limb applied:** the fair value is **20.8% below the price**, between the -10% and -30% lines, so the Neutral limb of the call rule applies. The Bull value (Rs 349.7) is also below the price, so the Bull limb does not apply.
-- **At the floor:** at Rs 404, the Neutral value is 16.7% below.
-- **Thresholds:** it would read **Subscribe at about Rs 374 or below**. It would turn to Avoid only above about Rs 481.
+**Subscribe.** Judged at the **Rs 425 upper band**, the Neutral fair value is **Rs 419.6** (DCF Rs 138.0, relative Rs 540.3, blended 30:70).
+- **Which limb applied:** the fair value is **1.3% below the price**, inside the -10% line, so the Subscribe limb of the call rule applies. Bull is Rs 468.2 (+10.2%) and Bear Rs 358.5 (-15.6%).
+- **At the floor:** at Rs 404, the Neutral value is 3.9% above.
+- **Thresholds:** the call stays **Subscribe up to about Rs 466**. Above that it would read Neutral, and Avoid only above about Rs 599.
+- **How firm it is:** the value leans on the peers' P/E. The DCF alone is Rs 138.0, 67.5% below the price, and a 10% de-rating of the two peers would move the call to Neutral.
 
 Three things decide it:
-- **A good business at a full price.**
+- **A good business, priced close to our value.**
   - **Strengths:** net revenue +13-16% a year, EBITDA 18% of net revenue, no debt, cash-backed profit and a 19-20% Mainstream share.
-  - **Price:** at 45.8x FY26 EPS (48.0x adjusted; about 50x excluding cash and its interest), the price already assumes growth well above the market's 9.5-10.5%.
+  - **Price:** 45.8x FY26 EPS (48.0x adjusted; about 50x excluding cash and its interest), below the two peers' 60-83x. On cash flow alone, the price needs free cash flow to grow about 10.4% a year in perpetuity, against our 6% terminal rate.
 - **The brand belongs to the seller's group.**
   - **Royalty:** it is 1.8% only under a five-year side letter, against contractual rates of 3.5-5%.
   - **Free services:** group IT support was free until this year.

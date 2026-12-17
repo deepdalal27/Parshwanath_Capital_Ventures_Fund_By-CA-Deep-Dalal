@@ -40,8 +40,8 @@
     "floor": 68.0,
     "cap": 72.0
   },
-  "call": "Avoid",
-  "headline": "A Muzaffarnagar maker of writing-and-printing, kraft and cupstock paper from waste paper (FY26 revenue Rs 1,036 cr, +3.8%; PAT Rs 101.6 cr) asking 19.9x FY26 earnings on post-issue shares (company's own P/E 17.4x) after a debt-funded expansion that pushed working capital to 29% of revenue; fair value Rs 45.7 (Neutral), 36.5% below the Rs 72 cap.",
+  "call": "Neutral",
+  "headline": "A Muzaffarnagar maker of writing-and-printing, kraft and cupstock paper from waste paper (FY26 revenue Rs 1,036 cr, +3.8%; PAT Rs 101.6 cr) asking 19.9x FY26 earnings on post-issue shares (company's own P/E 17.4x) after a debt-funded expansion that pushed working capital to 29% of revenue; fair value Rs 58.1 (Neutral), 19.3% below the Rs 72 cap.",
   "red_flags": [
     "Revenue Rs 879.6 / 998.4 / 1,036.2 cr FY24-26 (+13.5%, +3.8%); PAT Rs 88.6 / 103.8 / 101.6 cr, flat for two years (pp. 73-77)",
     "Cumulative CFO Rs 147.5 cr vs PAT Rs 294.0 cr FY24-26 (50%); inventory days 53 to 120 in FY26 (pp. 73-77, 163)",
@@ -94,9 +94,9 @@
     "Related-party capex & subsidiaries",
     "Objects arithmetic as price floor"
   ],
-  "analysed_on": "2026-12-13",
+  "analysed_on": "2026-12-17",
   "business_stage": "Established and expanding (25+ years; capacity raised 33% to 3.6 lakh MTPA in Jan-2026; FY26 revenue +3.8%, H1 FY27 run-rate about +23%)",
-  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the upper band of Rs 72 (as announced by the company and reported): Neutral fair value Rs 45.7 (DCF Rs 24.5 and relative Rs 66.9 blended 50:50) is 36.5% below the price, beyond -30%, and the Bull value Rs 53.7 is also below the price (-25.5%), so Avoid. At the Rs 68 floor the Neutral value is 32.8% below. It would read Neutral at about Rs 65 or below and Subscribe at about Rs 51 or below. The DCF is low because working capital (24% of revenue in Neutral) and a 14.3% cost of capital absorb most of the cash; on the peer P/E alone (23.4x median) the relative value is about Rs 85, and the blended value would still be about Rs 54.5 (24% below). No material issue under the Fund's rules.",
+  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the upper band of Rs 72 (as announced by the company and reported): Neutral fair value Rs 58.1 (DCF Rs 43.6 and relative Rs 64.3 blended 30:70) is 19.3% below the price, between -10% and -30%, so Neutral; the Bull value Rs 72.4 is at the price (+0.5%), which on its own would also rule out Avoid. At the Rs 68 floor the Neutral value is 14.6% below. It would read Subscribe at about Rs 64.5 or below, and Avoid only above about Rs 83. The DCF is held down by working capital (24% of revenue in Neutral) at an 11.3% cost of capital; the relative value scales the peer median P/E (23.4x) by a growth factor of 0.95 (Neutral revenue growth 10.9% a year against 12% assumed peer growth) and weights it 2:1 with the peer median P/B (1.14x, trough). On the P/E leg alone the blended value would be about Rs 69.5 (3.4% below the cap); the P/B leg keeps the call at Neutral. Re-issued 17-Dec-2026 under the recalibrated house model (previously Avoid at Rs 45.7). No material issue under the Fund's rules.",
   "reference_note": "Band Rs 68-72, lot 208 (company announcement as reported; RHP prints [●]). At Rs 72: 28.10 crore shares after the issue (24.55 crore pre-issue + 3.55 crore fresh), market cap Rs 2,023 cr; P/E 19.9x FY26 PAT on post-issue shares; company's own P/E 17.4x (pre-issue shares, EPS Rs 4.14); P/B 2.6x post-issue net worth; EV/EBITDA 12.7x FY26.",
   "files": {
     "screening": "SILLVERTON_INDUSTRIES_LT_01_Screening.xlsx",
@@ -107,31 +107,31 @@
   },
   "model": {
     "bear": {
-      "dcf": 16.9198,
-      "relative": 66.9477,
-      "blended": 41.9337,
-      "upside_floor": -0.3833,
-      "upside_cap": -0.4176
+      "dcf": 27.1214,
+      "relative": 52.8466,
+      "blended": 45.1291,
+      "upside_floor": -0.3363,
+      "upside_cap": -0.3732
     },
     "neutral": {
-      "dcf": 24.4504,
-      "relative": 66.9477,
-      "blended": 45.699,
-      "upside_floor": -0.328,
-      "upside_cap": -0.3653
+      "dcf": 43.5851,
+      "relative": 64.3112,
+      "blended": 58.0934,
+      "upside_floor": -0.1457,
+      "upside_cap": -0.1931
     },
     "flags": [
-      "AMBER: DCF and relative diverge by -63.5% - the divergence is the finding; name its cause",
-      "AMBER: TV above 75% of EV - DCF is mostly a terminal guess"
+      "AMBER: DCF and relative diverge by -32.2% - the divergence is the finding; name its cause"
     ],
     "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
     "objects_floor": null,
     "bull": {
-      "dcf": 40.3696,
-      "relative": 66.9477,
-      "blended": 53.6586,
-      "upside_floor": -0.2109,
-      "upside_cap": -0.2547
+      "dcf": 73.7377,
+      "relative": 71.7976,
+      "blended": 72.3797,
+      "upside_floor": 0.0644,
+      "upside_cap": 0.0053
     }
-  }
+  },
+  "first_analysed_on": "2026-12-13"
 }

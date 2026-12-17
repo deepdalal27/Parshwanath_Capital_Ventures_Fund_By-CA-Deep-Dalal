@@ -49,32 +49,30 @@
   },
   "model": {
     "bear": {
-      "dcf": 30.4095,
-      "relative": 186.5143,
-      "blended": 108.4619,
-      "upside_floor": -0.252,
-      "upside_cap": -0.2911
+      "dcf": 45.1737,
+      "relative": 153.8651,
+      "blended": 121.2577,
+      "upside_floor": -0.1637,
+      "upside_cap": -0.2075
     },
     "neutral": {
-      "dcf": 48.55,
-      "relative": 186.5143,
-      "blended": 117.5321,
-      "upside_floor": -0.1894,
-      "upside_cap": -0.2318
+      "dcf": 81.7638,
+      "relative": 192.3672,
+      "blended": 159.1862,
+      "upside_floor": 0.0978,
+      "upside_cap": 0.0404
     },
     "flags": [
-      "AMBER: DCF and relative diverge by -74.0% - the divergence is the finding; name its cause",
-      "RED: objects floor sits above blended fair value",
-      "AMBER: TV above 75% of EV - DCF is mostly a terminal guess"
+      "AMBER: DCF and relative diverge by -57.5% - the divergence is the finding; name its cause"
     ],
     "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
     "objects_floor": 140.8724,
     "bull": {
-      "dcf": 92.7297,
-      "relative": 186.5143,
-      "blended": 139.622,
-      "upside_floor": -0.0371,
-      "upside_cap": -0.0874
+      "dcf": 163.9917,
+      "relative": 226.4878,
+      "blended": 207.739,
+      "upside_floor": 0.4327,
+      "upside_cap": 0.3578
     }
   },
   "counts": {
@@ -88,9 +86,9 @@
     "Related-party capex & subsidiaries",
     "Objects arithmetic as price floor"
   ],
-  "analysed_on": "2026-12-14",
-  "call": "Neutral",
-  "headline": "A fast-growing chemicals trader (not a pharma maker) earning 2-3.3% EBITDA margins, whose growth has so far consumed cash; at 27.3x post-issue FY26 EPS the price leans on manufacturers' multiples while the one listed distributor trades at 2.4x; Neutral fair value Rs 117.5, 23.2% below Rs 153.",
+  "analysed_on": "2026-12-17",
+  "call": "Subscribe",
+  "headline": "A fast-growing chemicals trader (not a pharma maker) earning 2-3.3% EBITDA margins, whose growth has so far consumed cash; at 27.3x post-issue FY26 EPS the price leans on manufacturers' multiples while the one listed distributor trades at 2.4x; Neutral fair value Rs 159.2, 4.0% above Rs 153, resting on those manufacturers' multiples (the DCF alone is Rs 81.8).",
   "red_flags": [
     "96% of FY26 sales are traded chemicals: EBITDA margin 2.0-3.3%, PAT margin 1-2%; FY26 profit tripled on a margin step-up only one year and one quarter old",
     "Cumulative FY24-26 CFO Rs -31.3 cr against consolidated PAT Rs 75.5 cr; borrowings up from Rs 147 cr to Rs 289 cr; finance cost 44% of FY26 EBITDA",
@@ -132,6 +130,7 @@
     "source": "Anchor bidding 16-Dec-2026; allocation not yet published"
   },
   "business_stage": "Scaling, profitable but cash-hungry trading business moving into manufacturing",
-  "call_basis": "Upper band Rs 153: Neutral fair value Rs 117.5 (-23.2%), between the -10% and -30% lines; Bull Rs 139.6 also below price. Subscribe at about Rs 131 or below; Avoid above about Rs 168.",
-  "reference_note": "Rs 145-153 and lot 90 as announced by the company and reported (Chittorgarh, IPO Guru); RHP prints [●]"
+  "call_basis": "Upper band Rs 153: Neutral fair value Rs 159.2 (+4.0%; DCF Rs 81.8, relative Rs 192.4, blended 30:70), inside the -10% line, so the Subscribe limb applies; Bull Rs 207.7 (+35.8%), Bear Rs 121.3 (-20.7%). At the Rs 145 floor the Neutral value is 9.8% above. It would read Neutral above about Rs 177 and Avoid only above about Rs 227. The value rests on manufacturers' multiples (DCF 57.5% below relative); on the one listed distributor's multiples the blend would be Rs 38.0.",
+  "reference_note": "Rs 145-153 and lot 90 as announced by the company and reported (Chittorgarh, IPO Guru); RHP prints [●]",
+  "first_analysed_on": "2026-12-14"
 }
