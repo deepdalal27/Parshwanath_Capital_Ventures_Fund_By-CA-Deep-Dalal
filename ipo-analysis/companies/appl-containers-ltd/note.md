@@ -13,6 +13,8 @@
 > - **Other sources:** the band and lot only. The industry data is from an ICRA Analytics report commissioned and paid for by the company.
 > - **Holding period:** 2-3 years (assumed). **Grey market premium not used.**
 
+> **Method update, 17-Dec-2026.** Re-issued under the recalibrated house valuation model (back-tested on the 15 listed IPOs we covered: the old model sat below market for 14 of 15). Previous call: Avoid (Neutral fair value Rs 375.1); now: Avoid (Rs 555.2). Business analysis and RHP figures are unchanged.
+
 ## 1. Business of the company
 
 APPL Containers makes **steel shipping containers** at one plant in Bhavnagar, Gujarat. The plant was set up in 2021 on 59,115 sq m and can build **15,000 containers a year** (pp. 248-249).
@@ -276,9 +278,11 @@ These are the RHP's two listed peers at the closes of 19-Nov-2026, on diluted FY
 | **Median (used)** | | **44.8** | **5.70** | | |
 | **APPL at Rs 819** | Containers and machinery | **77.8 (post-issue); 69.8 (pre)** | **6.5** | **16.8%** | |
 
-**Relative value: Rs 553.0 a share.** This weights two legs 2:1:
-- **P/E leg:** the median P/E (44.8x) on post-issue FY26 EPS of Rs 10.52, **Rs 471.3**;
-- **P/B leg:** the median P/B (5.70x) on post-issue net worth of Rs 125.8 a share, **Rs 716.3**.
+**Relative value: Rs 665.1 a share (Neutral).** This weights two legs 2:1:
+- **P/E leg:** the median P/E (44.8x) on post-issue FY26 EPS of Rs 10.52 is Rs 471.3. It is scaled by a **growth factor of 1.36**: the Neutral case grows revenue 19.0% a year for five years against 12% assumed for listed peers (the house default), and (1.190 / 1.12)^5 = 1.36. That gives **Rs 639.4**;
+- **P/B leg:** the median P/B (5.70x) on post-issue net worth of Rs 125.8 a share, **Rs 716.5** (not growth-scaled).
+
+The growth factor follows the scenario: 0.86 in the Bear case (8.7% growth) and capped at 1.60 in the Bull case (28.1%). The relative value is therefore **Rs 509.9 Bear and Rs 741.6 Bull**. Most of the Neutral growth is recovery from the FY26 trough: year-5 revenue of Rs 281 cr is still below FY25's Rs 325.8 cr. Here the factor pays the peer multiple for a rebound in volumes, not for growth beyond the one-order peak.
 
 There is no EV/EBITDA leg, because the RHP does not give peers' EBITDA and net debt.
 
@@ -288,30 +292,30 @@ There is no EV/EBITDA leg, because the RHP does not give peers' EBITDA and net d
 
 ### DCF and fair value
 
-- **WACC:** **14.5%** on house inputs (cost of equity with a size premium for a Rs 1,200 cr market cap; pre-tax cost of debt 10%, the rate on bank loans).
-- **Terminal growth:** 4.5%; the terminal value is **61% of the DCF** (Neutral).
+- **WACC:** **11.5%** on house inputs: cost of equity 12.5% (6.5% risk-free plus a 6% equity premium; no size premium, because the market cap at the cap is Rs 1,225 cr, above the Rs 1,000 cr line), pre-tax cost of debt 10% (the rate on bank loans) and 20% debt.
+- **Terminal growth:** 6%, reached after a five-year fade (FY32-36) in which growth steps down from the year-5 rate of 8%. The terminal value is **55% of the EV** (Neutral).
 - **Net debt:** **Rs 15.3 cr** = Mar-26 borrowings Rs 24.2 cr, less cash and deposits Rs 0.5 cr and mutual funds Rs 8.4 cr.
 - **Proceeds:** net proceeds of Rs 94.7 cr (6% expenses) are credited.
 - **Not counted as cash:** the Rs 14.0 cr of unsecured loans to others (Rs 21.1 cr at Jun-26) and Rs 4.3 cr of unlisted shares. Together they are worth about Rs 12 a share if fully recoverable.
 
-| Scenario | DCF (Rs) | Relative (Rs) | Fair value 50:50 (Rs) | vs Rs 819 | vs Rs 774 |
+| Scenario | DCF (Rs) | Relative (Rs) | Fair value 30:70 (Rs) | vs Rs 819 | vs Rs 774 |
 |---|---:|---:|---:|---:|---:|
-| Bear | 111.7 | 553.0 | 332.4 | -59.4% | -57.1% |
-| Neutral | 197.2 | 553.0 | 375.1 | -54.2% | -51.5% |
-| Bull | 308.7 | 553.0 | 430.9 | -47.4% | -44.3% |
+| Bear | 145.1 | 509.9 | 400.5 | -51.1% | -48.3% |
+| Neutral | 298.8 | 665.1 | 555.2 | -32.2% | -28.3% |
+| Bull | 518.0 | 741.6 | 674.5 | -17.6% | -12.9% |
 
-**Why the methods differ (DCF 64% below relative).**
+**Why the methods differ (DCF 55% below relative).**
 - **What the business earns now:** FY26 NOPAT was about **Rs 14 cr**. Even the Neutral case's year-5 EBITDA of Rs 54 cr is below FY25.
-- **Where the relative leg comes from:** it borrows a 45x P/E and a 5.7x P/B from two listed peers. Jupiter Wagons is a Rs 2,900 cr rail-equipment group; Kalyani Cast-Tech earns a 20.9% RoNW. The market's pricing of the sector is given half the weight.
+- **Where the relative leg comes from:** it borrows a 45x P/E and a 5.7x P/B from two listed peers. Jupiter Wagons is a Rs 2,900 cr rail-equipment group; Kalyani Cast-Tech earns a 20.9% RoNW. The market's pricing of the sector carries 70% of the weight, and the P/E leg is raised 36% for the expected recovery.
 - **Cash today:** FY26 free cash flow was **negative** (CFO Rs 14.3 cr against capex Rs 26.3 cr, including the land from the promoters). No cash-flow multiple can be stated.
-- **Reverse DCF:** at Rs 819 the price needs steady-state NOPAT of about **Rs 152 cr**, at 18% ROIC and 4.5% growth. That is about **11x FY26** and 2.9x FY25. At a 17% EBIT margin it means revenue of about **Rs 1,180 cr**: 10x FY26 and 3.6x the one-order peak, from a plant that ran at 50% utilisation in that peak.
+- **Reverse DCF:** at Rs 819 the price needs steady-state NOPAT of about **Rs 89 cr**, at 18% ROIC and 6% growth. That is about **6.4x FY26**. At a 17% EBIT margin it means revenue of about **Rs 700 cr**: 6x FY26 and 2.1x the one-order peak, from a plant that ran at 50% utilisation in that peak.
 - **Objects floor:** at prices below about **Rs 837**, the named objects (Rs 71.0 cr) plus a full 25% GCP would not be covered. The band therefore funds the named objects with GCP below the ceiling. The RED guard in the workbook marks this mechanical point; it is not a valuation support.
 
 **Sensitivity:**
-- **WACC and growth:** the Neutral DCF ranges from **Rs 172 to Rs 241** across WACC 12.5-16.5% and terminal growth 3.5-5.5%.
-- **Working capital and margin:** across 11-23% working capital and 17.2-21.2% EBITDA margin it stays between about Rs 170 and Rs 225.
+- **WACC and growth:** the Neutral DCF ranges from **Rs 233 to Rs 504** across WACC 9.5-13.5% and terminal growth 5-7%.
+- **Working capital and margin:** across 11-23% working capital and 17.2-21.2% EBITDA margin it stays between about Rs 255 and Rs 342.
 
-No reasonable DCF input brings the blend near Rs 819.
+No reasonable DCF input brings the blend to Rs 819. The most favourable corner of the first grid (Rs 504) gives a Neutral blend of about Rs 617, still 25% below the cap.
 
 ## 8. Areas to watch and growth drivers
 
@@ -335,7 +339,7 @@ No reasonable DCF input brings the blend near Rs 819.
 - **Delivery and profit:** FY27 revenue above **Rs 250 cr** with EBITDA margin at or above 19%. That would show the order book converting at FY25-like scale without one customer.
 - **New tenders:** order inflow that keeps the book at or above **Rs 200 cr** after FY27 deliveries.
 - **Treasury:** the unsecured third-party loans recovered, or the borrowers and terms disclosed.
-- **Price:** at about **Rs 417 or below**, the Neutral value would be within 10% of the price.
+- **Price:** at about **Rs 607 or below**, the Neutral value would be within 10% of the price. Below about Rs 668 the market cap falls under Rs 1,000 cr and the house size premium applies, which lowers the Neutral value to Rs 546.5. Up to about **Rs 793**, which includes the Rs 774 floor, the call would be Neutral.
 
 ### Risks
 - A large order that slips or carries damages can erase a year's profit.
@@ -345,11 +349,11 @@ No reasonable DCF input brings the blend near Rs 819.
 
 ## 9. Conclusion
 
-**Call: Avoid**, judged at the upper band of **Rs 819**. The Avoid limb applies:
-- the **Neutral fair value of Rs 375.1** is 54.2% below the price, more than 30%;
-- the **Bull value of Rs 430.9** is also below it (-47.4%).
+**Call: Avoid**, judged at the upper band of **Rs 819**. The Avoid limb applies, narrowly:
+- the **Neutral fair value of Rs 555.2** is 32.2% below the price, just beyond the 30% line;
+- the **Bull value of Rs 674.5** is also below it (-17.6%).
 
-The fair value range is Rs 332-431.
+The fair value range is Rs 400-675. At the Rs 774 floor the Neutral value is 28.3% below the price, and the call would be Neutral.
 
 **What decides it:**
 1. **Which year is the base.**
@@ -360,7 +364,7 @@ The fair value range is Rs 332-431.
 
 **Balance:** cash conversion is sound, debt is low and the industry has a new subsidy scheme. These are real strengths, but not at this price.
 
-**Price points:** Subscribe would need about Rs 417; between about Rs 431 and Rs 536 the call would be Neutral.
+**Price points:** Subscribe would need about Rs 607; between about Rs 607 and Rs 793 the call would be Neutral.
 
 ## Appendix A: Offer, anchor book and lock-ins
 

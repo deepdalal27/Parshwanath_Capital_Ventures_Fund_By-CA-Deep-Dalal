@@ -49,8 +49,8 @@
   "business_stage": "Scaling: a 35-year-old regional chain moving from eight hotels (459 keys) to a funded and leased pipeline of over 1,200 keys by 2030",
   "reference_note": "Rs 255-268 and lot 55 as announced by the company and reported (Business Standard, Kotak Neo, Chittorgarh); RHP prints [●]",
   "call": "Avoid",
-  "call_basis": "Upper band Rs 268: Neutral fair value Rs 101.9 (-62.0%), more than 30% below the price, and Bull Rs 108.9 (-59.4%) also below it, so the Avoid limb applies. Subscribe would need about Rs 113 or below; Neutral would apply between about Rs 113 and Rs 146.",
-  "headline": "The largest hotel group in the Seven Sister States, with a 39.5% EBITDA margin and a funded plan to more than double its rooms; at Rs 268 the price is 91.5x post-issue FY26 EPS (78.8x on the company's basis) against a peer median of 45.7x for national chains many times its size; Neutral fair value Rs 102, 62% below the cap.",
+  "call_basis": "Upper band Rs 268: Neutral fair value Rs 128.1 (-52.2%), more than 30% below the price, and Bull Rs 155.7 (-41.9%) also below it, so the Avoid limb applies. Subscribe would need about Rs 118 or below; Neutral would apply between about Rs 118 and Rs 169 (the fresh issue is a fixed amount, so the share count moves with the price; both points allow for it). Re-issued 17-Dec-2026 under the recalibrated house model (previous Neutral value Rs 101.9, also Avoid).",
+  "headline": "The largest hotel group in the Seven Sister States, with a 39.5% EBITDA margin and a funded plan to more than double its rooms; at Rs 268 the price is 91.5x post-issue FY26 EPS (78.8x on the company's basis) against a peer median of 45.7x for national chains many times its size; Neutral fair value Rs 128, 52% below the cap.",
   "red_flags": [
     "P/E 91.5x post-issue FY26 EPS (company basis 78.8x) against the RHP peers' 33-62x (median 45.7x); EV/EBITDA about 32.5x FY26 including leases",
     "Revenue Rs 89.9 / 118.0 / 131.3 cr FY24-26 (+20.8% a year); EBITDA margin 39.5% in FY26; owners' PAT Rs 19.7 cr, flat on FY25",
@@ -94,31 +94,31 @@
   },
   "model": {
     "bear": {
-      "dcf": 36.2857,
-      "relative": 156.4106,
-      "blended": 96.3482,
-      "upside_floor": -0.6222,
-      "upside_cap": -0.6405
+      "dcf": 46.757,
+      "relative": 134.0956,
+      "blended": 107.894,
+      "upside_floor": -0.5769,
+      "upside_cap": -0.5974
     },
     "neutral": {
-      "dcf": 47.3157,
-      "relative": 156.4106,
-      "blended": 101.8632,
-      "upside_floor": -0.6005,
-      "upside_cap": -0.6199
+      "dcf": 71.8425,
+      "relative": 152.1989,
+      "blended": 128.092,
+      "upside_floor": -0.4977,
+      "upside_cap": -0.522
     },
     "flags": [
-      "AMBER: DCF and relative diverge by -69.7% - the divergence is the finding; name its cause",
+      "AMBER: DCF and relative diverge by -52.8% - the divergence is the finding; name its cause",
       "AMBER: TV above 75% of EV - DCF is mostly a terminal guess"
     ],
     "reverse_dcf": "The price asks the business to deliver 185.2 times its current free cash flow, in perpetuity.",
     "objects_floor": null,
     "bull": {
-      "dcf": 61.3959,
-      "relative": 156.4106,
-      "blended": 108.9033,
-      "upside_floor": -0.5729,
-      "upside_cap": -0.5936
+      "dcf": 107.5949,
+      "relative": 176.274,
+      "blended": 155.6703,
+      "upside_floor": -0.3895,
+      "upside_cap": -0.4191
     }
   },
   "counts": {
@@ -132,5 +132,6 @@
     "Customer / supplier / geographic concentration",
     "Contingent liabilities"
   ],
-  "analysed_on": "2026-12-15"
+  "analysed_on": "2026-12-17",
+  "first_analysed_on": "2026-12-15"
 }

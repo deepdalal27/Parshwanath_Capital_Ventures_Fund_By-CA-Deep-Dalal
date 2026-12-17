@@ -1,7 +1,7 @@
 {
  "slug": "ujin-pharma-ltd",
  "company": "Ujin Pharma Limited",
- "generated": "2026-12-14T13:29Z",
+ "generated": "2026-12-17T10:11Z",
  "kpis": [
   {
    "label": "Revenue FY26",
@@ -57,10 +57,10 @@
   },
   {
    "label": "Blended value (Neutral)",
-   "value": 117.5321,
+   "value": 159.1862,
    "fmt": "rs",
    "sub": "vs reference",
-   "subval": -0.2318,
+   "subval": 0.0404,
    "subfmt": "pct"
   },
   {
@@ -122,19 +122,7 @@
   {
    "level": "GUARD",
    "title": "Valuation model guard",
-   "detail": "AMBER: DCF and relative diverge by -74.0% - the divergence is the finding; name its cause",
-   "page": ""
-  },
-  {
-   "level": "GUARD",
-   "title": "Valuation model guard",
-   "detail": "RED: objects floor sits above blended fair value",
-   "page": ""
-  },
-  {
-   "level": "GUARD",
-   "title": "Valuation model guard",
-   "detail": "AMBER: TV above 75% of EV - DCF is mostly a terminal guess",
+   "detail": "AMBER: DCF and relative diverge by -57.5% - the divergence is the finding; name its cause",
    "page": ""
   },
   {
@@ -385,46 +373,46 @@
   "reference_note": "Rs 145-153 and lot 90 as announced by the company and reported (Chittorgarh, IPO Guru); RHP prints [●]",
   "scenarios": {
    "bear": {
-    "dcf": 30.4095,
-    "relative": 186.5143,
-    "blended": 108.4619,
-    "upside_floor": -0.252,
-    "upside_cap": -0.2911
+    "dcf": 45.1737,
+    "relative": 153.8651,
+    "blended": 121.2577,
+    "upside_floor": -0.1637,
+    "upside_cap": -0.2075
    },
    "neutral": {
-    "dcf": 48.55,
-    "relative": 186.5143,
-    "blended": 117.5321,
-    "upside_floor": -0.1894,
-    "upside_cap": -0.2318
+    "dcf": 81.7638,
+    "relative": 192.3672,
+    "blended": 159.1862,
+    "upside_floor": 0.0978,
+    "upside_cap": 0.0404
    },
    "bull": {
-    "dcf": 92.7297,
-    "relative": 186.5143,
-    "blended": 139.622,
-    "upside_floor": -0.0371,
-    "upside_cap": -0.0874
+    "dcf": 163.9917,
+    "relative": 226.4878,
+    "blended": 207.739,
+    "upside_floor": 0.4327,
+    "upside_cap": 0.3578
    }
   },
   "objects_floor": 140.8724,
-  "wacc": 0.1461,
-  "tv_share": 0.7717,
+  "wacc": 0.1165,
+  "tv_share": 0.6571,
   "reverse": {
    "sentence": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
    "levers": [
     {
      "label": "Lever 1 - implied perpetual growth on current FCFF",
      "required": "n.m. (FCF negative)",
-     "actual": 0.045
+     "actual": 0.06
     },
     {
      "label": "Lever 2 - implied WACC at terminal g",
      "required": "n.m. (FCF negative)",
-     "actual": 0.1461
+     "actual": 0.1165
     },
     {
      "label": "Lever 3 - required EBIT margin (steady state)",
-     "required": 0.09494596930172389,
+     "required": 0.06013886173870818,
      "actual": 0.0327
     },
     {
@@ -480,54 +468,54 @@
  "sensitivity": {
   "wacc_g": {
    "rows": [
-    0.1261,
-    0.1361,
-    0.1461,
-    0.1561,
-    0.1661
+    0.0965,
+    0.1065,
+    0.1165,
+    0.1265,
+    0.1365
    ],
    "cols": [
-    0.035,
-    0.04,
-    0.045,
     0.05,
-    0.055
+    0.055,
+    0.06,
+    0.065,
+    0.07
    ],
    "values": [
     [
-     60.2276,
-     61.2033,
-     62.279,
-     63.4743,
-     64.8144
+     115.8175,
+     122.0568,
+     129.9611,
+     140.3244,
+     154.5405
     ],
     [
-     53.3842,
-     53.9881,
-     54.6409,
-     55.3511,
-     56.1292
+     93.4151,
+     96.6941,
+     100.6457,
+     105.5135,
+     111.6742
     ],
     [
-     47.8131,
-     48.1713,
-     48.55,
-     48.9523,
-     49.382
+     77.8534,
+     79.6609,
+     81.7638,
+     84.248,
+     87.2367
     ],
     [
-     43.1969,
-     43.3897,
-     43.5867,
-     43.7886,
-     43.996
+     66.4423,
+     67.4567,
+     68.6043,
+     69.9179,
+     71.4413
     ],
     [
-     39.3156,
-     39.3953,
-     39.4702,
-     39.5395,
-     39.6025
+     57.7368,
+     58.2997,
+     58.9209,
+     59.6127,
+     60.3908
     ]
    ]
   },
@@ -548,39 +536,39 @@
    ],
    "values": [
     [
-     22.3142,
-     47.9189,
-     73.5236,
-     99.1283,
-     124.733
+     26.5728,
+     69.8531,
+     113.1334,
+     156.4137,
+     199.694
     ],
     [
-     9.8274,
-     35.4321,
-     61.0368,
-     86.6415,
-     112.2462
+     10.888,
+     54.1683,
+     97.4486,
+     140.7289,
+     184.0092
     ],
     [
-     -2.6594,
-     22.9453,
-     48.55,
-     74.1547,
-     99.7594
+     -4.7968,
+     38.4835,
+     81.7638,
+     125.0441,
+     168.3244
     ],
     [
-     -15.1462,
-     10.4585,
-     36.0632,
-     61.6679,
-     87.2726
+     -20.4817,
+     22.7986,
+     66.0789,
+     109.3592,
+     152.6395
     ],
     [
-     -27.633,
-     -2.0283,
-     23.5764,
-     49.1811,
-     74.7858
+     -36.1665,
+     7.1138,
+     50.3941,
+     93.6744,
+     136.9547
     ]
    ]
   }

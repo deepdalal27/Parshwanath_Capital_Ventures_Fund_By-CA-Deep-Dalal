@@ -1,7 +1,10 @@
 """Workbook 03 - Peer comps & valuation.
 
 DCF (CAPM WACC, terminal reinvestment = g / ROIC) and relative valuation shown
-separately, then blended 60:40 (editable). Reverse DCF on four levers, two
+separately, then blended 30:70 DCF:relative (house policy from 17-Dec-2026; editable).
+DCF: five explicit years, a five-year fade of growth to terminal g (Y6-Y10), terminal value at Y10.
+Relative: P/E and EV/EBITDA peer medians, scaled by a bounded growth factor (issuer five-year revenue
+CAGR vs peer growth); P/B unadjusted. Weights back-tested on the 15 listed IPOs covered to 16-Dec-2026. Reverse DCF on four levers, two
 sensitivity grids, and the three degeneracy guards.
 
 Units: Rs crore; share counts in crore, so value / shares = Rs per share.
@@ -16,7 +19,9 @@ YRS = "DEFGH"  # Y1..Y5 columns on DCF
 
 
 VAL_POLICY = {"basis", "tax", "rf", "beta", "erp", "size", "csp", "kd", "dw", "g", "w_dcf", "w_pe", "w_eve", "w_pb",
-              "rel_disc", "capex_y1"}
+              "rel_disc", "capex_y1", "peer_g"}
+FADE = "DEFGH"  # Y6..Y10 columns of the fade block on DCF (rows 50-60)
+GF_MIN, GF_MAX = 0.75, 1.60  # bounds on the relative-value growth factor
 
 
 def build(path, scenario=2, facts=None):
@@ -25,22 +30,24 @@ def build(path, scenario=2, facts=None):
     cv = wb.active
     cv.title = "Cover"
     title(cv, "Peer Comps & Valuation Model")
-    for i, t in enumerate([
+    lines = [
         "Sheets: Assumptions (only input sheet) > Peers > Relative > DCF > ReverseDCF > Sensitivity > Summary.",
         "Scenario toggle: Assumptions!C5 (1 = Bear, 2 = Neutral, 3 = Bull). Every driver needs a rationale and page cite.",
-        "DCF and relative values are shown separately, then blended (default 60:40; use 80:20 if no listed peers).",
-        "Terminal growth 4.50%. Capex = D&A + k x change in revenue. Terminal reinvestment = g / terminal ROIC.",
+        "DCF and relative values are shown separately, then blended 30:70 DCF:relative (100% DCF if no listed peers).",
+        "Five explicit years, growth fading to terminal over Y6-Y10, terminal value at Y10. Terminal growth 6.00%.",
+        "Capex = D&A + k x change in revenue. Terminal reinvestment = g / terminal ROIC.",
         "Bear case excludes the IPO-funded capex object AND its funding. Share count is post-issue, fully diluted.",
-        "Peer multiples: P/E, EV/EBITDA, P/B. EV/Sales is deliberately excluded.",
+        "Peer multiples: P/E and EV/EBITDA scaled by a growth factor (bounded 0.75-1.60), and P/B. EV/Sales excluded.",
         "Match peers on business model before industry code, and on the same basis (consolidated / standalone).",
         "Upside is reported as % only. Grey market premium never moves fair value.",
         "",
         "Colours: blue = input | black = formula | green = link | yellow = key cell.",
         sample_banner(facts),
-        "", DISCLAIMER]):
+        "", DISCLAIMER]
+    for i, t in enumerate(lines):
         cv[f"A{i + 4}"] = t
-    cv["A14"].font = F_BOLD
-    cv["A16"].font = F_BOLD
+    for i in (len(lines) - 3, len(lines) - 1):  # sample banner and firm disclaimer, wherever the list ends
+        cv[f"A{i + 4}"].font = F_BOLD
     widths(cv, {"A": 120})
 
     # ------------------------------------------------------------ Assumptions
@@ -85,18 +92,24 @@ def build(path, scenario=2, facts=None):
     b.add("tax", "Tax rate", 0.2517, PCT)
     b.section("Cost of capital (CAPM build-up)")
     b.add("rf", "Risk-free rate (10y G-sec)", 0.065, PCT)
-    b.add("beta", "Beta", 1.10, "0.00")
-    b.add("erp", "Equity risk premium", 0.07, PCT)
-    b.add("size", "Size premium", 0.02, PCT)
+    b.add("beta", "Beta", 1.00, "0.00")
+    b.add("erp", "Equity risk premium", 0.06, PCT)
+    _A = b.addr
+    _mcap = (f"{_A['ref']}*({_A['pre_sh']}+{_A['esop']}+IF({_A['fresh_sh_fixed']}>0,{_A['fresh_sh_fixed']},"
+             f"{_A['fresh']}/{_A['ref']}))")
+    b.add("size", "Size premium", f"=IF({_mcap}<1000,0.01,0)", PCT,
+          hint="1% below Rs 1,000 cr post-issue market cap at the reference price, else 0")
     b.add("csp", "Company-specific premium", 0.0, PCT, hint="0 by default; up to 1% only for a specific, cited, non-routine risk")
     b.add("kd", "Pre-tax cost of debt", 0.10, PCT)
     b.add("dw", "Target debt / (debt + equity)", 0.20, PCT)
-    b.add("g", "Terminal growth", 0.045, PCT)
+    b.add("g", "Terminal growth", 0.06, PCT, hint="Nominal; about 4% inflation + 2% real")
     b.section("Blend and relative settings")
-    b.add("w_dcf", "DCF weight in blend", 0.50, PCT, hint="70% where no comparable listed peers")
+    b.add("w_dcf", "DCF weight in blend", 0.30, PCT, hint="100% where no comparable listed peers")
     b.add("w_pe", "Relative weight - P/E", 0.40, PCT)
     b.add("w_eve", "Relative weight - EV/EBITDA", 0.40, PCT)
     b.add("w_pb", "Relative weight - P/B", 0.20, PCT)
+    b.add("peer_g", "Peer revenue growth, long run (for growth factor)", 0.12, PCT,
+          hint="Default 12% (nominal, listed Indian companies); set to the peer set's cited growth where known")
     b.add("rel_disc", "Discount to peer median", 0.0, PCT, hint="0 by default; only for a clear business-model gap - state why")
     b.section("Derived (formulas)")
     A = b.addr
@@ -187,11 +200,11 @@ def build(path, scenario=2, facts=None):
         (22, "Terminal growth (g)", f"={A['g']}", PCT),
         (23, "Terminal ROIC", f"={A['roic']}", PCT),
         (24, "Terminal reinvestment rate (g / ROIC)", "=C22/C23", PCT),
-        (25, "NOPAT Y6", "=H13*(1+C22)", CR),
-        (26, "FCFF Y6", "=C25*(1-C24)", CR),
-        (27, "Terminal value at Y5", f"=C26/({A['wacc']}-C22)", CR),
-        (28, "PV of terminal value", "=C27*H19", CR),
-        (30, "Sum of PV, explicit period", "=SUM(D20:H20)", CR),
+        (25, "NOPAT Y11", "=H60*(1+C22)", CR),
+        (26, "FCFF Y11", "=C25*(1-C24)", CR),
+        (27, "Terminal value at Y10", f"=C26/({A['wacc']}-C22)", CR),
+        (28, "PV of terminal value", "=C27*H58", CR),
+        (30, "Sum of PV, explicit and fade years (Y1-Y10)", "=SUM(D20:H20)+SUM(D59:H59)", CR),
         (31, "Enterprise value", "=C30+C28", CR),
         (32, "Terminal value share of EV", "=C28/C31", PCT),
         (33, "Less: net debt", f"=-{A['nd0']}", CR),
@@ -217,6 +230,32 @@ def build(path, scenario=2, facts=None):
         put(d, f"C{r}", f, "calc")
     flag_text(d, "C40:C43")
     note(d, "B45", "IPO capex adds assets; reflect any revenue it enables in the Neutral/Bull growth rates, with a cite.")
+    # fade block: Y6-Y10, growth moves in equal steps from Y5 growth to terminal g (reached in Y11)
+    d["B47"] = "Fade years Y6-Y10 (growth steps from Y5 growth to terminal g; margin, NWC % and k as in Y5)"
+    d["B47"].font = F_BOLD
+    header(d, 48, ["Rs cr", "", "Y6", "Y7", "Y8", "Y9", "Y10"], col=2)
+    flab = {49: "Revenue growth", 50: "Revenue", 51: "EBITDA", 52: "D&A", 53: "EBIT", 54: "NOPAT",
+            55: "Organic capex (D&A + k x dRev)", 56: "Net working capital", 57: "Change in NWC",
+            58: "Discount factor", 59: "PV of FCFF", 60: "NOPAT (for terminal)", 61: "Free cash flow to firm"}
+    for r, t in flab.items():
+        d[f"B{r}"] = t
+    for j, c in enumerate(FADE):
+        pr = "H" if j == 0 else FADE[j - 1]  # previous column: Y5 on the main block, else previous fade year
+        prev_rev = "$H$7" if j == 0 else f"{pr}50"
+        prev_nwc = "$H$16" if j == 0 else f"{pr}56"
+        put(d, f"{c}49", f"=$H$6+(C22-$H$6)*{j + 1}/6", "calc", PCT)
+        put(d, f"{c}50", f"={prev_rev}*(1+{c}49)", "calc", CR)
+        put(d, f"{c}51", f"={c}50*{A['m']}", "calc", CR)
+        put(d, f"{c}52", f"={c}50*{A['da_pct']}", "calc", CR)
+        put(d, f"{c}53", f"={c}51-{c}52", "calc", CR)
+        put(d, f"{c}54", f"={c}53*(1-{A['tax']})", "calc", CR)
+        put(d, f"{c}55", f"={c}52+{A['k']}*({c}50-{prev_rev})", "calc", CR)
+        put(d, f"{c}56", f"={c}50*{A['nwc']}", "calc", CR)
+        put(d, f"{c}57", f"={c}56-{prev_nwc}", "calc", CR)
+        put(d, f"{c}58", f"=1/(1+{A['wacc']})^{j + 6}", "calc", "0.0000")
+        put(d, f"{c}61", f"={c}54+{c}52-{c}55-{c}57", "calc", CR)
+        put(d, f"{c}59", f"={c}61*{c}58", "calc", CR)
+        put(d, f"{c}60", f"={c}54", "calc", CR)
     widths(d, {"A": 2, "B": 40, "C": 22, "D": 13, "E": 13, "F": 13, "G": 13, "H": 13})
     footer(d)
 
@@ -293,9 +332,9 @@ def build(path, scenario=2, facts=None):
     header(rl, 4, ["Method", "Peer median", "Issuer metric", "Implied equity (Rs cr)", "Value / share (Rs)",
                    "Weight", "Usable weight", "Weighted value"], col=2)
     meth = [
-        (5, "P/E x PAT", "=Peers!P14", f"={A['pat0']}", "=IF(ISNUMBER(C5),C5*D5,\"\")", A["w_pe"]),
-        (6, "EV/EBITDA x EBITDA - net debt + net proceeds", "=Peers!Q14", f"={A['ebitda0']}",
-         f"=IF(ISNUMBER(C6),C6*D6-{A['nd0']}+{A['fresh_net']},\"\")", A["w_eve"]),
+        (5, "P/E x PAT x growth factor", "=Peers!P14", f"={A['pat0']}", "=IF(ISNUMBER(C5),C5*D5*$F$17,\"\")", A["w_pe"]),
+        (6, "EV/EBITDA x EBITDA x growth factor - net debt + net proceeds", "=Peers!Q14", f"={A['ebitda0']}",
+         f"=IF(ISNUMBER(C6),C6*D6*$F$17-{A['nd0']}+{A['fresh_net']},\"\")", A["w_eve"]),
         (7, "P/B x post-issue net worth", "=Peers!R14", f"={A['nw0']}+{A['fresh_net']}",
          "=IF(ISNUMBER(C7),C7*D7,\"\")", A["w_pb"]),
     ]
@@ -316,6 +355,17 @@ def build(path, scenario=2, facts=None):
         rl[f"B{r}"].font = F_BOLD
         put(rl, f"F{r}", f, "calc", fmt, key=(r == 11))
     note(rl, "B13", "Relative prices reported earnings; DCF prices cash. A large gap between them is the finding.")
+    gcagr = "*".join(f"(1+{A['g' + str(i)]})" for i in range(1, 6))
+    grows = [(15, "Issuer revenue CAGR, five years (selected scenario)", f"=({gcagr})^(1/5)-1", PCT),
+             (16, "Peer revenue growth, long run", f"={A['peer_g']}", PCT),
+             (17, f"Growth factor = ((1 + issuer) / (1 + peer))^5, bounded {GF_MIN:.2f}-{GF_MAX:.2f}",
+              f"=MIN({GF_MAX},MAX({GF_MIN},((1+F15)/(1+F16))^5))", "0.000")]
+    for r, t, f, fmt in grows:
+        rl[f"B{r}"] = t
+        put(rl, f"F{r}", f, "calc", fmt, key=(r == 17))
+    note(rl, "B18", "Peers' multiples price peers' growth. The factor pays the peer multiple on the earnings gap that "
+                    "five years of faster (or slower) growth would open, capped so that no forecast can run away. "
+                    "It applies to P/E and EV/EBITDA, not to P/B.")
     widths(rl, {"A": 2, "B": 46, "C": 13, "D": 14, "E": 18, "F": 16, "G": 10, "H": 12, "I": 14})
     footer(rl)
 
@@ -377,7 +427,8 @@ def build(path, scenario=2, facts=None):
             c = "CDEFG"[j]
             w, g = f"$B{r}", f"{c}$5"
             put(se, f"{c}{r}",
-                f'=IF({w}-{g}<=0,"n.m.",(NPV({w},DCF!$D$18:$H$18)+DCF!$H$13*(1+{g})*(1-{g}/{R_})/({w}-{g})/(1+{w})^5'
+                f'=IF({w}-{g}<=0,"n.m.",(NPV({w},DCF!$D$18:$H$18)+NPV({w},DCF!$D$61:$H$61)/(1+{w})^5'
+                f'+DCF!$H$60*(1+{g})*(1-{g}/{R_})/({w}-{g})/(1+{w})^10'
                 f'-{A["nd0"]}+{A["proc_credit"]})/{A["post_sh"]})', "calc", CR, key=(i == 2 and j == 2))
     se["B12"] = "Grid 2: NWC % of revenue (rows) vs EBITDA margin (columns) - model WACC and g"
     se["B12"].font = F_BOLD
@@ -385,17 +436,20 @@ def build(path, scenario=2, facts=None):
     dn = [-0.06, -0.03, 0, 0.03, 0.06]
     for j, x in enumerate(dm):
         put(se, f"{'CDEFG'[j]}13", f"={A['m']}+{x}", "calc", PCT)
-    tvf = f"DCF!$H$7*(1+{G})*(1-{G}/{R_})/({W}-{G})*DCF!$H$19"
+    tvf = f"DCF!$H$50*(1+{G})*(1-{G}/{R_})/({W}-{G})*DCF!$H$58"
+    pv_rev = "(SUMPRODUCT(DCF!$D$7:$H$7,DCF!$D$19:$H$19)+SUMPRODUCT(DCF!$D$50:$H$50,DCF!$D$58:$H$58))"
+    pv_dnwc_base = "(SUMPRODUCT(DCF!$D$17:$H$17,DCF!$D$19:$H$19)+SUMPRODUCT(DCF!$D$57:$H$57,DCF!$D$58:$H$58))"
     for i, x in enumerate(dn):
         r = 14 + i
         put(se, f"B{r}", f"={A['nwc']}+{x}", "calc", PCT)
         for j in range(5):
             c = "CDEFG"[j]
             m, n = f"{c}$13", f"$B{r}"
-            new_dnwc = f"((DCF!$D$7*{n}-DCF!$C$16)*DCF!$D$19+{n}*SUMPRODUCT(DCF!$E$7:$H$7-DCF!$D$7:$G$7,DCF!$E$19:$H$19))"
+            new_dnwc = (f"((DCF!$D$7*{n}-DCF!$C$16)*DCF!$D$19+{n}*(SUMPRODUCT(DCF!$E$7:$H$7-DCF!$D$7:$G$7,DCF!$E$19:$H$19)"
+                        f"+(DCF!$D$50-DCF!$H$7)*DCF!$D$58+SUMPRODUCT(DCF!$E$50:$H$50-DCF!$D$50:$G$50,DCF!$E$58:$H$58)))")
             put(se, f"{c}{r}",
-                f"=DCF!$C$37+(({m}-{A['m']})*(1-{T})*(SUMPRODUCT(DCF!$D$7:$H$7,DCF!$D$19:$H$19)+{tvf})"
-                f"+SUMPRODUCT(DCF!$D$17:$H$17,DCF!$D$19:$H$19)-{new_dnwc})/{A['post_sh']}",
+                f"=DCF!$C$37+(({m}-{A['m']})*(1-{T})*({pv_rev}+{tvf})"
+                f"+{pv_dnwc_base}-{new_dnwc})/{A['post_sh']}",
                 "calc", CR, key=(i == 2 and j == 2))
     note(se, "B20", "Centre cells (yellow) equal the DCF value. Working capital is often the dominant lever - "
                     "if Grid 2 moves value more than Grid 1, say so in the note.")

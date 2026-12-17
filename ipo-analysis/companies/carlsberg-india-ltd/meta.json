@@ -49,30 +49,30 @@
   },
   "model": {
     "bear": {
-      "dcf": 75.9674,
-      "relative": 571.3961,
-      "blended": 323.6817,
-      "upside_floor": -0.1988,
-      "upside_cap": -0.2384
+      "dcf": 95.5955,
+      "relative": 471.1824,
+      "blended": 358.5063,
+      "upside_floor": -0.1126,
+      "upside_cap": -0.1565
     },
     "neutral": {
-      "dcf": 101.8562,
-      "relative": 571.3961,
-      "blended": 336.6262,
-      "upside_floor": -0.1668,
-      "upside_cap": -0.2079
+      "dcf": 137.9542,
+      "relative": 540.3139,
+      "blended": 419.606,
+      "upside_floor": 0.0386,
+      "upside_cap": -0.0127
     },
     "flags": [
-      "AMBER: DCF and relative diverge by -82.2% - the divergence is the finding; name its cause"
+      "AMBER: DCF and relative diverge by -74.5% - the divergence is the finding; name its cause"
     ],
     "reverse_dcf": "The price asks the business to deliver 51.7 times its current free cash flow, in perpetuity.",
     "objects_floor": null,
     "bull": {
-      "dcf": 128.0675,
-      "relative": 571.3961,
-      "blended": 349.7318,
-      "upside_floor": -0.1343,
-      "upside_cap": -0.1771
+      "dcf": 182.0051,
+      "relative": 590.7981,
+      "blended": 468.1602,
+      "upside_floor": 0.1588,
+      "upside_cap": 0.1016
     }
   },
   "counts": {
@@ -86,9 +86,9 @@
     "Customer / supplier / geographic concentration",
     "Contingent liabilities"
   ],
-  "analysed_on": "2026-12-14",
-  "call": "Neutral",
-  "headline": "A well-run, debt-free, cash-rich brewer with 13-16% net revenue growth, but at 45.8x FY26 EPS the price already assumes growth well above the market, and the brands, royalty (1.8% under a five-year side letter against 3.5-5% contractual) and group services sit with the selling parent; Neutral fair value Rs 336.6, 20.8% below Rs 425.",
+  "analysed_on": "2026-12-17",
+  "call": "Subscribe",
+  "headline": "A well-run, debt-free, cash-rich brewer with 13-16% net revenue growth, priced at 45.8x FY26 EPS against peers at 60-83x; the brands, royalty (1.8% under a five-year side letter against 3.5-5% contractual) and group services sit with the selling parent; Neutral fair value Rs 419.6, 1.3% below Rs 425, resting on peer multiples (the DCF alone is Rs 138).",
   "red_flags": [
     "Brands licensed from the Carlsberg Group: royalty 1.8% only under a five-year side letter; contractual 5% / 4% / 3.5% suspended, licence renewal by agreement",
     "Group IT licences free until Mar-26 (now charged, Rs 9.24 cr in H1 FY27); dividends of Rs 628 cr (117% of FY26 PAT) paid to the promoter before the IPO",
@@ -130,6 +130,7 @@
     "source": "Anchor bidding 16-Dec-2026; allocation not yet published"
   },
   "business_stage": "Mature, profitable, cash-rich operating business; licensed brands",
-  "call_basis": "Upper band Rs 425: Neutral fair value Rs 336.6 (-20.8%), between the -10% and -30% lines; Bull Rs 349.7 also below price. Subscribe at about Rs 374 or below.",
-  "reference_note": "Rs 404-425 as announced by the company and reported (Upstox, BusinessToday, Kotak Neo); RHP prints [●]"
+  "call_basis": "Upper band Rs 425: Neutral fair value Rs 419.6 (-1.3%; DCF Rs 138.0, relative Rs 540.3, blended 30:70), inside the -10% line, so the Subscribe limb applies; Bull Rs 468.2 (+10.2%), Bear Rs 358.5 (-15.6%). At the Rs 404 floor the Neutral value is 3.9% above. It would read Neutral above about Rs 466 and Avoid only above about Rs 599. The value leans on the peers' P/E (DCF 74.5% below relative): a 10% peer de-rating would move the call to Neutral.",
+  "reference_note": "Rs 404-425 as announced by the company and reported (Upstox, BusinessToday, Kotak Neo); RHP prints [●]",
+  "first_analysed_on": "2026-12-14"
 }

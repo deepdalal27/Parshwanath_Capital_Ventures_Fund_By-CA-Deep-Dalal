@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:24Z",
+  "updated": "2026-12-17T10:12Z",
   "issuers": [
     {
       "slug": "anjali-labtech-ltd",
@@ -7,7 +7,7 @@
       "platform": "Mainboard",
       "stage": "RHP",
       "filed_on": "2026-12-15",
-      "analysed_on": "2026-12-16",
+      "analysed_on": "2026-12-17",
       "sector": "Lab-grown diamonds: MPCVD machines, polished LGDs and LGD jewellery",
       "brlm": "IIFL Capital Services, Axis Capital",
       "issue_size_cr": 1100.0,
@@ -42,7 +42,7 @@
       },
       "call": "Avoid",
       "business_stage": "Scaling: a five-year-old company (incorporated May 2021) moving from selling MPCVD machines to growing, polishing and setting its own lab-grown diamonds, with 912 captive machines installed and 1,800 more funded by the issue",
-      "headline": "India's largest MPCVD-machine maker earns most of its profit from machines sold to one customer group at 77% segment margins, while its polished-diamond business has seen prices halve; at Rs 539 the price is 44.8x post-issue FY26 EPS (40.2x on the company's basis) against 24.5x for its one listed indirect peer, and the Neutral fair value of Rs 235 is 56% below the cap.",
+      "headline": "India's largest MPCVD-machine maker earns most of its profit from machines sold to one customer group at 77% segment margins, while its polished-diamond business has seen prices halve; at Rs 539 the price is 44.8x post-issue FY26 EPS (40.2x on the company's basis) against 24.5x for its one listed indirect peer, and the Neutral fair value of Rs 312 is 42% below the cap.",
       "red_flags": [
         "P/E 44.8x post-issue FY26 EPS (company basis 40.2x) against Goldiam's 24.5x, the RHP's only listed peer; EV/EBITDA about 30.5x FY26",
         "Revenue Rs 223 / 473 / 616 cr FY24-26 (+66% a year); EBITDA margin 42.9% in FY26; owners' PAT Rs 201 cr (+37%)",
@@ -65,14 +65,14 @@
         "SME conditions"
       ],
       "neutral": {
-        "dcf": 192.4565,
-        "relative": 276.9928,
-        "blended": 234.7246,
-        "upside_floor": -0.5416,
-        "upside_cap": -0.5645
+        "dcf": 309.3398,
+        "relative": 313.4771,
+        "blended": 312.2359,
+        "upside_floor": -0.3902,
+        "upside_cap": -0.4207
       },
-      "bear": 198.9248,
-      "bull": 268.2387,
+      "bear": 205.3328,
+      "bull": 415.6256,
       "pdf": "ANJALI_LABTECH_LTD_Report.pdf",
       "pe_reported": 44.81,
       "pe_adjusted": 45.25,
@@ -84,7 +84,7 @@
       "platform": "Mainboard",
       "stage": "RHP",
       "filed_on": "2026-12-11",
-      "analysed_on": "2026-12-15",
+      "analysed_on": "2026-12-17",
       "sector": "Shipping container manufacturing and leasing (plus plastic extrusion and rope machinery via subsidiary)",
       "brlm": "Cumulative Capital, Shannon Advisors",
       "issue_size_cr": 306.72,
@@ -119,7 +119,7 @@
       },
       "call": "Avoid",
       "business_stage": "Early growth: a 2021 plant moving from one large job-work order to many smaller direct orders",
-      "headline": "A four-year-old Bhavnagar container maker whose FY24-25 profits came from one 13,000-container order; at Rs 819 the price is 77.8x post-issue FY26 EPS against a peer median of 44.8x, and only the one-order FY25 earnings support it; Neutral fair value Rs 375, 54% below the cap.",
+      "headline": "A four-year-old Bhavnagar container maker whose FY24-25 profits came from one 13,000-container order; at Rs 819 the price is 77.8x post-issue FY26 EPS against a peer median of 44.8x, and only the one-order FY25 earnings support it; Neutral fair value Rs 555, 32% below the cap (28% below the Rs 774 floor).",
       "red_flags": [
         "Revenue Rs 325.8 cr in FY25 fell 64% to Rs 117.6 cr in FY26 once the single 13,000-container order (82% of FY25 revenue) was delivered; plant utilisation 20.7% in FY26 and 19.9% in Q1 FY27",
         "P/E 77.8x post-issue FY26 EPS (company basis 69.8x) against the RHP peers' 40.9-48.6x; EV/EBITDA about 50x FY26",
@@ -142,14 +142,14 @@
         "Auditor qualifications / changes"
       ],
       "neutral": {
-        "dcf": 197.1703,
-        "relative": 553.0449,
-        "blended": 375.1076,
-        "upside_floor": -0.5154,
-        "upside_cap": -0.542
+        "dcf": 298.8322,
+        "relative": 665.1061,
+        "blended": 555.2239,
+        "upside_floor": -0.2827,
+        "upside_cap": -0.3221
       },
-      "bear": 332.3965,
-      "bull": 430.878,
+      "bear": 400.4831,
+      "bull": 674.5059,
       "pdf": "APPL_CONTAINERS_LTD_Report.pdf",
       "pe_reported": 77.84,
       "pe_adjusted": 86.51,
@@ -161,7 +161,7 @@
       "platform": "Mainboard",
       "stage": "RHP",
       "filed_on": "2026-12-12",
-      "analysed_on": "2026-12-14",
+      "analysed_on": "2026-12-17",
       "sector": "Beer (alcoholic beverages)",
       "brlm": "Kotak Mahindra Capital, Citigroup Global Markets India, J.P. Morgan India",
       "issue_size_cr": 3672.8,
@@ -194,9 +194,9 @@
         "floor": 404.0,
         "cap": 425.0
       },
-      "call": "Neutral",
+      "call": "Subscribe",
       "business_stage": "Mature, profitable, cash-rich operating business; licensed brands",
-      "headline": "A well-run, debt-free, cash-rich brewer with 13-16% net revenue growth, but at 45.8x FY26 EPS the price already assumes growth well above the market, and the brands, royalty (1.8% under a five-year side letter against 3.5-5% contractual) and group services sit with the selling parent; Neutral fair value Rs 336.6, 20.8% below Rs 425.",
+      "headline": "A well-run, debt-free, cash-rich brewer with 13-16% net revenue growth, priced at 45.8x FY26 EPS against peers at 60-83x; the brands, royalty (1.8% under a five-year side letter against 3.5-5% contractual) and group services sit with the selling parent; Neutral fair value Rs 419.6, 1.3% below Rs 425, resting on peer multiples (the DCF alone is Rs 138).",
       "red_flags": [
         "Brands licensed from the Carlsberg Group: royalty 1.8% only under a five-year side letter; contractual 5% / 4% / 3.5% suspended, licence renewal by agreement",
         "Group IT licences free until Mar-26 (now charged, Rs 9.24 cr in H1 FY27); dividends of Rs 628 cr (117% of FY26 PAT) paid to the promoter before the IPO",
@@ -219,14 +219,14 @@
         "Contingent liabilities"
       ],
       "neutral": {
-        "dcf": 101.8562,
-        "relative": 571.3961,
-        "blended": 336.6262,
-        "upside_floor": -0.1668,
-        "upside_cap": -0.2079
+        "dcf": 137.9542,
+        "relative": 540.3139,
+        "blended": 419.606,
+        "upside_floor": 0.0386,
+        "upside_cap": -0.0127
       },
-      "bear": 323.6817,
-      "bull": 349.7318,
+      "bear": 358.5063,
+      "bull": 468.1602,
       "pdf": "CARLSBERG_INDIA_LTD_Report.pdf",
       "pe_reported": 45.81,
       "pe_adjusted": 48.04,
@@ -238,7 +238,7 @@
       "platform": "SME",
       "stage": "RHP",
       "filed_on": "2026-12-11",
-      "analysed_on": "2026-12-16",
+      "analysed_on": "2026-12-17",
       "sector": "Home textiles: curtain and upholstery fabric, readymade curtains and fabric dyeing job work (Bhiwandi, Thane)",
       "brlm": "Indorient Financial Services Limited",
       "issue_size_cr": 70.0,
@@ -271,9 +271,9 @@
         "floor": 114.0,
         "cap": 120.0
       },
-      "call": "Neutral",
+      "call": "Subscribe",
       "business_stage": "Growing, capital-hungry (integrated curtain-fabric maker and dyeing job-worker, revenue +9% a year FY24-26, dyeing near full capacity, working capital about 45-49% of revenue)",
-      "headline": "A Bhiwandi curtain-fabric maker and fabric dyer (FY26 revenue Rs 140 cr, EBITDA margin 17.5%, PAT Rs 14.1 cr) priced at 17.6x FY26 earnings after the issue, below its listed peers; our fair value is Rs 98 (Neutral) because about 45% of every rupee of revenue is tied up in working capital, so profit has turned into little free cash.",
+      "headline": "A Bhiwandi curtain-fabric maker and fabric dyer (FY26 revenue Rs 140 cr, EBITDA margin 17.5%, PAT Rs 14.1 cr) priced at 17.6x FY26 earnings after the issue, below its listed peers; our Neutral-case fair value is Rs 110, 8% below the Rs 120 cap (a borderline Subscribe); about 45% of every rupee of revenue is tied up in working capital, so profit has turned into little free cash.",
       "red_flags": [
         "Operating working capital Rs 68.34 cr, 48.8% of FY26 revenue; CFO negative (-Rs 1.17 cr) in the five months to Aug-26",
         "Debt Rs 79.71 cr at Mar-26 (1.25x equity); the issue repays Rs 48.78 cr of it",
@@ -295,14 +295,14 @@
         "Related-party capex & subsidiaries"
       ],
       "neutral": {
-        "dcf": 51.6513,
-        "relative": 144.0626,
-        "blended": 97.857,
-        "upside_floor": -0.1416,
-        "upside_cap": -0.1845
+        "dcf": 77.3274,
+        "relative": 124.5893,
+        "blended": 110.4107,
+        "upside_floor": -0.0315,
+        "upside_cap": -0.0799
       },
-      "bear": 90.3281,
-      "bull": 105.4394,
+      "bear": 91.4732,
+      "bull": 130.1898,
       "pdf": "HARIT_INDUSTRIES_LTD_Report.pdf",
       "pe_reported": 17.59,
       "pe_adjusted": 17.56,
@@ -314,7 +314,7 @@
       "platform": "Mainboard",
       "stage": "RHP",
       "filed_on": "2026-12-14",
-      "analysed_on": "2026-12-15",
+      "analysed_on": "2026-12-17",
       "sector": "Hotels and resorts (upscale and midscale, Northeast India) with cafés and restaurants",
       "brlm": "Equirus Capital, Motilal Oswal Investment Advisors",
       "issue_size_cr": 418.0,
@@ -349,7 +349,7 @@
       },
       "call": "Avoid",
       "business_stage": "Scaling: a 35-year-old regional chain moving from eight hotels (459 keys) to a funded and leased pipeline of over 1,200 keys by 2030",
-      "headline": "The largest hotel group in the Seven Sister States, with a 39.5% EBITDA margin and a funded plan to more than double its rooms; at Rs 268 the price is 91.5x post-issue FY26 EPS (78.8x on the company's basis) against a peer median of 45.7x for national chains many times its size; Neutral fair value Rs 102, 62% below the cap.",
+      "headline": "The largest hotel group in the Seven Sister States, with a 39.5% EBITDA margin and a funded plan to more than double its rooms; at Rs 268 the price is 91.5x post-issue FY26 EPS (78.8x on the company's basis) against a peer median of 45.7x for national chains many times its size; Neutral fair value Rs 128, 52% below the cap.",
       "red_flags": [
         "P/E 91.5x post-issue FY26 EPS (company basis 78.8x) against the RHP peers' 33-62x (median 45.7x); EV/EBITDA about 32.5x FY26 including leases",
         "Revenue Rs 89.9 / 118.0 / 131.3 cr FY24-26 (+20.8% a year); EBITDA margin 39.5% in FY26; owners' PAT Rs 19.7 cr, flat on FY25",
@@ -372,14 +372,14 @@
         "Contingent liabilities"
       ],
       "neutral": {
-        "dcf": 47.3157,
-        "relative": 156.4106,
-        "blended": 101.8632,
-        "upside_floor": -0.6005,
-        "upside_cap": -0.6199
+        "dcf": 71.8425,
+        "relative": 152.1989,
+        "blended": 128.092,
+        "upside_floor": -0.4977,
+        "upside_cap": -0.522
       },
-      "bear": 96.3482,
-      "bull": 108.9033,
+      "bear": 107.894,
+      "bull": 155.6703,
       "pdf": "HOTEL_POLO_TOWERS_LTD_Report.pdf",
       "pe_reported": 91.51,
       "pe_adjusted": 95.97,
@@ -391,7 +391,7 @@
       "platform": "Mainboard",
       "stage": "RHP",
       "filed_on": "2026-12-11",
-      "analysed_on": "2026-12-14",
+      "analysed_on": "2026-12-17",
       "sector": "Chemical distribution (solvents, speciality chemicals, pharma raw materials)",
       "brlm": "SMC Capitals, Marwadi Chandarana Intermediaries Brokers (marketing only)",
       "issue_size_cr": 293.02,
@@ -424,9 +424,9 @@
         "floor": 145.0,
         "cap": 153.0
       },
-      "call": "Neutral",
+      "call": "Subscribe",
       "business_stage": "Scaling, profitable but cash-hungry trading business moving into manufacturing",
-      "headline": "A fast-growing chemicals trader (not a pharma maker) earning 2-3.3% EBITDA margins, whose growth has so far consumed cash; at 27.3x post-issue FY26 EPS the price leans on manufacturers' multiples while the one listed distributor trades at 2.4x; Neutral fair value Rs 117.5, 23.2% below Rs 153.",
+      "headline": "A fast-growing chemicals trader (not a pharma maker) earning 2-3.3% EBITDA margins, whose growth has so far consumed cash; at 27.3x post-issue FY26 EPS the price leans on manufacturers' multiples while the one listed distributor trades at 2.4x; Neutral fair value Rs 159.2, 4.0% above Rs 153, resting on those manufacturers' multiples (the DCF alone is Rs 81.8).",
       "red_flags": [
         "96% of FY26 sales are traded chemicals: EBITDA margin 2.0-3.3%, PAT margin 1-2%; FY26 profit tripled on a margin step-up only one year and one quarter old",
         "Cumulative FY24-26 CFO Rs -31.3 cr against consolidated PAT Rs 75.5 cr; borrowings up from Rs 147 cr to Rs 289 cr; finance cost 44% of FY26 EBITDA",
@@ -449,14 +449,14 @@
         "Objects arithmetic as price floor"
       ],
       "neutral": {
-        "dcf": 48.55,
-        "relative": 186.5143,
-        "blended": 117.5321,
-        "upside_floor": -0.1894,
-        "upside_cap": -0.2318
+        "dcf": 81.7638,
+        "relative": 192.3672,
+        "blended": 159.1862,
+        "upside_floor": 0.0978,
+        "upside_cap": 0.0404
       },
-      "bear": 108.4619,
-      "bull": 139.622,
+      "bear": 121.2577,
+      "bull": 207.739,
       "pdf": "UJIN_PHARMA_LTD_Report.pdf",
       "pe_reported": 27.27,
       "pe_adjusted": 28.04,
@@ -468,7 +468,7 @@
       "platform": "Mainboard",
       "stage": "RHP",
       "filed_on": "2026-12-11",
-      "analysed_on": "2026-12-13",
+      "analysed_on": "2026-12-17",
       "sector": "Paper: writing and printing, kraft, cupstock and speciality grades from waste paper and pulp (Muzaffarnagar, Uttar Pradesh)",
       "brlm": "Pantomath Capital Advisors",
       "issue_size_cr": 425.0,
@@ -501,9 +501,9 @@
         "floor": 68.0,
         "cap": 72.0
       },
-      "call": "Avoid",
+      "call": "Neutral",
       "business_stage": "Established and expanding (25+ years; capacity raised 33% to 3.6 lakh MTPA in Jan-2026; FY26 revenue +3.8%, H1 FY27 run-rate about +23%)",
-      "headline": "A Muzaffarnagar maker of writing-and-printing, kraft and cupstock paper from waste paper (FY26 revenue Rs 1,036 cr, +3.8%; PAT Rs 101.6 cr) asking 19.9x FY26 earnings on post-issue shares (company's own P/E 17.4x) after a debt-funded expansion that pushed working capital to 29% of revenue; fair value Rs 45.7 (Neutral), 36.5% below the Rs 72 cap.",
+      "headline": "A Muzaffarnagar maker of writing-and-printing, kraft and cupstock paper from waste paper (FY26 revenue Rs 1,036 cr, +3.8%; PAT Rs 101.6 cr) asking 19.9x FY26 earnings on post-issue shares (company's own P/E 17.4x) after a debt-funded expansion that pushed working capital to 29% of revenue; fair value Rs 58.1 (Neutral), 19.3% below the Rs 72 cap.",
       "red_flags": [
         "Revenue Rs 879.6 / 998.4 / 1,036.2 cr FY24-26 (+13.5%, +3.8%); PAT Rs 88.6 / 103.8 / 101.6 cr, flat for two years (pp. 73-77)",
         "Cumulative CFO Rs 147.5 cr vs PAT Rs 294.0 cr FY24-26 (50%); inventory days 53 to 120 in FY26 (pp. 73-77, 163)",
@@ -527,14 +527,14 @@
         "Objects arithmetic as price floor"
       ],
       "neutral": {
-        "dcf": 24.4504,
-        "relative": 66.9477,
-        "blended": 45.699,
-        "upside_floor": -0.328,
-        "upside_cap": -0.3653
+        "dcf": 43.5851,
+        "relative": 64.3112,
+        "blended": 58.0934,
+        "upside_floor": -0.1457,
+        "upside_cap": -0.1931
       },
-      "bear": 41.9337,
-      "bull": 53.6586,
+      "bear": 45.1291,
+      "bull": 72.3797,
       "pdf": "SILLVERTON_INDUSTRIES_LT_Report.pdf",
       "pe_reported": 19.92,
       "pe_adjusted": 19.92,
@@ -546,7 +546,7 @@
       "platform": "Mainboard",
       "stage": "RHP",
       "filed_on": "2026-12-10",
-      "analysed_on": "2026-12-13",
+      "analysed_on": "2026-12-17",
       "sector": "Microfinance (NBFC-MFI): joint-liability group loans to rural women, plus affordable housing finance through a subsidiary",
       "brlm": "Axis Capital; Avendus Capital; IIFL Capital Services; Kotak Mahindra Capital; SBI Capital Markets",
       "issue_size_cr": 2115.0,
@@ -571,7 +571,7 @@
           "avg": 14.52
         },
         "source": "RHP pp. 128-130 (Basis for Offer Price); PAT pp. 367-368",
-        "note": "EPS on weighted shares (about 70.8 crore in FY26; equity of Rs 500.02 cr was issued during the year). At Rs 110 the post-issue share count is about 92.72 crore (80.31 crore pre-issue + 12.41 crore fresh), so FY26 PAT gives Rs 7.00 per share (P/E 15.7x); trailing-twelve-month PAT to Sep-26 (Rs 1,186.11 cr) gives 8.6x. Industry P/E is from the issuer's three NBFC-MFI peers at NSE closing prices of 2-Dec-2026 (p. 129). Band as announced by the company and reported (IPO Guru, Chittorgarh); the RHP prints [●].",
+        "note": "EPS on weighted shares (about 70.8 crore in FY26; equity of Rs 500.02 cr was issued during the year). At Rs 110 the post-issue share count is about 92.72 crore (80.31 crore pre-issue + 12.41 crore fresh), so FY26 PAT gives Rs 7.00 per share (P/E 15.7x); trailing-twelve-month PAT to Sep-26 (Rs 1,186.11 cr) gives 8.6x. Industry P/E is from the issuer's three NBFC-MFI peers at NSE closing prices of 2-Dec-2026 (p. 129). Band as announced by the company and reported (IPO Guru, Chittorgarh); the RHP prints [●]. Other ratios in the Basis for Offer Price: peer P/B high 2.02x, low 0.94x, average 1.30x; NAV per share Rs 58.82 (Mar-26) and Rs 67.76 (Sep-26); RoNW FY26 15.63% (pp. 128-130).",
         "pe_floor_basic": 11.34,
         "pe_cap_basic": 12.0,
         "pe_floor_diluted": 11.39,
@@ -579,9 +579,9 @@
         "floor": 104.0,
         "cap": 110.0
       },
-      "call": "Neutral",
+      "call": "Subscribe",
       "business_stage": "Scaling (AUM Rs 25,933 cr at Sep-26, +43.6% year on year; profitable every year, ROAE 15.63% in FY26)",
-      "headline": "India's second-largest NBFC-MFI (AUM Rs 25,933 cr, +43.6%; FY26 PAT Rs 649 cr, ROAE 15.6%; GS3 1.12%) priced at 15.7x FY26 earnings and 1.7x post-issue book against NBFC-MFI peer medians of 15.5x and 0.94x; Neutral-case fair value Rs 80, 27.5% below the cap, but only 8.6x trailing earnings if the benign H1 FY27 credit cost holds.",
+      "headline": "India's second-largest NBFC-MFI (AUM Rs 25,933 cr, +43.6%; FY26 PAT Rs 649 cr, ROAE 15.6%; GS3 1.12%) priced at 15.7x FY26 earnings and 1.7x post-issue book against NBFC-MFI peer medians of 15.5x and 0.94x; Neutral-case fair value Rs 111.5, 1.3% above the cap, with the price at 8.6x trailing earnings if the benign H1 FY27 credit cost holds.",
       "red_flags": [
         "Revenue from operations Rs 2,429.2 / 3,441.0 / 4,120.9 cr FY24-26 and Rs 2,774.9 cr in H1 FY27 (+54.7%); PAT Rs 345.1 / 445.4 / 649.4 cr and Rs 695.3 cr in H1 alone (pp. 367-368)",
         "AUM Rs 16,472 / 17,174 / 23,818 / 25,933 cr; 88% unsecured group microloans; 44.24 lakh borrowers, 2,410 branches (p. 130)",
@@ -604,14 +604,14 @@
         "Auditor qualifications / changes"
       ],
       "neutral": {
-        "dcf": 76.626,
-        "relative": 82.847,
-        "blended": 79.7365,
-        "upside_floor": -0.2333,
-        "upside_cap": -0.2751
+        "dcf": 132.8909,
+        "relative": 102.3019,
+        "blended": 111.4786,
+        "upside_floor": 0.0719,
+        "upside_cap": 0.0134
       },
-      "bear": 65.0488,
-      "bull": 100.5419,
+      "bear": 76.3696,
+      "bull": 147.8438,
       "pdf": "SVATANTRA_MICROFIN_LTD_Report.pdf",
       "pe_reported": 16.06,
       "pe_adjusted": 16.06,

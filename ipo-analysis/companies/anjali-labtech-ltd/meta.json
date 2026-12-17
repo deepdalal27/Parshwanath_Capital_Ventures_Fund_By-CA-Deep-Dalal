@@ -41,7 +41,7 @@
     "cap": 539.0
   },
   "call": "Avoid",
-  "headline": "India's largest MPCVD-machine maker earns most of its profit from machines sold to one customer group at 77% segment margins, while its polished-diamond business has seen prices halve; at Rs 539 the price is 44.8x post-issue FY26 EPS (40.2x on the company's basis) against 24.5x for its one listed indirect peer, and the Neutral fair value of Rs 235 is 56% below the cap.",
+  "headline": "India's largest MPCVD-machine maker earns most of its profit from machines sold to one customer group at 77% segment margins, while its polished-diamond business has seen prices halve; at Rs 539 the price is 44.8x post-issue FY26 EPS (40.2x on the company's basis) against 24.5x for its one listed indirect peer, and the Neutral fair value of Rs 312 is 42% below the cap.",
   "red_flags": [
     "P/E 44.8x post-issue FY26 EPS (company basis 40.2x) against Goldiam's 24.5x, the RHP's only listed peer; EV/EBITDA about 30.5x FY26",
     "Revenue Rs 223 / 473 / 616 cr FY24-26 (+66% a year); EBITDA margin 42.9% in FY26; owners' PAT Rs 201 cr (+37%)",
@@ -84,7 +84,7 @@
   },
   "business_stage": "Scaling: a five-year-old company (incorporated May 2021) moving from selling MPCVD machines to growing, polishing and setting its own lab-grown diamonds, with 912 captive machines installed and 1,800 more funded by the issue",
   "reference_note": "Rs 512-539 and lot 27 as announced by the company and reported (BusinessToday, Kotak Neo, Groww, 15-Dec-2026); RHP prints [●]",
-  "call_basis": "Upper band Rs 539: Neutral fair value Rs 234.7 (-56.5%), more than 30% below the price, and Bull Rs 268.2 (-50.2%) also below it, so the Avoid limb applies. Subscribe would need about Rs 261 or below; Neutral would apply between about Rs 261 and Rs 335.",
+  "call_basis": "Upper band Rs 539: Neutral fair value Rs 312.2 (DCF Rs 309.3 and relative Rs 313.5 blended 30:70) is 42.1% below the price, more than 30%, and the Bull value Rs 415.6 (-22.9%) is also below it, so the Avoid limb of the call rule (ROUTINE.md hard rule 6) applies. At the Rs 512 floor the Neutral value is 39.0% below. Subscribe would need about Rs 347 or below; Neutral would apply between about Rs 347 and Rs 446. The relative value rests on one indirect peer (Goldiam: P/E 24.49x, P/B 2.89x), with the P/E leg scaled by a growth factor of 1.19 (Neutral revenue growth 15.9% a year against 12% assumed peer growth); using Goldiam's one-year FY26 growth of 25.1% instead would lower the Neutral value to about Rs 252, so the call does not turn on that choice. Re-issued 17-Dec-2026 under the recalibrated house model (previously Avoid at Rs 234.7).",
   "files": {
     "screening": "ANJALI_LABTECH_LTD_01_Screening.xlsx",
     "anchor": "ANJALI_LABTECH_LTD_02_Anchor_QIB.xlsx",
@@ -94,31 +94,28 @@
   },
   "model": {
     "bear": {
-      "dcf": 120.8569,
-      "relative": 276.9928,
-      "blended": 198.9248,
-      "upside_floor": -0.6115,
-      "upside_cap": -0.6309
+      "dcf": 152.6732,
+      "relative": 227.9013,
+      "blended": 205.3328,
+      "upside_floor": -0.599,
+      "upside_cap": -0.619
     },
     "neutral": {
-      "dcf": 192.4565,
-      "relative": 276.9928,
-      "blended": 234.7246,
-      "upside_floor": -0.5416,
-      "upside_cap": -0.5645
+      "dcf": 309.3398,
+      "relative": 313.4771,
+      "blended": 312.2359,
+      "upside_floor": -0.3902,
+      "upside_cap": -0.4207
     },
-    "flags": [
-      "AMBER: DCF and relative diverge by -30.5% - the divergence is the finding; name its cause",
-      "AMBER: TV above 75% of EV - DCF is mostly a terminal guess"
-    ],
+    "flags": [],
     "reverse_dcf": "The price asks the business to deliver 115.8 times its current free cash flow, in perpetuity.",
     "objects_floor": null,
     "bull": {
-      "dcf": 259.4847,
-      "relative": 276.9928,
-      "blended": 268.2387,
-      "upside_floor": -0.4761,
-      "upside_cap": -0.5023
+      "dcf": 464.1896,
+      "relative": 394.8125,
+      "blended": 415.6256,
+      "upside_floor": -0.1882,
+      "upside_cap": -0.2289
     }
   },
   "counts": {
@@ -132,5 +129,6 @@
     "Customer / supplier / geographic concentration",
     "SME conditions"
   ],
-  "analysed_on": "2026-12-16"
+  "analysed_on": "2026-12-17",
+  "first_analysed_on": "2026-12-16"
 }

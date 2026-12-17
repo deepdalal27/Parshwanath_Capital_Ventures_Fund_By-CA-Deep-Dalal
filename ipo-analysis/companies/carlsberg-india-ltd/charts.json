@@ -1,7 +1,7 @@
 {
  "slug": "carlsberg-india-ltd",
  "company": "Carlsberg India Limited",
- "generated": "2026-12-14T13:15Z",
+ "generated": "2026-12-17T10:11Z",
  "kpis": [
   {
    "label": "Revenue FY26",
@@ -57,10 +57,10 @@
   },
   {
    "label": "Blended value (Neutral)",
-   "value": 336.6262,
+   "value": 419.606,
    "fmt": "rs",
    "sub": "vs reference",
-   "subval": -0.2079,
+   "subval": -0.0127,
    "subfmt": "pct"
   },
   {
@@ -110,7 +110,7 @@
   {
    "level": "GUARD",
    "title": "Valuation model guard",
-   "detail": "AMBER: DCF and relative diverge by -82.2% - the divergence is the finding; name its cause",
+   "detail": "AMBER: DCF and relative diverge by -74.5% - the divergence is the finding; name its cause",
    "page": ""
   },
   {
@@ -355,46 +355,46 @@
   "reference_note": "Rs 404-425 as announced by the company and reported (Upstox, BusinessToday, Kotak Neo); RHP prints [●]",
   "scenarios": {
    "bear": {
-    "dcf": 75.9674,
-    "relative": 571.3961,
-    "blended": 323.6817,
-    "upside_floor": -0.1988,
-    "upside_cap": -0.2384
+    "dcf": 95.5955,
+    "relative": 471.1824,
+    "blended": 358.5063,
+    "upside_floor": -0.1126,
+    "upside_cap": -0.1565
    },
    "neutral": {
-    "dcf": 101.8562,
-    "relative": 571.3961,
-    "blended": 336.6262,
-    "upside_floor": -0.1668,
-    "upside_cap": -0.2079
+    "dcf": 137.9542,
+    "relative": 540.3139,
+    "blended": 419.606,
+    "upside_floor": 0.0386,
+    "upside_cap": -0.0127
    },
    "bull": {
-    "dcf": 128.0675,
-    "relative": 571.3961,
-    "blended": 349.7318,
-    "upside_floor": -0.1343,
-    "upside_cap": -0.1771
+    "dcf": 182.0051,
+    "relative": 590.7981,
+    "blended": 468.1602,
+    "upside_floor": 0.1588,
+    "upside_cap": 0.1016
    }
   },
   "objects_floor": null,
-  "wacc": 0.142,
-  "tv_share": 0.6837,
+  "wacc": 0.125,
+  "tv_share": 0.5672,
   "reverse": {
    "sentence": "The price asks the business to deliver 51.7 times its current free cash flow, in perpetuity.",
    "levers": [
     {
      "label": "Lever 1 - implied perpetual growth on current FCFF",
-     "required": 0.1203448526015044,
-     "actual": 0.045
+     "required": 0.10366721469062386,
+     "actual": 0.06
     },
     {
      "label": "Lever 2 - implied WACC at terminal g",
-     "required": 0.06519880662537131,
-     "actual": 0.142
+     "required": 0.08048874164870198,
+     "actual": 0.125
     },
     {
      "label": "Lever 3 - required EBIT margin (steady state)",
-     "required": 0.39103304374497394,
+     "required": 0.2744697234477818,
      "actual": 0.0723
     },
     {
@@ -450,54 +450,54 @@
  "sensitivity": {
   "wacc_g": {
    "rows": [
-    0.122,
-    0.132,
-    0.142,
-    0.152,
-    0.162
+    0.105,
+    0.115,
+    0.125,
+    0.135,
+    0.145
    ],
    "cols": [
-    0.035,
-    0.04,
-    0.045,
     0.05,
-    0.055
+    0.055,
+    0.06,
+    0.065,
+    0.07
    ],
    "values": [
     [
-     117.463,
-     120.6908,
-     124.3233,
-     128.4448,
-     133.1649
+     173.851,
+     181.9679,
+     191.8659,
+     204.2127,
+     220.0581
     ],
     [
-     106.776,
-     109.1519,
-     111.7886,
-     114.7339,
-     118.0479
+     149.0317,
+     154.0692,
+     160.0055,
+     167.1104,
+     175.7734
     ],
     [
-     98.1091,
-     99.8958,
-     101.8562,
-     104.0187,
-     106.4179
+     130.8783,
+     134.1696,
+     137.9542,
+     142.3553,
+     147.5411
     ],
     [
-     90.9432,
-     92.3101,
-     93.7957,
-     95.4174,
-     97.1961
+     117.0355,
+     119.2688,
+     121.7894,
+     124.6589,
+     127.9579
     ],
     [
-     84.9228,
-     85.9833,
-     87.1264,
-     88.3632,
-     89.7069
+     106.14,
+     107.6995,
+     109.4341,
+     111.3765,
+     113.5684
     ]
    ]
   },
@@ -518,39 +518,39 @@
    ],
    "values": [
     [
-     85.817,
-     99.8022,
-     113.7875,
-     127.7727,
-     141.758
+     111.7406,
+     132.131,
+     152.5215,
+     172.912,
+     193.3025
     ],
     [
-     79.8514,
-     93.8366,
-     107.8219,
-     121.8071,
-     135.7923
+     104.4569,
+     124.8474,
+     145.2379,
+     165.6284,
+     186.0188
     ],
     [
-     73.8858,
-     87.871,
-     101.8562,
-     115.8415,
-     129.8267
+     97.1733,
+     117.5638,
+     137.9542,
+     158.3447,
+     178.7352
     ],
     [
-     67.9201,
-     81.9054,
-     95.8906,
-     109.8759,
-     123.8611
+     89.8896,
+     110.2801,
+     130.6706,
+     151.0611,
+     171.4515
     ],
     [
-     61.9545,
-     75.9398,
-     89.925,
-     103.9102,
-     117.8955
+     82.606,
+     102.9965,
+     123.3869,
+     143.7774,
+     164.1679
     ]
    ]
   }

@@ -11,7 +11,7 @@ Each issuer lives in `ipo-analysis/companies/<slug>/`. `<slug>` is lower-case wi
 
 **Rule: never invent a figure.** Leave a key out and its cell stays **blank** in the workbook, a declared gap.
 Log the gap in `facts.screening.gaps` and in the note's data-gaps table.
-Only house-policy keys (tax rate, CAPM inputs, g = 4.5%, blend weights, lock-in days and so on) fall back to defaults.
+Only house-policy keys (tax rate, CAPM inputs, g = 6%, blend weights, lock-in days and so on) fall back to defaults.
 
 Units: Rs crore; valuation share counts in **crore**; overhang share counts in **lakh**; percentages as decimals (`0.25`);
 dates as `"YYYY-MM-DD"`.
@@ -56,7 +56,7 @@ dates as `"YYYY-MM-DD"`.
 }
 ```
 
-Optional valuation overrides (house policy, defaults apply if absent): `tax rf beta erp size csp kd dw g w_dcf w_pe w_eve w_pb rel_disc capex_y1`.
+Optional valuation overrides (house policy, defaults apply if absent): `tax rf beta erp size csp kd dw g w_dcf w_pe w_eve w_pb rel_disc capex_y1 peer_g`.
 
 ## facts.json: earnings_quality (optional, expected on every report)
 

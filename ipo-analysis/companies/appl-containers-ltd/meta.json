@@ -57,31 +57,31 @@
   },
   "model": {
     "bear": {
-      "dcf": 111.7481,
-      "relative": 553.0449,
-      "blended": 332.3965,
-      "upside_floor": -0.5705,
-      "upside_cap": -0.5941
+      "dcf": 145.0844,
+      "relative": 509.9397,
+      "blended": 400.4831,
+      "upside_floor": -0.4826,
+      "upside_cap": -0.511
     },
     "neutral": {
-      "dcf": 197.1703,
-      "relative": 553.0449,
-      "blended": 375.1076,
-      "upside_floor": -0.5154,
-      "upside_cap": -0.542
+      "dcf": 298.8322,
+      "relative": 665.1061,
+      "blended": 555.2239,
+      "upside_floor": -0.2827,
+      "upside_cap": -0.3221
     },
     "flags": [
-      "AMBER: DCF and relative diverge by -64.3% - the divergence is the finding; name its cause",
+      "AMBER: DCF and relative diverge by -55.1% - the divergence is the finding; name its cause",
       "RED: objects floor sits above blended fair value"
     ],
     "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
     "objects_floor": 836.5736,
     "bull": {
-      "dcf": 308.7111,
-      "relative": 553.0449,
-      "blended": 430.878,
-      "upside_floor": -0.4433,
-      "upside_cap": -0.4739
+      "dcf": 518.0068,
+      "relative": 741.577,
+      "blended": 674.5059,
+      "upside_floor": -0.1285,
+      "upside_cap": -0.1764
     }
   },
   "counts": {
@@ -95,10 +95,10 @@
     "Customer / supplier / geographic concentration",
     "Auditor qualifications / changes"
   ],
-  "analysed_on": "2026-12-15",
+  "analysed_on": "2026-12-17",
   "call": "Avoid",
-  "call_basis": "Upper band Rs 819: Neutral fair value Rs 375.1 (-54.2%), more than 30% below the price, and Bull Rs 430.9 (-47.4%) also below it, so the Avoid limb applies. Subscribe would need about Rs 417 or below; Neutral would apply between about Rs 431 and Rs 536.",
-  "headline": "A four-year-old Bhavnagar container maker whose FY24-25 profits came from one 13,000-container order; at Rs 819 the price is 77.8x post-issue FY26 EPS against a peer median of 44.8x, and only the one-order FY25 earnings support it; Neutral fair value Rs 375, 54% below the cap.",
+  "call_basis": "Upper band Rs 819: Neutral fair value Rs 555.2 (-32.2%), more than 30% below the price, and Bull Rs 674.5 (-17.6%) also below it, so the Avoid limb applies, narrowly: at the Rs 774 floor the Neutral value is 28.3% below the price and the call would be Neutral. Subscribe would need about Rs 607 or below (the size premium applies below about Rs 668); Neutral would apply up to about Rs 793. Re-issued 17-Dec-2026 under the recalibrated house model (previous Neutral value Rs 375.1, also Avoid).",
+  "headline": "A four-year-old Bhavnagar container maker whose FY24-25 profits came from one 13,000-container order; at Rs 819 the price is 77.8x post-issue FY26 EPS against a peer median of 44.8x, and only the one-order FY25 earnings support it; Neutral fair value Rs 555, 32% below the cap (28% below the Rs 774 floor).",
   "red_flags": [
     "Revenue Rs 325.8 cr in FY25 fell 64% to Rs 117.6 cr in FY26 once the single 13,000-container order (82% of FY25 revenue) was delivered; plant utilisation 20.7% in FY26 and 19.9% in Q1 FY27",
     "P/E 77.8x post-issue FY26 EPS (company basis 69.8x) against the RHP peers' 40.9-48.6x; EV/EBITDA about 50x FY26",
@@ -132,5 +132,6 @@
       "Steel price swings on fixed-price orders",
       "Execution delays carry liquidated damages"
     ]
-  }
+  },
+  "first_analysed_on": "2026-12-15"
 }

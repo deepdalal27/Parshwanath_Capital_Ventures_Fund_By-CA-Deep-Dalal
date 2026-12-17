@@ -12,6 +12,8 @@
 > - **Units:** Rs crore (RHP Rs million / 10).
 > - **Page cites:** printed page numbers.
 
+> **Method update, 17-Dec-2026.** Re-issued under the recalibrated house valuation model (back-tested on the 15 listed IPOs we covered: the old model sat below market for 14 of 15). Previous call: Neutral (Neutral fair value Rs 79.7); now: Subscribe (Rs 111.5). Business analysis and RHP figures are unchanged.
+
 ## 1. Business of the company
 
 Svatantra Microfin is an **NBFC-MFI**: it lends small, unsecured, joint-liability group loans to women in rural and semi-urban India. A subsidiary, **Svatantra Micro Housing Finance Corporation Ltd (SMHFCL)**, makes affordable housing loans. It is promoted by **Ananyashree Birla** and her company **Antimatter Media**. By the CRISIL report it commissioned, it is the **second-largest NBFC-MFI** by MFI AUM and the fastest-growing over FY24-26 (MFI AUM CAGR 20.87%) (p. 122).
@@ -109,16 +111,6 @@ Source: pp. 123, 130-131.
 - **Cash flow:** CFO is negative because loan growth runs through operating cash flow (net loans +Rs 6,696 cr in FY26). Borrowings and Rs 1,415 cr of equity since FY24 funded it.
 - **Capital:** Tier I CRAR at the MFI entity is 20.99% at Sep-26 against a 10% minimum (15% total), down from 23.18% as growth outpaced profit (p. 123). The issue lifts Tier I by about a third.
 
-### As disclosed by the company (Basis for Offer Price)
-
-| | Basic | Diluted |
-|---|---:|---:|
-| FY26 EPS (Rs) | 9.17 | 9.13 |
-| P/E at Rs 104 | 11.3x | 11.4x |
-| P/E at Rs 110 | 12.0x | 12.0x |
-
-Industry P/E (issuer's three NBFC-MFI peers): high 20.07x, low 8.04x, average 14.52x; P/B high 2.02x, low 0.94x, average 1.30x. NAV per share Rs 58.82 (Mar-26) and Rs 67.76 (Sep-26); RoNW FY26 15.63% (pp. 128-130).
-
 <!-- company-disclosed:start -->
 ### As disclosed by the company (Basis for Offer Price)
 
@@ -130,7 +122,7 @@ Industry P/E (issuer's three NBFC-MFI peers): high 20.07x, low 8.04x, average 14
 | P/E at cap price Rs 110 (basic / diluted) | 12.00x / 12.05x |
 | Industry peer P/E (highest / lowest / average) | 20.07x / 8.04x / 14.52x |
 
-Source: RHP pp. 128-130 (Basis for Offer Price); PAT pp. 367-368. The RHP prints the issuer's P/E as [●] until the price band is fixed; the P/E shown is the band divided by the company's own EPS, the computation the price-band advertisement makes. These are pre-issue, latest-full-year figures; our own P/E elsewhere in this report is on post-issue shares. EPS on weighted shares (about 70.8 crore in FY26; equity of Rs 500.02 cr was issued during the year). At Rs 110 the post-issue share count is about 92.72 crore (80.31 crore pre-issue + 12.41 crore fresh), so FY26 PAT gives Rs 7.00 per share (P/E 15.7x); trailing-twelve-month PAT to Sep-26 (Rs 1,186.11 cr) gives 8.6x. Industry P/E is from the issuer's three NBFC-MFI peers at NSE closing prices of 2-Dec-2026 (p. 129). Band as announced by the company and reported (IPO Guru, Chittorgarh); the RHP prints [●].
+Source: RHP pp. 128-130 (Basis for Offer Price); PAT pp. 367-368. The RHP prints the issuer's P/E as [●] until the price band is fixed; the P/E shown is the band divided by the company's own EPS, the computation the price-band advertisement makes. These are pre-issue, latest-full-year figures; our own P/E elsewhere in this report is on post-issue shares. EPS on weighted shares (about 70.8 crore in FY26; equity of Rs 500.02 cr was issued during the year). At Rs 110 the post-issue share count is about 92.72 crore (80.31 crore pre-issue + 12.41 crore fresh), so FY26 PAT gives Rs 7.00 per share (P/E 15.7x); trailing-twelve-month PAT to Sep-26 (Rs 1,186.11 cr) gives 8.6x. Industry P/E is from the issuer's three NBFC-MFI peers at NSE closing prices of 2-Dec-2026 (p. 129). Band as announced by the company and reported (IPO Guru, Chittorgarh); the RHP prints [●]. Other ratios in the Basis for Offer Price: peer P/B high 2.02x, low 0.94x, average 1.30x; NAV per share Rs 58.82 (Mar-26) and Rs 67.76 (Sep-26); RoNW FY26 15.63% (pp. 128-130).
 <!-- company-disclosed:end -->
 
 ### Is the reported P/E right?
@@ -163,28 +155,34 @@ The company's 12.0x uses **pre-issue weighted shares** (PAT Rs 649.40 cr / EPS R
 Source: issuer's peer table (pp. 128-130). Svatantra's multiples are on 94.84 crore fully diluted shares, FY26 PAT and Mar-26 net worth plus net fresh proceeds.
 
 - **On earnings** the issue is priced at the peer median; **on book** it is at 1.8x the median. A higher ROE (15.6% against peers' 6-12%) partly justifies a book premium; CreditAccess, the largest MFI, trades at 2.02x book on a 10.6% RoNW.
-- **Relative value:** P/E median 15.45x x Rs 6.85 = Rs 105.8; P/B median 0.94x x Rs 63.92 post-issue book = Rs 60.1; average **Rs 82.8**. If CreditAccess's 2.02x is used for the book leg instead of the median, the relative value is about Rs 117.5 and the Neutral blend about Rs 97 (-11.7%): still Neutral.
+- **Relative value (Neutral):** P/E median 15.45x x Rs 6.85 = Rs 105.8, scaled by the growth factor of **1.37** to **Rs 144.7**; P/B median 0.94x x Rs 63.92 post-issue book = **Rs 59.9**, not growth-adjusted; equal weights (the lender override: no EV/EBITDA leg) give **Rs 102.3**.
+- **Growth factor:** it compares our Neutral five-year revenue CAGR of **19.2%** with the 12% house default for peers ((1.192 / 1.12)^5, bounded at 0.75-1.60). It is 0.94 in Bear (10.7% CAGR) and 1.60 in Bull (23.9% CAGR, at the cap).
+- **Book leg at CreditAccess's multiple:** using its 2.02x instead of the median, the relative value is about Rs 136.9 and the Neutral blend about Rs 135.7 (+23.3%).
 
 ### DCF and fair value
 
 **Method (lender adaptation).** The house engine is an FCFF model; it is run here as an **FCFE / excess-return model**:
-- debt weight 0, so the discount rate is the cost of equity (16.2%);
+- debt weight 0, so the discount rate is the cost of equity (12.5%: risk-free 6.5%, beta 1.0, ERP 6%; no size premium above a Rs 1,000 cr market cap);
 - borrowings are not net debt (they are the raw material), so "EBITDA" is profit before tax plus D&A;
 - the working-capital line is the **equity needed against loans** (20% of net loans), so growth consumes equity;
 - net worth above that need (Rs 642.66 cr at Mar-26) is surplus capital, entered as negative net debt;
-- terminal return on reinvested equity 17% Neutral (14% Bear, 20% Bull), against ROAE of 15.0-18.1% in FY24-26.
+- terminal return on reinvested equity 17% Neutral (14% Bear, 20% Bull), against ROAE of 15.0-18.1% in FY24-26;
+- terminal growth 6%, reached after a five-year fade: growth steps down from 12% in FY31 to 11% in FY32 and 7% in FY36, when Neutral revenue is about Rs 15,277 cr and free cash to equity about Rs 1,544 cr;
+- blend 30% DCF and 70% relative (house weights).
 
 | Rs per share | Bear | Neutral | Bull |
 |---|---:|---:|---:|
-| DCF (FCFE) | 47.3 | 76.6 | 118.2 |
-| Relative (P/E, P/B) | 82.8 | 82.8 | 82.8 |
-| **Blended 50:50** | **65.0** | **79.7** | **100.5** |
-| vs Rs 110 | -40.9% | **-27.5%** | -8.6% |
-| vs Rs 104 | -37.5% | -23.3% | -3.3% |
+| DCF (FCFE) | 68.1 | 132.9 | 225.4 |
+| Relative (P/E, P/B) | 79.9 | 102.3 | 114.6 |
+| **Blended 30:70** | **76.4** | **111.5** | **147.8** |
+| vs Rs 110 | -30.6% | **+1.3%** | +34.4% |
+| vs Rs 104 | -26.6% | +7.2% | +42.2% |
 
-- **Free cash to equity** is negative for the first two years in the Neutral case (Rs -325 cr and -88 cr), because a lender growing 20-30% must retain its profit to fund loans. Terminal value is 97% of the DCF (AMBER flag), so the DCF is mostly a terminal estimate.
-- **Sensitivity to the capital assumption:** at 18% of loans the Neutral value is Rs 83.9 (-23.7%). At 23% (the Mar-26 CRAR) it is Rs 73.5 (-33.2%), and treating all net worth as required capital gives Rs 73.2 (-33.4%). Both of those would read Avoid, but both DCFs are degenerate (terminal value over 100% of value) and ignore the surplus capital already on the balance sheet.
-- **Sensitivity to earnings:** valuing on trailing-twelve-month PAT (Rs 1,186 cr) instead of FY26 PAT lifts the relative value to Rs 126.6 and the Neutral blend to **Rs 101.6 (-7.6%)**, which would read Subscribe. The gap between these two numbers is the real question in this issue: whether H1 FY27's credit cost lasts.
+- **Free cash to equity** is negative for the first two years in the Neutral case (Rs -325 cr and -88 cr), because a lender growing 20-30% must retain its profit to fund loans. Terminal value is 78% of the DCF enterprise value (AMBER flag: above 75%), so the DCF is mostly a terminal estimate.
+- **DCF above relative (AMBER flag, +29.9%):** at a 12.5% cost of equity, a 17% terminal return on reinvested equity creates value that the peers' multiples (P/B 0.94x on RoNW of 6-12%) do not price. The 70% relative weight keeps the blend near the peers' pricing.
+- **Sensitivity to the capital assumption** (required and surplus capital reset on the Mar-26 loan book): at 18% of loans the Neutral value is Rs 114.7 (+4.3%). At 23% (the Mar-26 CRAR) it is Rs 106.6 (-3.1%), and treating all net worth as required capital gives Rs 106.2 (-3.4%). All three stay inside the -10% line, though at 23% the terminal value rises to 85% of the DCF.
+- **Sensitivity to earnings:** valuing on trailing-twelve-month PAT (Rs 1,186 cr) instead of FY26 PAT lifts the relative value to Rs 162.1 and the Neutral blend to **Rs 153.3 (+39.4%)**. Trailing earnings already carry part of the growth the factor rewards; without the factor the blend is Rs 128.5 (+16.8%). Whether H1 FY27's credit cost lasts is still the real question in this issue.
+- **Peer multiples and cost of equity:** a fall of about 17% in the peers' multiples would take the Neutral value past the -10% line. A cost of equity of 14.5% instead of 12.5% gives a DCF of Rs 98.3 and a blend of about Rs 101 (-8%).
 - **Reverse DCF:** with free cash flow negative now, no multiple can be stated; the price assumes cash generation turns positive as growth slows.
 
 ## 8. Areas to watch and growth drivers
@@ -201,8 +199,8 @@ Source: issuer's peer table (pp. 128-130). Svatantra's multiples are on 94.84 cr
 - Lock-in expiry for about 25 crore non-promoter pre-issue shares (27% of post-issue capital) six months after listing.
 
 ### What would change our view
-- Two more quarters of credit cost near 1-2% with 25%+ AUM growth would support the trailing-earnings case (about Rs 100, Subscribe territory).
-- A rise in GS3 above FY25's 2.34%, or a state-level repayment disruption, would move the view towards Bear.
+- Two more quarters of credit cost near 1-2% with 25%+ AUM growth would support the trailing-earnings case (about Rs 128-153).
+- A rise in GS3 above FY25's 2.34%, or a state-level repayment disruption, would move the view towards Bear (Rs 76.4, 30.6% below the price).
 
 ### Risks
 - **Credit:** unsecured microloans turn quickly when borrowers are over-leveraged.
@@ -212,13 +210,14 @@ Source: issuer's peer table (pp. 128-130). Svatantra's multiples are on 94.84 cr
 
 ## 9. Conclusion
 
-**Call: Neutral, at the upper band of Rs 110** (and at the Rs 104 floor).
-- **Fair value:** the Neutral fair value is **Rs 79.7, 27.5% below the price**, inside the -10% to -30% band, so the Neutral limb of the rule applies. Bull is Rs 100.5 (-8.6%) and Bear Rs 65.0. It would read Subscribe below about Rs 88.6 and Avoid above about Rs 113.9.
+**Call: Subscribe, at the upper band of Rs 110** (and at the Rs 104 floor).
+- **Fair value:** the Neutral fair value is **Rs 111.5, 1.3% above the price** (DCF Rs 132.9, relative Rs 102.3, blended 30:70). That is inside the -10% line, so the Subscribe limb of the rule applies. Bull is Rs 147.8 (+34.4%) and Bear Rs 76.4 (-30.6%). At Rs 104 the Neutral value is 7.2% above.
+- **Thresholds:** the call stays Subscribe up to about Rs 123.9. Above that it would read Neutral, and Avoid only above about Rs 159.3.
 
-Svatantra is a well-run, fast-growing microfinance lender that came through the 2024-26 stress better than its peers. At Rs 110 it is priced at the peer median on FY26 earnings (15.7x) but at 1.7x book, well above the 0.94x median. **The call is a balance of two readings:**
-- **On FY26 earnings,** a stress year, the issue is about 27% above fair value.
-- **On trailing earnings** with H1 FY27's 0.9% credit cost, it is close to fair value (Rs 101.6). That needs the benign credit cycle to last, and microfinance cycles have not.
-- **The capital assumption matters:** at 23% required capital the value falls to about Rs 73.5 and the call would be Avoid.
+Svatantra is a well-run, fast-growing microfinance lender that came through the 2024-26 stress better than its peers. At Rs 110 it is priced at the peer median on FY26 earnings (15.7x) but at 1.7x book, well above the 0.94x median. **The call is close to the line, and three things decide it:**
+- **On FY26 earnings,** a stress year, the value is at the price (Rs 111.5). It is helped by a growth factor of 1.37 for our 19% revenue CAGR against the peers' 12%.
+- **On trailing earnings** with H1 FY27's 0.9% credit cost, it is well above (Rs 128-153). That needs the benign credit cycle to last, and microfinance cycles have not.
+- **The capital assumption:** at 23% required capital the value is about Rs 106.6 (-3.1%), still Subscribe. A fall of about 17% in peer multiples would move the call to Neutral.
 
 ## Appendix A: Offer, anchor book and lock-ins
 

@@ -1,7 +1,7 @@
 {
  "slug": "harit-industries-ltd",
  "company": "Harit Industries Limited",
- "generated": "2026-12-16T13:16Z",
+ "generated": "2026-12-17T10:11Z",
  "kpis": [
   {
    "label": "Revenue FY26",
@@ -57,10 +57,10 @@
   },
   {
    "label": "Blended value (Neutral)",
-   "value": 97.857,
+   "value": 110.4107,
    "fmt": "rs",
    "sub": "vs reference",
-   "subval": -0.1845,
+   "subval": -0.0799,
    "subfmt": "pct"
   },
   {
@@ -110,7 +110,7 @@
   {
    "level": "GUARD",
    "title": "Valuation model guard",
-   "detail": "AMBER: DCF and relative diverge by -64.1% - the divergence is the finding; name its cause",
+   "detail": "AMBER: DCF and relative diverge by -37.9% - the divergence is the finding; name its cause",
    "page": ""
   },
   {
@@ -350,46 +350,46 @@
   "reference_note": "Upper band Rs 120 (fresh issue fixed at Rs 69.9984 cr = 58,33,200 shares; no OFS). At Rs 120: market cap Rs 248.0 cr post-issue; P/E 17.6x on FY26 PAT on post-issue shares (12.04x on the company's EPS of Rs 9.97 on weighted pre-issue shares); P/B 1.8x on the RHP's post-issue NAV of Rs 67.93; EV/EBITDA about 10.9x. RHP peers Orbit Exports 21.1x, Himatsingka Seide 13.5x, Shree Karni Fabcom 24.8x. Pre-IPO investors paid Rs 125 a share in Jan-2026, above the band.",
   "scenarios": {
    "bear": {
-    "dcf": 36.5936,
-    "relative": 144.0626,
-    "blended": 90.3281,
-    "upside_floor": -0.2076,
-    "upside_cap": -0.2473
+    "dcf": 52.8011,
+    "relative": 108.047,
+    "blended": 91.4732,
+    "upside_floor": -0.1976,
+    "upside_cap": -0.2377
    },
    "neutral": {
-    "dcf": 51.6513,
-    "relative": 144.0626,
-    "blended": 97.857,
-    "upside_floor": -0.1416,
-    "upside_cap": -0.1845
+    "dcf": 77.3274,
+    "relative": 124.5893,
+    "blended": 110.4107,
+    "upside_floor": -0.0315,
+    "upside_cap": -0.0799
    },
    "bull": {
-    "dcf": 66.8162,
-    "relative": 144.0626,
-    "blended": 105.4394,
-    "upside_floor": -0.0751,
-    "upside_cap": -0.1213
+    "dcf": 104.0082,
+    "relative": 141.4105,
+    "blended": 130.1898,
+    "upside_floor": 0.142,
+    "upside_cap": 0.0849
    }
   },
   "objects_floor": null,
-  "wacc": 0.1431,
-  "tv_share": 0.7066,
+  "wacc": 0.1215,
+  "tv_share": 0.5877,
   "reverse": {
    "sentence": "The price asks the business to deliver 165.2 times its current free cash flow, in perpetuity.",
    "levers": [
     {
      "label": "Lever 1 - implied perpetual growth on current FCFF",
-     "required": 0.13619276908371813,
-     "actual": 0.045
+     "required": 0.11472271327415111,
+     "actual": 0.06
     },
     {
      "label": "Lever 2 - implied WACC at terminal g",
-     "required": 0.051324700792903084,
-     "actual": 0.1431
+     "required": 0.06641548597174858,
+     "actual": 0.1215
     },
     {
      "label": "Lever 3 - required EBIT margin (steady state)",
-     "required": 0.34329524986081295,
+     "required": 0.2474859021790007,
      "actual": 0.1525
     },
     {
@@ -445,54 +445,54 @@
  "sensitivity": {
   "wacc_g": {
    "rows": [
-    0.1231,
-    0.1331,
-    0.1431,
-    0.1531,
-    0.1631
+    0.1015,
+    0.1115,
+    0.1215,
+    0.1315,
+    0.1415
    ],
    "cols": [
-    0.035,
-    0.04,
-    0.045,
     0.05,
-    0.055
+    0.055,
+    0.06,
+    0.065,
+    0.07
    ],
    "values": [
     [
-     66.471,
-     67.5612,
-     68.7638,
-     70.1019,
-     71.6055
+     110.3466,
+     114.9636,
+     120.6462,
+     127.8329,
+     137.2404
     ],
     [
-     57.9114,
-     58.5414,
-     59.22,
-     59.9558,
-     60.7598
+     89.5148,
+     91.9242,
+     94.7666,
+     98.1818,
+     102.377
     ],
     [
-     50.9719,
-     51.3045,
-     51.6513,
-     52.0144,
-     52.3967
+     74.5912,
+     75.8688,
+     77.3274,
+     79.0151,
+     80.9986
     ],
     [
-     45.239,
-     45.3757,
-     45.508,
-     45.6349,
-     45.7559
+     63.3945,
+     64.0543,
+     64.7853,
+     65.6035,
+     66.5302
     ],
     [
-     40.4284,
-     40.4348,
-     40.4265,
-     40.4018,
-     40.3583
+     54.6979,
+     55.0067,
+     55.3364,
+     55.6912,
+     56.0762
     ]
    ]
   },
@@ -513,39 +513,39 @@
    ],
    "values": [
     [
-     46.3021,
-     51.4832,
-     56.6642,
-     61.8453,
-     67.0263
+     67.9812,
+     75.6948,
+     83.4083,
+     91.1219,
+     98.8354
     ],
     [
-     43.7956,
-     48.9767,
-     54.1578,
-     59.3388,
-     64.5199
+     64.9408,
+     72.6543,
+     80.3679,
+     88.0814,
+     95.795
     ],
     [
-     41.2892,
-     46.4702,
-     51.6513,
-     56.8324,
-     62.0134
+     61.9003,
+     69.6139,
+     77.3274,
+     85.041,
+     92.7546
     ],
     [
-     38.7827,
-     43.9638,
-     49.1448,
-     54.3259,
-     59.5069
+     58.8599,
+     66.5735,
+     74.287,
+     82.0006,
+     89.7141
     ],
     [
-     36.2763,
-     41.4573,
-     46.6384,
-     51.8194,
-     57.0005
+     55.8195,
+     63.533,
+     71.2466,
+     78.9601,
+     86.6737
     ]
    ]
   }

@@ -1,7 +1,7 @@
 {
  "slug": "hotel-polo-towers-ltd",
  "company": "Hotel Polo Towers Limited",
- "generated": "2026-12-15T13:26Z",
+ "generated": "2026-12-17T10:11Z",
  "kpis": [
   {
    "label": "Revenue FY26",
@@ -57,10 +57,10 @@
   },
   {
    "label": "Blended value (Neutral)",
-   "value": 101.8632,
+   "value": 128.092,
    "fmt": "rs",
    "sub": "vs reference",
-   "subval": -0.6199,
+   "subval": -0.522,
    "subfmt": "pct"
   },
   {
@@ -104,7 +104,7 @@
   {
    "level": "GUARD",
    "title": "Valuation model guard",
-   "detail": "AMBER: DCF and relative diverge by -69.7% - the divergence is the finding; name its cause",
+   "detail": "AMBER: DCF and relative diverge by -52.8% - the divergence is the finding; name its cause",
    "page": ""
   },
   {
@@ -381,46 +381,46 @@
   "reference_note": "Rs 255-268 and lot 55 as announced by the company and reported (Business Standard, Kotak Neo, Chittorgarh); RHP prints [●]",
   "scenarios": {
    "bear": {
-    "dcf": 36.2857,
-    "relative": 156.4106,
-    "blended": 96.3482,
-    "upside_floor": -0.6222,
-    "upside_cap": -0.6405
+    "dcf": 46.757,
+    "relative": 134.0956,
+    "blended": 107.894,
+    "upside_floor": -0.5769,
+    "upside_cap": -0.5974
    },
    "neutral": {
-    "dcf": 47.3157,
-    "relative": 156.4106,
-    "blended": 101.8632,
-    "upside_floor": -0.6005,
-    "upside_cap": -0.6199
+    "dcf": 71.8425,
+    "relative": 152.1989,
+    "blended": 128.092,
+    "upside_floor": -0.4977,
+    "upside_cap": -0.522
    },
    "bull": {
-    "dcf": 61.3959,
-    "relative": 156.4106,
-    "blended": 108.9033,
-    "upside_floor": -0.5729,
-    "upside_cap": -0.5936
+    "dcf": 107.5949,
+    "relative": 176.274,
+    "blended": 155.6703,
+    "upside_floor": -0.3895,
+    "upside_cap": -0.4191
    }
   },
   "objects_floor": null,
-  "wacc": 0.1446,
-  "tv_share": 0.852,
+  "wacc": 0.115,
+  "tv_share": 0.7507,
   "reverse": {
    "sentence": "The price asks the business to deliver 185.2 times its current free cash flow, in perpetuity.",
    "levers": [
     {
      "label": "Lever 1 - implied perpetual growth on current FCFF",
-     "required": 0.138420435306963,
-     "actual": 0.045
+     "required": 0.10897936778871929,
+     "actual": 0.06
     },
     {
      "label": "Lever 2 - implied WACC at terminal g",
-     "required": 0.05064125072341313,
-     "actual": 0.1446
+     "required": 0.06572222561417983,
+     "actual": 0.115
     },
     {
      "label": "Lever 3 - required EBIT margin (steady state)",
-     "required": 2.3341444665647804,
+     "required": 1.482067625444738,
      "actual": 0.2675
     },
     {
@@ -476,54 +476,54 @@
  "sensitivity": {
   "wacc_g": {
    "rows": [
-    0.1246,
-    0.1346,
-    0.1446,
-    0.1546,
-    0.1646
+    0.095,
+    0.105,
+    0.115,
+    0.125,
+    0.135
    ],
    "cols": [
-    0.035,
-    0.04,
-    0.045,
     0.05,
-    0.055
+    0.055,
+    0.06,
+    0.065,
+    0.07
    ],
    "values": [
     [
-     55.6383,
-     56.2424,
-     56.9066,
-     57.6429,
-     58.4668
+     98.5602,
+     103.4371,
+     109.6682,
+     117.9317,
+     129.4485
     ],
     [
-     50.8344,
-     51.1805,
-     51.5517,
-     51.9525,
-     52.3884
+     81.0049,
+     83.4703,
+     86.4553,
+     90.1549,
+     94.8757
     ],
     [
-     46.952,
-     47.1307,
-     47.3157,
-     47.508,
-     47.7089
+     69.0286,
+     70.3281,
+     71.8425,
+     73.6364,
+     75.8031
     ],
     [
-     43.7575,
-     43.8257,
-     43.89,
-     43.9499,
-     44.0046
+     60.386,
+     61.0724,
+     61.848,
+     62.7349,
+     63.7636
     ],
     [
-     41.0894,
-     41.084,
-     41.0693,
-     41.0439,
-     41.0066
+     53.8896,
+     54.236,
+     54.6154,
+     55.035,
+     55.5039
     ]
    ]
   },
@@ -544,39 +544,39 @@
    ],
    "values": [
     [
-     45.5586,
-     47.2775,
-     48.9963,
-     50.7152,
-     52.4341
+     67.8257,
+     70.9646,
+     74.1036,
+     77.2425,
+     80.3814
     ],
     [
-     44.7183,
-     46.4372,
-     48.156,
-     49.8749,
-     51.5938
+     66.6952,
+     69.8341,
+     72.973,
+     76.1119,
+     79.2509
     ],
     [
-     43.878,
-     45.5969,
-     47.3157,
-     49.0346,
-     50.7535
+     65.5646,
+     68.7036,
+     71.8425,
+     74.9814,
+     78.1203
     ],
     [
-     43.0377,
-     44.7566,
-     46.4754,
-     48.1943,
-     49.9131
+     64.4341,
+     67.573,
+     70.7119,
+     73.8509,
+     76.9898
     ],
     [
-     42.1974,
-     43.9162,
-     45.6351,
-     47.354,
-     49.0728
+     63.3036,
+     66.4425,
+     69.5814,
+     72.7203,
+     75.8593
     ]
    ]
   }

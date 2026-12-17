@@ -32,7 +32,7 @@
       "avg": 14.52
     },
     "source": "RHP pp. 128-130 (Basis for Offer Price); PAT pp. 367-368",
-    "note": "EPS on weighted shares (about 70.8 crore in FY26; equity of Rs 500.02 cr was issued during the year). At Rs 110 the post-issue share count is about 92.72 crore (80.31 crore pre-issue + 12.41 crore fresh), so FY26 PAT gives Rs 7.00 per share (P/E 15.7x); trailing-twelve-month PAT to Sep-26 (Rs 1,186.11 cr) gives 8.6x. Industry P/E is from the issuer's three NBFC-MFI peers at NSE closing prices of 2-Dec-2026 (p. 129). Band as announced by the company and reported (IPO Guru, Chittorgarh); the RHP prints [●].",
+    "note": "EPS on weighted shares (about 70.8 crore in FY26; equity of Rs 500.02 cr was issued during the year). At Rs 110 the post-issue share count is about 92.72 crore (80.31 crore pre-issue + 12.41 crore fresh), so FY26 PAT gives Rs 7.00 per share (P/E 15.7x); trailing-twelve-month PAT to Sep-26 (Rs 1,186.11 cr) gives 8.6x. Industry P/E is from the issuer's three NBFC-MFI peers at NSE closing prices of 2-Dec-2026 (p. 129). Band as announced by the company and reported (IPO Guru, Chittorgarh); the RHP prints [●]. Other ratios in the Basis for Offer Price: peer P/B high 2.02x, low 0.94x, average 1.30x; NAV per share Rs 58.82 (Mar-26) and Rs 67.76 (Sep-26); RoNW FY26 15.63% (pp. 128-130).",
     "pe_floor_basic": 11.34,
     "pe_cap_basic": 12.0,
     "pe_floor_diluted": 11.39,
@@ -40,7 +40,7 @@
     "floor": 104.0,
     "cap": 110.0
   },
-  "call": "Neutral",
+  "call": "Subscribe",
   "business_stage": "Scaling (AUM Rs 25,933 cr at Sep-26, +43.6% year on year; profitable every year, ROAE 15.63% in FY26)",
   "anchor": {
     "amount_cr": null,
@@ -48,8 +48,8 @@
     "mf_share": null,
     "source": "Anchor bidding 15-Dec-2026; allocation not available at writing"
   },
-  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the upper band of Rs 110 (as announced by the company and reported): Neutral fair value Rs 79.7 (lender FCFE-style DCF Rs 76.6 and relative Rs 82.8 on peer-median P/E and P/B, blended 50:50) is 27.5% below the price, inside the -10% to -30% band, so the Neutral limb applies; Bull Rs 100.5 is also below the price (-8.6%), Bear Rs 65.0 (-40.9%). At the Rs 104 floor the Neutral value is 23.3% below. It would read Subscribe below about Rs 88.6 and Avoid above about Rs 113.9. The call is sensitive to two assumptions: required capital at 23% of loans (the Mar-26 CRAR) instead of 20% gives Rs 73.5 (-33.2%, Avoid, but a degenerate DCF), 18% gives Rs 83.9 (-23.7%); and valuing on trailing-twelve-month PAT to Sep-26 (Rs 1,186 cr, flattered by a 0.9% credit cost) instead of FY26 PAT gives Rs 101.6 (-7.6%, Subscribe). No material issue under the Fund's rules.",
-  "headline": "India's second-largest NBFC-MFI (AUM Rs 25,933 cr, +43.6%; FY26 PAT Rs 649 cr, ROAE 15.6%; GS3 1.12%) priced at 15.7x FY26 earnings and 1.7x post-issue book against NBFC-MFI peer medians of 15.5x and 0.94x; Neutral-case fair value Rs 80, 27.5% below the cap, but only 8.6x trailing earnings if the benign H1 FY27 credit cost holds.",
+  "call_basis": "Call rule (ROUTINE.md hard rule 6), judged at the upper band of Rs 110 (as announced by the company and reported): Neutral fair value Rs 111.5 (lender FCFE-style DCF Rs 132.9 and relative Rs 102.3 on peer-median P/E, growth-adjusted by 1.37, and P/B, blended 30:70) is 1.3% above the price, inside the -10% line, so the Subscribe limb applies; Bull Rs 147.8 (+34.4%), Bear Rs 76.4 (-30.6%). At the Rs 104 floor the Neutral value is 7.2% above. It would read Neutral above about Rs 123.9 and Avoid only above about Rs 159.3. The call is close to the line: a fall of about 17% in peer multiples would move it to Neutral. Required capital at 23% of loans (the Mar-26 CRAR) gives Rs 106.6 (-3.1%) and 18% gives Rs 114.7 (+4.3%); valuing on trailing-twelve-month PAT to Sep-26 (Rs 1,186 cr, flattered by a 0.9% credit cost) gives Rs 153.3 (+39.4%; Rs 128.5 without the growth factor). AMBER flags: terminal value 78% of the DCF and DCF 29.9% above relative. No material issue under the Fund's rules.",
+  "headline": "India's second-largest NBFC-MFI (AUM Rs 25,933 cr, +43.6%; FY26 PAT Rs 649 cr, ROAE 15.6%; GS3 1.12%) priced at 15.7x FY26 earnings and 1.7x post-issue book against NBFC-MFI peer medians of 15.5x and 0.94x; Neutral-case fair value Rs 111.5, 1.3% above the cap, with the price at 8.6x trailing earnings if the benign H1 FY27 credit cost holds.",
   "red_flags": [
     "Revenue from operations Rs 2,429.2 / 3,441.0 / 4,120.9 cr FY24-26 and Rs 2,774.9 cr in H1 FY27 (+54.7%); PAT Rs 345.1 / 445.4 / 649.4 cr and Rs 695.3 cr in H1 alone (pp. 367-368)",
     "AUM Rs 16,472 / 17,174 / 23,818 / 25,933 cr; 88% unsecured group microloans; 44.24 lakh borrowers, 2,410 branches (p. 130)",
@@ -90,7 +90,7 @@
     "Customer / supplier / geographic concentration",
     "Auditor qualifications / changes"
   ],
-  "analysed_on": "2026-12-13",
+  "analysed_on": "2026-12-17",
   "files": {
     "screening": "SVATANTRA_MICROFIN_LTD_01_Screening.xlsx",
     "anchor": "SVATANTRA_MICROFIN_LTD_02_Anchor_QIB.xlsx",
@@ -100,30 +100,31 @@
   },
   "model": {
     "bear": {
-      "dcf": 47.2505,
-      "relative": 82.847,
-      "blended": 65.0488,
-      "upside_floor": -0.3745,
-      "upside_cap": -0.4086
+      "dcf": 68.1251,
+      "relative": 79.903,
+      "blended": 76.3696,
+      "upside_floor": -0.2657,
+      "upside_cap": -0.3057
     },
     "neutral": {
-      "dcf": 76.626,
-      "relative": 82.847,
-      "blended": 79.7365,
-      "upside_floor": -0.2333,
-      "upside_cap": -0.2751
+      "dcf": 132.8909,
+      "relative": 102.3019,
+      "blended": 111.4786,
+      "upside_floor": 0.0719,
+      "upside_cap": 0.0134
     },
     "flags": [
+      "AMBER: DCF and relative diverge by 29.9% - the divergence is the finding; name its cause",
       "AMBER: TV above 75% of EV - DCF is mostly a terminal guess"
     ],
     "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
     "objects_floor": null,
     "bull": {
-      "dcf": 118.2368,
-      "relative": 82.847,
-      "blended": 100.5419,
-      "upside_floor": -0.0333,
-      "upside_cap": -0.086
+      "dcf": 225.4421,
+      "relative": 114.5874,
+      "blended": 147.8438,
+      "upside_floor": 0.4216,
+      "upside_cap": 0.344
     }
   },
   "counts": {
@@ -131,5 +132,6 @@
     "watch": 5,
     "pass": 10,
     "open": 1
-  }
+  },
+  "first_analysed_on": "2026-12-13"
 }

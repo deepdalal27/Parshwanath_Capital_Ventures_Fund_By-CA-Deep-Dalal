@@ -29,8 +29,8 @@ def check(label, model, mirror, tol=TOL):
 # --------------------------------------------------------------- valuation mirror
 V = dict(pre_sh=8.0, esop=0.10, fresh=200, fixed=1.10, floor=180, cap=190, obj_net=170, exp=0.05, gcp=0.10,
          ipo_capex=120, y1=0.60, rev0=1000, rev_prev=850, ebitda0=150, da0=25, pat0=80, nw0=450, nd0=120,
-         nwc0=200, nwc_prev=165, capex0=60, tax=0.2517, rf=0.065, beta=1.10, erp=0.07, size=0.02, csp=0.0,
-         kd=0.10, dw=0.20, g=0.045, w_dcf=0.50, w=(0.40, 0.40, 0.20), disc=0.0)
+         nwc0=200, nwc_prev=165, capex0=60, tax=0.2517, rf=0.065, beta=1.00, erp=0.06, csp=0.0,
+         kd=0.10, dw=0.20, g=0.06, w_dcf=0.30, w=(0.40, 0.40, 0.20), disc=0.0, peer_g=0.12)
 SCEN = {1: dict(gr=(0.08, 0.07, 0.06, 0.06, 0.05), m=0.13, nwc=0.22, roic=0.14),
         2: dict(gr=(0.18, 0.16, 0.14, 0.12, 0.10), m=0.15, nwc=0.20, roic=0.18),
         3: dict(gr=(0.25, 0.22, 0.18, 0.15, 0.12), m=0.165, nwc=0.18, roic=0.22)}
@@ -40,7 +40,9 @@ PEERS = [(520, 5.0, 150, 290, 170, 1100), (310, 9.0, 60, 300, 160, 950), (1450, 
 
 def valuation_mirror(s):
     v, sc = V, SCEN[s]
-    ke = v["rf"] + v["beta"] * v["erp"] + v["size"] + v["csp"]
+    mcap = v["cap"] * (v["pre_sh"] + v["esop"] + v["fixed"])
+    size = 0.01 if mcap < 1000 else 0.0
+    ke = v["rf"] + v["beta"] * v["erp"] + size + v["csp"]
     wacc = (1 - v["dw"]) * ke + v["dw"] * v["kd"] * (1 - v["tax"])
     fresh_net = v["fresh"] * (1 - v["exp"])
     ipo = 0 if s == 1 else v["ipo_capex"]
@@ -61,14 +63,32 @@ def valuation_mirror(s):
         nwc = new_nwc
         nopats.append(nopat)
     g = v["g"]
+    g5 = sc["gr"][-1]
+    for j in range(1, 6):  # fade years Y6-Y10: growth steps from Y5 growth to g
+        t = 5 + j
+        gr = g5 + (g - g5) * j / 6
+        r = rev[-1] * (1 + gr)
+        da = r * da_pct
+        nopat = (r * sc["m"] - da) * (1 - v["tax"])
+        new_nwc = r * sc["nwc"]
+        fcf = nopat + da - (da + k * (r - rev[-1])) - (new_nwc - nwc)
+        pv += fcf / (1 + wacc) ** t
+        rev.append(r)
+        nwc = new_nwc
+        nopats.append(nopat)
     tv = nopats[-1] * (1 + g) * (1 - g / sc["roic"]) / (wacc - g)
-    ev = pv + tv / (1 + wacc) ** 5
+    ev = pv + tv / (1 + wacc) ** 10
     dcf = (ev - v["nd0"] + credit) / shares
     # relative
     pe = st.median([c * sh / pat for c, sh, nd, e, pat, nw in PEERS])
     eve = st.median([(c * sh + nd) / e for c, sh, nd, e, pat, nw in PEERS])
     pb = st.median([c * sh / nw for c, sh, nd, e, pat, nw in PEERS])
-    vals = [pe * v["pat0"] / shares, (eve * v["ebitda0"] - v["nd0"] + fresh_net) / shares,
+    cagr = 1.0
+    for gr in sc["gr"]:
+        cagr *= 1 + gr
+    cagr = cagr ** 0.2 - 1
+    gf = min(1.60, max(0.75, ((1 + cagr) / (1 + v["peer_g"])) ** 5))
+    vals = [pe * v["pat0"] * gf / shares, (eve * v["ebitda0"] * gf - v["nd0"] + fresh_net) / shares,
             pb * (v["nw0"] + fresh_net) / shares]
     rel = sum(a * b for a, b in zip(vals, v["w"])) / sum(v["w"]) * (1 - v["disc"])
     blend = v["w_dcf"] * dcf + (1 - v["w_dcf"]) * rel
@@ -77,7 +97,7 @@ def valuation_mirror(s):
     nopat0 = (v["ebitda0"] - v["da0"]) * (1 - v["tax"])
     fcf0 = nopat0 + v["da0"] - v["capex0"] - (v["nwc0"] - v["nwc_prev"])
     req_margin = ev_cap * (wacc - g) / ((1 + g) * (1 - g / sc["roic"])) / (1 - v["tax"]) / v["rev0"]
-    return dict(wacc=wacc, dcf=dcf, rel=rel, blend=blend, tv_share=(tv / (1 + wacc) ** 5) / ev,
+    return dict(wacc=wacc, dcf=dcf, rel=rel, blend=blend, tv_share=(tv / (1 + wacc) ** 10) / ev,
                 mult=ev_cap / fcf0, req_margin=req_margin, g_impl=(ev_cap * wacc - fcf0) / (ev_cap + fcf0))
 
 

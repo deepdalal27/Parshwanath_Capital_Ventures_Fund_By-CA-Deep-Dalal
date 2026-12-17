@@ -13,6 +13,8 @@
 > - **Other sources:** the band and lot only. The industry data is from a Horwath HTL report commissioned and paid for by the company (p. 17).
 > - **Holding period:** 2-3 years (assumed). **Grey market premium not used.**
 
+> **Method update, 17-Dec-2026.** Re-issued under the recalibrated house valuation model (back-tested on the 15 listed IPOs we covered: the old model sat below market for 14 of 15). Previous call: Avoid (Neutral fair value Rs 101.9); now: Avoid (Rs 128.1). Business analysis and RHP figures are unchanged.
+
 ## 1. Business of the company
 
 Hotel Polo Towers develops, owns, operates and manages **upscale and midscale hotels and resorts** in Northeast, East and North India under the **"Polo"** and **"Max"** brands (p. 230).
@@ -256,9 +258,11 @@ The peers are the RHP's six listed hotel companies, at the closes of 20-Nov-2026
 
 Sources: pp. 158-164. Peer EBITDA margins are on total income, as the RHP prints them.
 
-**Relative value: Rs 156.4 a share.** This weights two legs 2:1:
-- **P/E leg:** the median P/E (45.7x) on post-issue FY26 EPS of Rs 2.93, **Rs 133.9**;
-- **P/B leg:** the median P/B (3.74x) on post-issue owners' equity of Rs 53.9 a share, **Rs 201.4**.
+**Relative value: Rs 152.2 a share (Neutral).** This weights two legs 2:1:
+- **P/E leg:** the median P/E (45.7x) on post-issue FY26 EPS of Rs 2.93 is Rs 133.9. It is scaled by a **growth factor of 0.95**: the Neutral case grows revenue 13.2% a year for five years, slightly below the peers' median FY26 revenue growth of 14.3% (p. 163), and (1.132 / 1.143)^5 = 0.95. That gives **Rs 127.6**;
+- **P/B leg:** the median P/B (3.74x) on post-issue owners' equity of Rs 53.9 a share, **Rs 201.5** (not growth-scaled).
+
+The growth factor follows the scenario: the 0.75 floor in the Bear case (6.4% growth) and 1.22 in the Bull case (19.0%). The relative value is therefore **Rs 134.1 Bear and Rs 176.3 Bull**. The peers' growth is a single year (FY26), the only figure the RHP prints. At the 12% house default instead, the factor would be 1.05 and the Neutral fair value Rs 134.4; the call would not change.
 
 There is no EV/EBITDA leg, because the RHP does not give the peers' share counts and full net debt.
 
@@ -269,31 +273,31 @@ There is no EV/EBITDA leg, because the RHP does not give the peers' share counts
 
 ### DCF and fair value
 
-- **WACC:** **14.5%** on house inputs (cost of equity 16.2% with a size premium; pre-tax cost of debt 10%; 20% debt).
-- **Terminal growth:** 4.5%; the terminal value is **85% of the DCF** (Neutral). The workbook flags this AMBER because the explicit years carry heavy capex.
+- **WACC:** **11.5%** on house inputs: cost of equity 12.5% (6.5% risk-free plus a 6% equity premium; no size premium, because the market cap at the cap is Rs 1,801 cr, above the Rs 1,000 cr line), pre-tax cost of debt 10% and 20% debt.
+- **Terminal growth:** 6%, reached after a five-year fade (FY32-36) in which growth steps down from the year-5 rate of 12%. The terminal value is **75% of the EV** (Neutral). The workbook flags this AMBER because the explicit years carry heavy capex.
 - **Net debt:** **Rs 118.4 cr** = Mar-26 borrowings Rs 71.2 cr + lease liabilities Rs 72.4 cr + non-controlling interest Rs 2.7 cr - cash, bank balances and mutual funds Rs 27.9 cr. EBITDA is before rent under Ind AS 116, so leases are counted as debt.
 - **Proceeds:** net fresh proceeds of Rs 235.0 cr (6% expenses assumed) are credited.
 
-| Scenario | DCF (Rs) | Relative (Rs) | Fair value 50:50 (Rs) | vs Rs 268 | vs Rs 255 |
+| Scenario | DCF (Rs) | Relative (Rs) | Fair value 30:70 (Rs) | vs Rs 268 | vs Rs 255 |
 |---|---:|---:|---:|---:|---:|
-| Bear | 36.3 | 156.4 | 96.3 | -64.1% | -62.2% |
-| Neutral | 47.3 | 156.4 | 101.9 | -62.0% | -60.1% |
-| Bull | 61.4 | 156.4 | 108.9 | -59.4% | -57.3% |
+| Bear | 46.8 | 134.1 | 107.9 | -59.7% | -57.7% |
+| Neutral | 71.8 | 152.2 | 128.1 | -52.2% | -49.8% |
+| Bull | 107.6 | 176.3 | 155.7 | -41.9% | -39.0% |
 
-**Why the methods differ (DCF 70% below relative).**
+**Why the methods differ (DCF 53% below relative).**
 - **What the business earns now:** NOPAT was about **Rs 26 cr** in FY26, and the explicit years spend most of it on new hotels. The Neutral FY31 EBITDA of Rs 92 cr leaves free cash flow of about Rs 14 cr.
-- **Where the relative leg comes from:** it borrows a 46x P/E and a 3.7x P/B from six national hotel groups. The market's pricing of hotel assets is given half the weight.
+- **Where the relative leg comes from:** it borrows a 46x P/E and a 3.7x P/B from six national hotel groups. The market's pricing of hotel assets carries 70% of the weight; the P/E leg is trimmed 5% because Polo's Neutral growth is slightly below the peers'.
 - **Reverse DCF:**
   - At Rs 268 the EV of about Rs 1,684 cr is **185x the current free cash flow**.
-  - It needs steady-state NOPAT of about **Rs 229 cr**, at 15% ROIC and 4.5% growth: **8.7x FY26 NOPAT**.
-  - At FY26's 27% EBIT margin, that means revenue of roughly Rs 1,100 cr, over 8x FY26. Even the full 1,200-key pipeline, about 2.6x today's rooms, would not get there at current rates.
+  - It needs steady-state NOPAT of about **Rs 146 cr**, at 15% ROIC and 6% growth: **5.5x FY26 NOPAT**.
+  - At FY26's 27% EBIT margin, that means revenue of roughly Rs 730 cr, about 5.5x FY26. Even the full 1,200-key pipeline, about 2.6x today's rooms, would not get there at current rates.
 - **Objects floor:** not applicable (the fresh issue is a fixed amount).
 
 **Sensitivity:**
-- **WACC and growth:** the Neutral DCF ranges from **Rs 41 to Rs 58** across WACC 12.5-16.5% and terminal growth 3.5-5.5%.
-- **Working capital and margin:** across -6.7% to +5.3% working capital and 35.9-39.9% EBITDA margin it stays between Rs 42 and Rs 52.
+- **WACC and growth:** the Neutral DCF ranges from **Rs 54 to Rs 129** across WACC 9.5-13.5% and terminal growth 5-7%.
+- **Working capital and margin:** across -6.7% to +5.3% working capital and 35.9-39.9% EBITDA margin it stays between Rs 63 and Rs 80.
 
-No reasonable input brings the blend near Rs 268.
+No reasonable input brings the blend near Rs 268. The most favourable corner of the first grid (Rs 129) gives a Neutral blend of about Rs 145, still 46% below the cap.
 
 ## 8. Areas to watch and growth drivers
 
@@ -313,7 +317,7 @@ No reasonable input brings the blend near Rs 268.
 - **Use of the GCP and acquisition money:** up to Rs 87.5 cr; acquisitions not yet identified (p. 124).
 
 ### What would change our view
-- **A lower price:** at or below about **Rs 113** the Neutral value would be within 10% of the price (Subscribe). Between about Rs 113 and Rs 146 the call would be Neutral.
+- **A lower price:** at or below about **Rs 118** the Neutral value would be within 10% of the price (Subscribe). Between about Rs 118 and **Rs 169** the call would be Neutral. Both points allow for the fixed-amount fresh issue (more shares at a lower price) and for the house size premium, which applies once the market cap falls under Rs 1,000 cr (below about Rs 130).
 - **Profit growth:** owners' PAT rising above about Rs 40 cr a year (2x FY26) without margin loss, so that the post-issue P/E at the cap falls to the peer median.
 - **Enforcement:** a closure of the ED and CBI matters, or any proceeding being started.
 
@@ -325,10 +329,10 @@ No reasonable input brings the blend near Rs 268.
 ## 9. Conclusion
 
 **Call: Avoid**, judged at the upper band of **Rs 268**. The Avoid limb applies:
-- the **Neutral fair value of Rs 101.9** is 62.0% below the price, more than 30%;
-- the **Bull value of Rs 108.9** is also below it (-59.4%).
+- the **Neutral fair value of Rs 128.1** is 52.2% below the price, more than 30%;
+- the **Bull value of Rs 155.7** is also below it (-41.9%).
 
-The fair value range is Rs 96-109.
+The fair value range is Rs 108-156.
 
 **What decides it:**
 1. **The multiple.**
@@ -341,7 +345,7 @@ The fair value range is Rs 96-109.
 
 **Balance:** the business has real strengths. It is the leading regional hotel group with high margins, strong cash conversion and a funded pipeline. These are not enough at this price. The unresolved enforcement matters from 2011 are a further point to weigh, separate from the valuation.
 
-**Price points:** Subscribe would need about Rs 113; between about Rs 113 and Rs 146 the call would be Neutral.
+**Price points:** Subscribe would need about Rs 118; between about Rs 118 and Rs 169 the call would be Neutral.
 
 ## Appendix A: Offer, anchor book and lock-ins
 

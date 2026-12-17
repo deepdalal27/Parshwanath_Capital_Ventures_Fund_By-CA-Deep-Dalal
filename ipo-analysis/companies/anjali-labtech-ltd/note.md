@@ -13,6 +13,8 @@
 > - **Other sources:** the band and lot only. The industry data is from a Wazir Advisors report commissioned and paid for by the company.
 > - **Holding period:** 2-3 years (assumed). **Grey market premium not used.**
 
+> **Method update, 17-Dec-2026.** Re-issued under the recalibrated house valuation model (back-tested on the 15 listed IPOs we covered: the old model sat below market for 14 of 15). Previous call: Avoid (Neutral fair value Rs 234.7); now: Avoid (Rs 312.2). Business analysis and RHP figures are unchanged.
+
 ## 1. Business of the company
 
 Anjali LabTech, incorporated in Surat in May 2021, works across the **lab-grown diamond (LGD) chain** (pp. 22, 230-242):
@@ -239,6 +241,7 @@ The larger question is not accounting but **mix**. About 65% of FY26 segment pro
 - **Bear:** the machine customer pauses orders and LGD prices keep falling. Revenue drops 15% in FY27 and does not recover past FY26 by FY31.
 - **Bull:** machine orders hold at the Q1 FY27 pace and the captive fleet fills. Revenue is 3.0x FY26 by FY31.
 - **Capex:** the model charges **Rs 1.36 of capex per extra rupee of revenue** (the FY26 ratio), which already reflects the captive build-out. The issue's machine and corporate-house capex funds the same expansion, so it is not charged twice; all net proceeds are credited in the equity bridge.
+- **Beyond FY31 (Neutral):** growth fades from 10% to the 6% terminal rate over FY32-36; revenue reaches about Rs 1,890 cr by FY36 and free cash flow rises from Rs 292 cr to Rs 457 cr.
 
 ## 7. Valuation: DCF and peer comparison (P2P)
 
@@ -253,11 +256,14 @@ The RHP names **one listed peer, Goldiam International** (pp. 31, 153). It is an
 
 Sources: pp. 151-153.
 
-**Relative value: Rs 277.0 a share.** This weights two legs 2:1:
-- **P/E leg:** Goldiam's P/E (24.49x) on post-issue FY26 EPS of Rs 12.03, **Rs 294.5**;
-- **P/B leg:** Goldiam's P/B (2.89x) on post-issue owners' equity of Rs 83.61 a share, **Rs 241.9**.
+**Relative value: Rs 313.5 a share (Neutral).** This weights two legs 2:1:
+- **P/E leg:** Goldiam's P/E (24.49x) on post-issue FY26 EPS of Rs 12.03 (Rs 294.6), scaled by a growth factor of 1.19, **Rs 349.3**;
+- **P/B leg:** Goldiam's P/B (2.89x) on post-issue owners' equity of Rs 83.61 a share, **Rs 241.9** (not growth-adjusted).
 
 There is no EV/EBITDA leg, because the RHP gives Goldiam's figures per share only.
+
+**Growth factor:** ((1 + Anjali's five-year revenue growth) / (1 + 12% assumed peer growth))^5, bounded 0.75-1.60. Neutral growth averages 15.9% a year to FY31, so the factor is 1.19. Bear growth (-0.3% a year) hits the 0.75 floor (relative Rs 227.9); Bull growth (24.3%) hits the 1.60 cap (relative Rs 394.8).
+- **Thin-peer caveat:** the 12% is the house assumption, not a measured peer figure; one peer gives no long-run growth rate. Goldiam's only growth figure here is one year (25.1% in FY26). Taken as peer growth, it would put the factor at the 0.75 floor and the Neutral value at about Rs 252 (Bull about Rs 329), so the call does not depend on this choice.
 
 **On other earnings bases:**
 - **Company's EPS** (Rs 13.40, before the fresh issue) at Goldiam's P/E gives **Rs 328**.
@@ -267,32 +273,34 @@ There is no EV/EBITDA leg, because the RHP gives Goldiam's figures per share onl
 
 ### DCF and fair value
 
-- **WACC:** **14.6%** on house inputs (cost of equity 16.2% with a size premium).
-- **Terminal growth:** 4.5%; the terminal value is **81% of EV** (Neutral). The workbook flags this AMBER.
+- **WACC:** **11.7%** on house inputs (cost of equity 12.5%: risk-free 6.5%, beta 1.0, equity risk premium 6%; no size premium, as the market cap at the cap, Rs 9,010 cr, is above Rs 1,000 cr; pre-tax cost of debt 10%, 20% debt weight).
+- **Terminal growth:** 6%, reached after a five-year fade (FY32-36, growth stepping down from 9.3% to 6.7%); the terminal value is **71% of EV** (Neutral). In Bull it is 75%, which the workbook flags AMBER.
 - **Tax:** 17.16% (s.115BAB).
 - **Net debt:** **-Rs 63.5 cr** = Mar-26 borrowings Rs 137.8 cr + lease liabilities Rs 34.3 cr - non-controlling interest Rs 0.2 cr - cash Rs 6.7 cr - fixed deposits Rs 135.8 cr - investment land at cost Rs 92.9 cr. The land is a non-operating asset; its fair value is Rs 215.9 cr.
 - **Proceeds:** net fresh proceeds of Rs 878.75 cr (5% expenses assumed) are credited.
 
-| Scenario | DCF (Rs) | Relative (Rs) | Fair value 50:50 (Rs) | vs Rs 539 | vs Rs 512 |
+| Scenario | DCF (Rs) | Relative (Rs) | Fair value 30:70 (Rs) | vs Rs 539 | vs Rs 512 |
 |---|---:|---:|---:|---:|---:|
-| Bear | 120.9 | 277.0 | 198.9 | -63.1% | -61.1% |
-| Neutral | 192.5 | 277.0 | 234.7 | -56.5% | -54.2% |
-| Bull | 259.5 | 277.0 | 268.2 | -50.2% | -47.6% |
+| Bear | 152.7 | 227.9 | 205.3 | -61.9% | -59.9% |
+| Neutral | 309.3 | 313.5 | 312.2 | -42.1% | -39.0% |
+| Bull | 464.2 | 394.8 | 415.6 | -22.9% | -18.8% |
 
-**Why the methods differ (DCF 30.5% below relative, AMBER).**
+Fair value is 30% DCF and 70% relative value (house weights).
+
+**How the methods compare (Neutral DCF 1.3% below relative).** They agree in Neutral. In Bear the DCF is 33% below relative (flagged AMBER), because the DCF prices a 15% revenue fall while the relative value stays on FY26 earnings, with the growth factor at its floor; in Bull it is 18% above.
 - **What the business earns now:** NOPAT was about **Rs 202 cr** in FY26. But free cash flow is small, because the company reinvests about Rs 1.36 for every extra rupee of revenue. Current FCFF is about **Rs 70 cr**.
-- **Where the relative leg comes from:** Goldiam's 24.5x P/E applied to FY26 earnings that are 65% machine profit.
+- **Where the relative leg comes from:** Goldiam's 24.5x P/E, scaled up by the 1.19 growth factor, applied to FY26 earnings that are 65% machine profit.
 - **Reverse DCF:**
   - At Rs 539 the EV of about Rs 8,068 cr is **116x current free cash flow**.
-  - It needs steady-state NOPAT of about **Rs 995 cr**, at 25% ROIC and 4.5% growth: **4.9x FY26 NOPAT**.
-  - At FY26's 39.6% EBIT margin and 17.16% tax, that means revenue of roughly Rs 3,000 cr, about 4.9x FY26, earned at today's machine-heavy margins. The Bull case reaches Rs 1,823 cr by FY31.
+  - It needs steady-state NOPAT of about **Rs 567 cr**, at 25% ROIC and 6% growth: **2.8x FY26 NOPAT**.
+  - At FY26's 39.7% EBIT margin and 17.16% tax, that means revenue of roughly Rs 1,720 cr, about 2.8x FY26, earned at today's machine-heavy margins. The Neutral case reaches Rs 1,286 cr by FY31 and the Bull case Rs 1,823 cr.
 - **Objects floor:** not applicable (the fresh issue is a fixed amount).
 
 **Sensitivity:**
-- **WACC and growth:** the Neutral DCF ranges from **Rs 162 to Rs 248** across WACC 12.6-16.6% and terminal growth 3.5-5.5%.
-- **Working capital and margin:** across the working-capital and margin grid it stays between **Rs 182 and Rs 205**.
+- **WACC and growth:** the Neutral DCF ranges from **Rs 225 to Rs 577** across WACC 9.66-13.66% and terminal growth 5-7%.
+- **Working capital and margin:** across the working-capital and margin grid it stays between **Rs 289 and Rs 330**.
 
-No reasonable input brings the blend near Rs 539.
+Even the top of the WACC and growth grid (DCF Rs 577) gives a blend of about Rs 392, so no input in these ranges brings the blend near Rs 539.
 
 ## 8. Areas to watch and growth drivers
 
@@ -313,7 +321,7 @@ No reasonable input brings the blend near Rs 539.
 - **Use of the GCP money:** up to Rs 231 cr (p. 131).
 
 ### What would change our view
-- **A lower price:** at or below about **Rs 261** the Neutral value would be within 10% of the price (Subscribe). Between about Rs 261 and Rs 335 the call would be Neutral.
+- **A lower price:** at or below about **Rs 347** the Neutral value would be within 10% of the price (Subscribe). Between about Rs 347 and Rs 446 the call would be Neutral.
 - **A second machine customer:** a contracted, diversified order book for machines would reduce the main risk to earnings.
 - **Polished prices:** a sustained recovery in polished realisation and segment margins back towards FY25's 21%.
 
@@ -326,10 +334,10 @@ No reasonable input brings the blend near Rs 539.
 ## 9. Conclusion
 
 **Call: Avoid**, judged at the upper band of **Rs 539**. The Avoid limb applies:
-- the **Neutral fair value of Rs 234.7** is 56.5% below the price, more than 30%;
-- the **Bull value of Rs 268.2** is also below it (-50.2%).
+- the **Neutral fair value of Rs 312.2** (DCF Rs 309.3, relative Rs 313.5, blended 30:70) is 42.1% below the price, more than 30%;
+- the **Bull value of Rs 415.6** is also below it (-22.9%).
 
-The fair value range is Rs 199-268.
+The fair value range is Rs 205-416. At the Rs 512 floor the Neutral value is 39.0% below.
 
 **What decides it:**
 1. **The multiple.**
@@ -342,7 +350,7 @@ The fair value range is Rs 199-268.
 
 **Balance:** the company has real strengths: a leading share in MPCVD machines, a large cost advantage in rough, a 43% EBITDA margin, cash that covered borrowings at Mar-26, and no contingent liabilities. These are not enough at this price, which assumes the machine profits last and the diamond business scales at today's margins.
 
-**Price points:** Subscribe would need about Rs 261; between about Rs 261 and Rs 335 the call would be Neutral.
+**Price points:** Subscribe would need about Rs 347; between about Rs 347 and Rs 446 the call would be Neutral.
 
 ## Appendix A: Offer, anchor book and lock-ins
 
