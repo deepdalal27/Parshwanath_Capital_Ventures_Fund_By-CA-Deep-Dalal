@@ -915,12 +915,14 @@
       "exchange": "BSE SME",
       "open_date": "2026-12-22",
       "close_date": "2026-12-24",
-      "listing_date": "2026-12-29",
+      "listing_date": "2026-12-30",
       "price_band": "Rs 84",
-      "source": "BSE SME (added manually): fixed price Rs 84 as reported by Upstox/IPO Watch; 56,51,200 shares per the draft filing; lot not confirmed; RHP not reachable (BSE refuses automated requests)",
+      "source": "BSE SME (added manually): fixed price Rs 84, lot 1,600 (minimum bid 3,200), ~Rs 47.47 cr (56,51,200 shares) as reported by Upstox/IPO Watch/Bajaj Finserv; RHP not reachable (BSE refuses automated requests)",
       "status": "Upcoming",
       "slug": "maharaja-polyfab-ltd",
-      "report": "to_do"
+      "report": "to_do",
+      "lot_size": 1600,
+      "allotment_date": "2026-12-28"
     }
   ]
 }
