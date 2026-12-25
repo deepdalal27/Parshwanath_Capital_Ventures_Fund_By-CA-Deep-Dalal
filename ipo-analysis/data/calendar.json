@@ -1,6 +1,6 @@
 {
-  "last_scan": "2026-12-23T13:09Z",
-  "today_ist": "2026-12-23",
+  "last_scan": "2026-12-25T13:10Z",
+  "today_ist": "2026-12-25",
   "coverage": "Every IPO with a filed RHP and an announced price band. DRHPs are not covered.",
   "errors": [
     "NSE api/ipo-current-issue: HTTP 301 ",
@@ -8,50 +8,6 @@
     "NSE api/all-upcoming-issues?category=sme: HTTP 301 "
   ],
   "issues": [
-    {
-      "company": "Watrana Rentals Limited",
-      "platform": "SME",
-      "exchange": "NSE Emerge",
-      "open_date": "2026-11-19",
-      "close_date": "2026-11-23",
-      "listing_date": "2026-11-27",
-      "price_band": "Rs 232-245",
-      "brlm": "Oneview Corporate Advisors Private Limited",
-      "source": "NSE RHP (dated 11-Nov-2026, nsearchives); entry added manually 16-Nov while NSE feed redirects",
-      "status": "Closed",
-      "slug": "watrana-rentals-ltd",
-      "report": "published",
-      "rhp_zip": "https://nsearchives.nseindia.com/content/ipo/RHP_WATRANA.zip"
-    },
-    {
-      "company": "Mahanadi Coalfields Limited",
-      "platform": "Mainboard",
-      "exchange": "NSE, BSE",
-      "open_date": "2026-11-19",
-      "close_date": "2026-11-23",
-      "price_band": "Rs 129-136",
-      "source": "SEBI RHP (filed 13-Nov-2026); price band Rs 129-136 and lot 110 from the company's announcement (16-Nov-2026)",
-      "status": "Closed",
-      "slug": "mahanadi-coalfields-ltd",
-      "report": "published",
-      "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/nov-2026/mahanadi-coalfields-limited-rhp_105777.html",
-      "rhp_filed_on": "2026-11-13",
-      "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1794811073968.pdf",
-      "sebi_filings": [
-        {
-          "date": "2026-11-13",
-          "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/mahanadi-coalfields-limited-rhp_105777.html"
-        },
-        {
-          "date": "2026-11-13",
-          "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/mahanadi-coalfields-limited-rhp_105777.html"
-        }
-      ],
-      "lot_size": 110,
-      "listing_date": "2026-11-27",
-      "anchor_date": "2026-11-18",
-      "issue_size_shares": 661836300
-    },
     {
       "company": "Shree Siddhivinayak Greentech Industries Limited",
       "platform": "SME",
@@ -782,7 +738,7 @@
       "price_band": "Rs 102-108",
       "lot_size": 1200,
       "source": "NSE archive RHP_ECOFUEL.zip (RHP dated 15-Dec-2026, GID and corrigendum; band Rs 102-108 and dates from the corrigendum); lot 1,200 (minimum bid 2,400) and ~Rs 64.83 cr fresh issue as reported by Chittorgarh/IPO Watch; Not covered: the report was not completed before the issue closed on 23-Dec",
-      "status": "Open",
+      "status": "Closed",
       "slug": "eco-fuel-systems-india-ltd",
       "report": "to_do",
       "rhp_zip": "https://nsearchives.nseindia.com/content/ipo/RHP_ECOFUEL.zip"
@@ -798,7 +754,7 @@
       "price_band": "Rs 68-72",
       "lot_size": 1600,
       "source": "BSE SME (added manually): band Rs 68-72, lot 1,600, ~Rs 33.18 cr (fresh Rs 26.68 cr + OFS Rs 6.50 cr) as reported by Upstox/IPO Watch/Bajaj Broking; RHP not reachable (BSE refuses automated requests)",
-      "status": "Open",
+      "status": "Closed",
       "slug": "neptune-holidays-ltd",
       "report": "to_do"
     },
@@ -812,8 +768,8 @@
       "listing_date": "2026-12-30",
       "price_band": "Rs 93-98",
       "lot_size": 153,
-      "source": "SEBI RHP (dated 16-Dec, filed 16-Dec-2026; dates and timetable from the RHP); band Rs 93-98, lot 153, ~Rs 3,409.50 cr (fresh Rs 1,200 cr + OFS Rs 2,209.50 cr) from the company's announcement as reported by IndiaIPO/IPO Guru/Kotak Neo; anchor 21-Dec",
-      "status": "Open",
+      "source": "SEBI RHP (dated 16-Dec, filed 16-Dec-2026; dates and timetable from the RHP); band Rs 93-98, lot 153, ~Rs 3,409.50 cr (fresh Rs 1,200 cr + OFS Rs 2,209.50 cr) from the company's announcement as reported by IndiaIPO/IPO Guru/Kotak Neo; anchor 21-Dec; Not covered: the report was not completed before the issue closed on 24-Dec",
+      "status": "Closed",
       "slug": "sagar-defence-engineering-ltd",
       "report": "to_do",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sagar-defence-engineering-limite-rhp_106311.html",
@@ -840,8 +796,8 @@
       "listing_date": "2026-12-30",
       "price_band": "Rs 134-142",
       "lot_size": 105,
-      "source": "SEBI RHP (dated 15-Dec, filed 16-Dec-2026; dates and timetable from the RHP); band Rs 134-142, lot 105, Rs 400 cr fresh issue from the company's announcement as reported by CNBC TV18/Chittorgarh/Upstox; anchor 21-Dec",
-      "status": "Open",
+      "source": "SEBI RHP (dated 15-Dec, filed 16-Dec-2026; dates and timetable from the RHP); band Rs 134-142, lot 105, Rs 400 cr fresh issue from the company's announcement as reported by CNBC TV18/Chittorgarh/Upstox; anchor 21-Dec; Not covered: the report was not completed before the issue closed on 24-Dec",
+      "status": "Closed",
       "slug": "supreet-chemicals-ltd",
       "report": "to_do",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
@@ -868,8 +824,8 @@
       "listing_date": "2026-12-30",
       "price_band": "Rs 129-136",
       "lot_size": 110,
-      "source": "SEBI RHP (dated 15-Dec, filed 16-Dec-2026; dates and timetable from the RHP); band Rs 129-136, lot 110, ~Rs 134.6 cr (90 lakh fresh + 9 lakh OFS shares) from the company's announcement as reported by Groww/Free Press Journal/Chittorgarh; anchor 21-Dec",
-      "status": "Open",
+      "source": "SEBI RHP (dated 15-Dec, filed 16-Dec-2026; dates and timetable from the RHP); band Rs 129-136, lot 110, ~Rs 134.6 cr (90 lakh fresh + 9 lakh OFS shares) from the company's announcement as reported by Groww/Free Press Journal/Chittorgarh; anchor 21-Dec; Not covered: the report was not completed before the issue closed on 24-Dec",
+      "status": "Closed",
       "slug": "krishna-buildspace-ltd",
       "report": "to_do",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html",
@@ -885,7 +841,7 @@
       "listing_date": "2026-12-30",
       "price_band": "Rs 84",
       "source": "BSE SME (added manually): fixed price Rs 84, lot 1,600 (minimum bid 3,200), ~Rs 47.47 cr (56,51,200 shares) as reported by Upstox/IPO Watch/Bajaj Finserv; RHP not reachable (BSE refuses automated requests)",
-      "status": "Open",
+      "status": "Closed",
       "slug": "maharaja-polyfab-ltd",
       "report": "to_do",
       "lot_size": 1600,
@@ -925,7 +881,17 @@
       "report": "to_do",
       "rhp_filing": "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html",
       "rhp_pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798007452585.pdf",
-      "rhp_filed_on": "2026-12-23"
+      "rhp_filed_on": "2026-12-23",
+      "sebi_filings": [
+        {
+          "date": "2026-12-23",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html"
+        },
+        {
+          "date": "2026-12-23",
+          "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html"
+        }
+      ]
     },
     {
       "company": "Transline Technologies Limited",
