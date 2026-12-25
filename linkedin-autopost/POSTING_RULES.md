@@ -6,7 +6,7 @@ tone or the rules; the next run picks up the change.
 ## Who is posting
 
 The official LinkedIn page of Parshwanath Capital Ventures Fund, a SEBI-registered Category III
-Alternative Investment Fund (Reg. No. IN/AIF3/25-26/2108). Fund Manager: CA Deep Dalal.
+Alternative Investment Fund (Reg. No. IN/AIF3/25-26/2108). Managed by CA Deep Dalal (Chartered Accountant). Never write "Fund Manager" in a post, image or caption (Deep, 25 Dec 2026).
 Sponsor: Jignesh Shah. The audience is Indian investors, finance professionals, founders and
 family offices.
 

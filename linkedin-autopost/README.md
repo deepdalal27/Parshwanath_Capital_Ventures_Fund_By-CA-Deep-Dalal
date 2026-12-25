@@ -5,7 +5,7 @@ Every day at **12:00 PM IST** a scheduled Claude routine posts to the Fund's Lin
 | Day | Post |
 |---|---|
 | Mon, Wed, Fri | **Market analysis**: Claude searches the web for the latest Indian market data (Nifty/Sensex, sectors, FII/DII flows, INR, crude, yields, RBI). The image carries 3 stat tiles, a chart (bar chart of sector/flow figures or line chart of daily closes, source named underneath) and 3 sourced observations |
-| Tue, Thu, Sat, Sun | **Investing quote**: a verified quote (never repeated within 120 days), credited to its real author, on a dark card with **CA Deep Dalal's photo and the name card "CA Deep Dalal, Fund Manager"** |
+| Tue, Thu, Sat, Sun | **Investing quote**: a verified quote (never repeated within 120 days), credited to its real author, on a dark card with **CA Deep Dalal's photo and the name card "CA Deep Dalal, Chartered Accountant"** |
 
 Each post is a 1080x1350 image with the **Fund logo at the top** and the **address at the bottom**
 (*D-3/A, 2nd Floor, Nikumbh Complex, Bh. National Handloom, CG Road, Ellisbridge, Ahmedabad*), plus a
@@ -19,7 +19,7 @@ same way the IPO-analysis routine runs:
 1. About **11:20 IST** every day the routine starts a Claude session on this repository and follows
    `ROUTINE.md`.
 2. Claude researches with web search and writes the post as `out/post.json`, following `POSTING_RULES.md`.
-3. `autopost/render.py` draws the branded image using `../Logo.jpeg` (and, for quotes, the Fund Manager's
+3. `autopost/render.py` draws the branded image using `../Logo.jpeg` (and, for quotes, Deep's
    photo). Claude looks at the image before posting. If a market post has no complete verified data set, the
    chart is left out rather than guessed.
 4. `run.py` uploads the image to LinkedIn, waits until **12:00 IST**, then publishes.
