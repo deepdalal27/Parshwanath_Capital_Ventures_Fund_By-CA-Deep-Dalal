@@ -15,6 +15,8 @@ chat, without Deep repeating them. Set 3-5 Dec 2026.
 - **Real images:** real logos of the companies/exchanges/regulators in the story, and real, freely licensed photos of
   the subject (plants, offices, stores, products, BSE/NSE, RBI, gold bars for gold, silver for silver, refinery for
   crude), chosen thoughtfully from several candidates and credited. No AI images, no news-agency photos.
+- **Never write "Fund Manager"** on Instagram reels or LinkedIn profile posts (Deep, 25 Dec 2026): byline is
+  "CA Deep Dalal · Chartered Accountant" only, on screen, in captions, voiceover and alt text.
 - Education only: no tips, targets or predictions; no PCVF/AIF mention on these pages.
 - **IPO Decoded reels (approved 5 Dec 2026, automatic, no approval needed):** every mainboard and SME IPO gets a 60-90 s
   reel the day before it opens (company, logo, business, fundamentals, sector, moat, SWOT, valuation context, SEBI
