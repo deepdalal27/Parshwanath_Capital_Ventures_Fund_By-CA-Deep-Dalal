@@ -1,0 +1,534 @@
+{
+ "_source": "RHP dated 17-Dec-2026 (published in the NSE archive as RHP_TRANSLINE.zip; not yet on SEBI's RHP register). Restated standalone financial information (the company has no subsidiary) FY24, FY25, FY26 and Q1 FY27 (three months to 30-Jun-2026, not annualised); Rs million converted to Rs crore. Printed page numbers are cited; the restated notes carry no printed numbers, so they are cited by note number with the page inferred from the section's position (pp. 271-345). Price band Rs 252-265 and lot 56 as announced by the company and reported (PL Capital, Flattrade); the RHP prints [●].",
+ "screening": {
+  "basis": {
+   "name": "Transline Technologies Limited",
+   "platform": "Mainboard",
+   "stage": "RHP",
+   "doc_date": "2026-12-17",
+   "aud_to": "2026-06-30",
+   "band": "No",
+   "brlm": "Motilal Oswal Investment Advisors",
+   "outside": "Price band Rs 252-265 and lot 56 from the company's announcement as reported (PL Capital, Flattrade); RHP prints [●]",
+   "bid_cat": "Anchor",
+   "exit": "2-3 year hold (assumed)"
+  },
+  "items": {
+   "rev": [
+    225.893,
+    371.078,
+    488.459,
+    46.931
+   ],
+   "oth": [
+    0.445,
+    0.829,
+    1.339,
+    0.371
+   ],
+   "pbt": [
+    47.47,
+    68.572,
+    93.936,
+    -2.383
+   ],
+   "ctax": [
+    12.208,
+    20.365,
+    24.111,
+    0.0
+   ],
+   "dtax": [
+    -0.205,
+    -0.126,
+    -0.452,
+    -0.113
+   ],
+   "pat": [
+    35.467,
+    48.333,
+    70.277,
+    -2.27
+   ],
+   "cfo": [
+    -37.735,
+    -80.217,
+    -7.564,
+    0.165
+   ],
+   "rpt_s": [
+    11.48,
+    7.892,
+    7.357,
+    0.099
+   ],
+   "rpt_p": [
+    0.399,
+    3.659,
+    1.499,
+    2.734
+   ],
+   "nw": [
+    83.699,
+    178.56,
+    249.087,
+    246.841
+   ],
+   "recv": [
+    138.88,
+    189.588,
+    218.074,
+    113.244
+   ],
+   "inv": [
+    9.012,
+    29.699,
+    66.527,
+    65.742
+   ],
+   "pay": [
+    70.899,
+    109.232,
+    152.87,
+    37.844
+   ],
+   "cl": [
+    55.69,
+    40.959,
+    50.637,
+    46.5
+   ],
+   "gw": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "reval": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cites": {
+   "rev": "pp. 77, 201 (FY26: video surveillance Rs 150.7 cr, IT infra Rs 125.7 cr, services Rs 110.5 cr, biometrics Rs 101.3 cr, SaaS Rs 0.2 cr); solutions Rs 377.8 cr and services Rs 110.7 cr (Note 21)",
+   "oth": "p. 77 and Note 22 (FY26: liabilities no longer required written back Rs 0.87 cr, interest Rs 0.35 cr on margin-money deposits)",
+   "pbt": "p. 77",
+   "ctax": "p. 77 (current tax; FY25 includes Rs 3.05 cr paid under a tax settlement, FY26 net of Rs 0.01 cr for earlier years); current tax liabilities Rs 19.66 cr at Mar-26 (p. 76)",
+   "dtax": "p. 77",
+   "pat": "p. 77 (restated profit for the year; EPS Rs 4.51 / 5.44 / 7.84 and Rs -0.25 in Q1 FY27, adjusted for the December-2024 5:1 split)",
+   "cfo": "p. 78 (FY26: inventories -Rs 36.8 cr, receivables -Rs 29.7 cr, other financial assets incl. unbilled revenue and retention -Rs 74.8 cr, payables +Rs 43.1 cr)",
+   "rpt_s": "p. 71 (sales to Videoline Surveillance Services, a promoter-group company in the same line of business; FY24 also IDSurv Technologies to 30-Jun-2023)",
+   "rpt_p": "pp. 71-72 (purchases from Videoline and rent to a promoter and promoter-group companies); remuneration and loans shown separately: loans from Videoline Rs 36.4 cr taken and Rs 34.6 cr repaid in FY26",
+   "nw": "p. 76 (total equity); NAV Rs 27.78 a share at Mar-26 (p. 122)",
+   "recv": "p. 76 and Note 9 (net of ECL allowance Rs 3.11 cr at Mar-26); unbilled revenue (contract assets) Rs 24.4 / 90.6 / 145.5 / 146.8 cr and retention money Rs 16.9 / 50.7 / 63.4 / 50.6 cr are held separately (Notes 5, 11)",
+   "inv": "p. 76",
+   "pay": "p. 76 (MSE + others); supplier-finance liabilities of Rs 5.98 cr at Mar-26 are in borrowings (Note 46)",
+   "cl": "p. 69 (performance bank guarantees Rs 48.96 cr and income-tax matters Rs 1.68 cr at Mar-26; FY24 included a Rs 25.13 cr income-tax dispute for AY 2013-14)",
+   "gw": "p. 76 (no goodwill; software and intangibles under development Rs 4.61 cr at Mar-26)",
+   "reval": "p. 76 (no revaluation reserve)"
+  },
+  "single": {
+   "top1c": 0.1552,
+   "top10c": 0.7119,
+   "top1s": 0.1853,
+   "fresh_net": 0,
+   "waca": 1.74,
+   "offer": 265
+  },
+  "checks": {
+   "1": {
+    "status": "PASS",
+    "page": "pp. 91-92, 77, 121",
+    "finding": "Bonus issues of 41,27,868 shares (13-Dec-2022) and 75,67,758 shares (31-May-2023, 1:1), placements at Rs 135 (Jul-2023) and Rs 270 (Mar-May 2024) per Rs 10 share, and a 5:1 split (Dec-2024). EPS is restated for the split in every year. FY26 PAT Rs 70.28 cr / EPS Rs 7.84 = 8.96 crore shares, matching the 8,96,75,000 outstanding; there is no fresh issue, so the count does not change."
+   },
+   "2": {
+    "status": "WATCH",
+    "page": "pp. 78, 374",
+    "finding": "CFO Rs -37.7 / -80.2 / -7.6 cr in FY24-26 against PAT Rs 35.5 / 48.3 / 70.3 cr: cumulative CFO Rs -125.5 cr = -81% of PAT, and free cash flow Rs -146.9 cr. The business reason is growth in milestone-billed project work: revenue more than doubled while unbilled revenue rose Rs 121.1 cr, receivables Rs 79.2 cr, retention money Rs 46.5 cr and inventory Rs 57.5 cr. Equity of Rs 64.8 cr and net borrowings of Rs 103.8 cr funded the gap. Q1 FY27 CFO was Rs +0.2 cr. Each rupee of extra revenue tied up about Rs 0.90 of working capital over FY24-26."
+   },
+   "3": {
+    "status": "PASS",
+    "page": "pp. 76-78",
+    "finding": "Effective tax 25.3% / 29.5% / 25.2% of PBT FY24-26 (FY25 includes Rs 3.05 cr paid under a tax settlement). Tax paid Rs 4.7 / 17.3 / 18.3 cr against current tax of Rs 12.2 / 20.4 / 24.1 cr; current tax liabilities were Rs 19.66 cr at Mar-26 and Rs 19.50 cr at Jun-26, a payment still to be made."
+   },
+   "4": {
+    "status": "WATCH",
+    "page": "pp. 70-72, 265, 267-269",
+    "finding": "Videoline Surveillance Services, a promoter-group company in the same line of business: sales to it Rs 9.9 / 7.9 / 7.4 cr FY24-26, purchases Rs 3.2 / 0.9 cr FY25-26 and Rs 2.6 cr in Q1 FY27, and short-term loans from it (Rs 36.4 cr taken and Rs 34.6 cr repaid in FY26; interest Rs 0.91 cr). Promoter loans peaked at Rs 14.25 cr (Mar-25) and were repaid in FY26. IDSurv Technologies, named a group company, ceased to be a related party on 1-Jul-2023; a customer of that name was the third-largest in FY24 (Rs 35.2 cr) and fifth in FY25 (Rs 30.6 cr)."
+   },
+   "5": {
+    "status": "N.A.",
+    "page": "pp. 67, 118",
+    "finding": "Offer for sale only: the company receives no proceeds. Listing fees are borne by the company; other offer costs are reimbursed by the selling shareholders (Rs 5.37 cr recoverable at Mar-26, Note 37). No objects test applies."
+   },
+   "6": {
+    "status": "PASS",
+    "page": "p. 76",
+    "finding": "No revaluation reserve; PPE at cost (Rs 13.7 cr net at Mar-26)."
+   },
+   "7": {
+    "status": "PASS",
+    "page": "p. 76",
+    "finding": "No goodwill. Intangibles Rs 4.61 cr at Mar-26 (software licences Rs 1.57 cr and intangibles under development Rs 3.02 cr); equity Rs 249.1 cr against borrowings of Rs 110.7 cr."
+   },
+   "8": {
+    "status": "WATCH",
+    "page": "pp. 21-24, 124, 203",
+    "finding": "Largest customer 23.0% / 25.5% / 15.5% of revenue FY24-26 and 34.9% in Q1 FY27; top 10 87.5% / 81.0% / 71.2% and 94.4%. Largest supplier 11.4% / 13.1% / 18.5% and 27.0%; top 10 suppliers 64-74%. Government and PSU revenue fell from 66.0% (FY25) to 27.5% (FY26) and 13.8% (Q1 FY27), while IT-sector customers, mostly other integrators, rose to 60.7% in FY26 and quick-commerce to 47.3% in Q1 FY27. Some counterparties are both customers and suppliers (Iris Global Services, Creative Newtech). One customer is 33.2% of the Sep-26 order book."
+   },
+   "9": {
+    "status": "PASS",
+    "page": "pp. 69, 387-392",
+    "finding": "Contingent liabilities Rs 50.6 cr at Mar-26 (20% of net worth): performance bank guarantees Rs 49.0 cr (partly backed by lien-marked deposits of Rs 3.4 cr) and income-tax matters Rs 1.68 cr. Litigation is mostly recovery claims by the company (arrears Rs 3.21 cr; an insolvency petition for Rs 3.88 cr; damages of Rs 4.50 cr claimed against BECIL in arbitration). One director has a Rs 1.13 cr tax matter. RBI issued a show-cause notice in 2018 to RKG Enterprises on FIU-IND reporting; it replied and has heard nothing since."
+   },
+   "10": {
+    "status": "N.A.",
+    "page": "",
+    "finding": "No investor presentation reviewed."
+   },
+   "R1": {
+    "status": "PASS",
+    "page": "pp. 45-47, 83, 380",
+    "finding": "Goyal Nagpal & Co. (FRN 018289C); no change of auditor in three years. No qualification, reservation or adverse remark (p. 380). CARO observations concern statutory dues only: generally regular, no material arrears over six months, disputed tax dues listed."
+   },
+   "R2": {
+    "status": "WATCH",
+    "page": "pp. 42-45",
+    "finding": "Compounding application filed (Mar-2025) for delays in appointing two independent directors (needed from May-2023 when paid-up capital passed Rs 10 cr; appointed Feb-2024 and Aug-2024) and in forming an audit committee after conversion to a public company (Jan-2023). Some early ROC records and challans cannot be traced. The CMD and one independent director cannot trace their educational certificates. No SEBI or exchange action against the promoters."
+   },
+   "R3": {
+    "status": "N.A.",
+    "page": "p. 118",
+    "finding": "No fresh issue, so no monitoring agency."
+   },
+   "R4": {
+    "status": "PASS",
+    "page": "cover, p. 67",
+    "finding": "Regulation 6(1): QIBs up to 50% (60% of it to anchors: 33.33% of that to mutual funds and 6.67% to insurers and pension funds), non-institutional at least 15%, retail at least 35%; no employee reservation."
+   },
+   "R5": {
+    "status": "WATCH",
+    "page": "pp. 48, 77, 214, 381; Note 38",
+    "finding": "Q1 FY27 revenue Rs 46.9 cr with a loss of Rs 2.27 cr, although the RHP calls the business not seasonal (p. 381); no Q1 FY26 comparative. Order book Rs 137.1 cr at Mar-26 = 0.28x FY26 revenue (1.13x at Mar-24). Services earned 74% of the FY26 segment result (Rs 100.1 cr on Rs 110.7 cr revenue, before unallocated staff and corporate costs of Rs 31.3 cr) against a 9.2% result on solutions."
+   },
+   "R6": {
+    "status": "PASS",
+    "page": "pp. 407-408",
+    "finding": "Motilal Oswal Investment Advisors, an active mainboard BRLM (21 IPOs in FY26 and 21 so far in FY27); the RHP's past-issue table is summarised in Appendix B."
+   }
+  },
+  "gaps": [
+   {
+    "item": "Q1 FY26 comparatives and H1 FY27 results (Q1 FY27 revenue Rs 46.9 cr, loss of Rs 2.27 cr; business stated as not seasonal)",
+    "severity": "High",
+    "source": "Company / Prospectus"
+   },
+   {
+    "item": "Ageing and collection history of unbilled revenue (Rs 146.8 cr) and retention money (Rs 50.6 cr) at Jun-26",
+    "severity": "High",
+    "source": "Company"
+   },
+   {
+    "item": "Whether 'IDSURV Technologies Limited' (FY24 customer 3, FY25 customer 5 and supplier 8) is the group company IDSurv Technologies Private Limited, and why it ceased to be a related party on 1-Jul-2023",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "Anchor allocation (bids 24-Dec-2026)",
+    "severity": "Medium",
+    "source": "NSE / BSE anchor allocation"
+   },
+   {
+    "item": "Customer-wise split of the Sep-26 order book (one customer 33.2%) and its execution schedule",
+    "severity": "Medium",
+    "source": "Company"
+   },
+   {
+    "item": "R&D spend (not disclosed) and whether intangibles under development include staff cost",
+    "severity": "Low",
+    "source": "Company"
+   },
+   {
+    "item": "Orient Technologies FY26 EPS printed as Rs 1.00, making its P/E equal to its price (RHP p. 123)",
+    "severity": "Low",
+    "source": "NSE / company filings"
+   },
+   {
+    "item": "Peers' EBITDA and net debt (RHP gives per-share data only), so no EV/EBITDA leg",
+    "severity": "Low",
+    "source": "Peer filings"
+   },
+   {
+    "item": "Price band and lot (RHP prints [●]); taken from the company's announcement as reported",
+    "severity": "Low",
+    "source": "Price band advertisement"
+   }
+  ]
+ },
+ "anchor": {
+  "inputs": {
+   "name": "Transline Technologies Limited",
+   "board": "Mainboard",
+   "offer": 265,
+   "anchor_px": 265,
+   "issue": 429.07,
+   "emp": 0,
+   "shr": 0,
+   "qib_pct": 0.5,
+   "nii_pct": 0.15,
+   "rii_pct": 0.35,
+   "anc_pct": 0.6,
+   "mf_anc": 0.3333,
+   "ins_anc": 0.0667,
+   "bid_date": "2026-12-24",
+   "allot_date": "2026-12-31",
+   "list_date": "2027-01-04"
+  },
+  "total_shares_lakh": 896.75,
+  "overhang": [
+   [
+    "Pre-IPO non-promoter shareholders (1,407 public holders; after Rahul Jain's 50,000-share OFS)",
+    261.2384,
+    180,
+    "pp. 113-114; six months"
+   ],
+   [
+    "Promoters' minimum contribution (20% of post-issue capital)",
+    179.35,
+    548,
+    "p. 112; eighteen months"
+   ],
+   [
+    "Promoter and promoter-group shares above the minimum contribution (after the OFS)",
+    294.2466,
+    180,
+    "p. 112; six months"
+   ]
+  ]
+ },
+ "valuation": {
+  "inputs": {
+   "name": "Transline Technologies Limited",
+   "basis": "Standalone",
+   "pre_sh": 8.9675,
+   "esop": 0,
+   "fresh": 0,
+   "fresh_sh_fixed": 0,
+   "ofs_sh": 1.61915,
+   "floor": 252,
+   "cap": 265,
+   "obj_net": 0,
+   "exp_pct": 0,
+   "gcp_pct": 0,
+   "ipo_capex": 0,
+   "rev0": 488.459,
+   "rev_prev": 371.078,
+   "ebitda0": 107.894,
+   "da0": 4.347,
+   "pat0": 70.277,
+   "nw0": 249.087,
+   "nd0": 108.281,
+   "nwc0": 349.354,
+   "nwc_prev": 257.546,
+   "capex0": 6.421
+  },
+  "drivers": {
+   "g1": [
+    -0.3,
+    -0.05,
+    0.1
+   ],
+   "g2": [
+    0.05,
+    0.16,
+    0.2
+   ],
+   "g3": [
+    0.08,
+    0.15,
+    0.18
+   ],
+   "g4": [
+    0.08,
+    0.13,
+    0.16
+   ],
+   "g5": [
+    0.08,
+    0.12,
+    0.14
+   ],
+   "m": [
+    0.17,
+    0.2207,
+    0.23
+   ],
+   "nwc": [
+    0.85,
+    0.6374,
+    0.55
+   ],
+   "roic": [
+    0.13,
+    0.2,
+    0.24
+   ]
+  },
+  "rationale": {
+   "g1": "FY27: Bear -30% / Neutral -5% / Bull +10%. Revenue Rs 225.9 / 371.1 / 488.5 cr FY24-26 (+64.3%, +31.6%; p. 77), but Q1 FY27 was Rs 46.9 cr (9.6% of FY26, with a loss) and the order book fell from Rs 255.3 cr (Mar-24) to Rs 137.1 cr (Mar-26, 0.28x FY26 revenue); Rs 140.0 cr at Sep-26 (pp. 23-24, 214). Orders run under a year except AMCs (p. 214): FY26 inflow of Rs 425.4 cr repeated with a Rs 140 cr closing book gives about Rs 422 cr (-14%); 15% more inflow gives about Rs 486 cr (flat). Bear: inflow back to FY25's Rs 308.6 cr.",
+   "g2": "FY28: 5% / 16% / 20%. Recovery toward the F&S market growth of 18.3% a year FY26-31 (video surveillance 20.4%, biometrics 15.0%; pp. 166-168; report commissioned and paid for by the company).",
+   "g3": "FY29: 8% / 15% / 18%, fading toward market growth.",
+   "g4": "FY30: 8% / 13% / 16%.",
+   "g5": "FY31: 8% / 12% / 14%. Neutral five-year CAGR 9.9% (FY31 revenue about Rs 783 cr vs Rs 488 cr in FY26).",
+   "m": "EBITDA excluding other income Rs 51.8 / 78.5 / 107.9 cr = 22.9% / 21.2% / 22.1% of revenue FY24-26 (RHP EBITDA incl. other income Rs 52.3 / 79.4 / 109.2 cr, p. 124); 4.2% in Q1 FY27. Neutral = three-year average 22.07%. Bear 17%: revenue 30% lower at a 2-point lower gross margin, with about Rs 37.5 cr of staff and overheads. Bull 23% (the FY24 level).",
+   "nwc": "Operating working capital = receivables + unbilled revenue + retention money and EMDs + other current assets (excl. IPO costs recoverable from sellers) + inventories - payables - other current liabilities: Rs 113.6 / 257.5 / 349.4 cr = 50.3% / 69.4% / 71.5% of revenue FY24-26; Rs 352.3 cr at Jun-26 (p. 76; Notes 5, 7, 11). Neutral = three-year average 63.7% (house through-cycle rule; releases about Rs 54 cr in FY27). Bear 85%: collections lag a revenue fall. Bull 55%.",
+   "roic": "ROIC (NOPAT on equity plus net debt) about 30.7% / 21.4% / 21.7% FY24-26. Terminal: Neutral 20%; Bear 13%, just above the 11.5% WACC; Bull 24%.",
+   "capex": "D&A Rs 4.35 cr and capex Rs 6.42 cr in FY26 (PPE Rs 3.41 cr + intangibles Rs 3.02 cr; p. 78). An asset-light model: growth capex k = 0.018 per rupee of extra revenue."
+  },
+  "peers": [
+   [
+    "Allied Digital Services Ltd (per share)",
+    "Y",
+    "RHP peer: IT infrastructure services and smart-city / command-centre integration (pp. 123, 186)",
+    "Consolidated (as in RHP)",
+    102.56,
+    1,
+    null,
+    null,
+    null,
+    6.25,
+    118.98,
+    0.1869
+   ],
+   [
+    "Nelco Ltd (per share)",
+    "N",
+    "RHP peer: satellite communications (VSAT); excluded: P/E 494.8x on 3.00% RoNW is not a usable multiple, p. 123",
+    "Consolidated (as in RHP)",
+    717.5,
+    1,
+    null,
+    null,
+    null,
+    1.45,
+    56.46,
+    -0.0216
+   ],
+   [
+    "Orient Technologies Ltd (per share)",
+    "N",
+    "RHP peer: IT infrastructure system integrator; excluded: P/E 196.5x on 1.36% RoNW (EPS Rs 1.00 as printed) is not a usable multiple, p. 123",
+    "Consolidated (as in RHP)",
+    196.52,
+    1,
+    null,
+    null,
+    null,
+    1.0,
+    73.44,
+    0.201
+   ]
+  ]
+ },
+ "kpi": {
+  "ebitda": [
+   51.823,
+   78.539,
+   107.894
+  ],
+  "_cite": "EBITDA excluding other income = RHP EBITDA (PBT + finance cost + D&A, p. 124) less other income: Rs 52.27 / 79.37 / 109.23 cr less Rs 0.45 / 0.83 / 1.34 cr."
+ },
+ "earnings_quality": {
+  "_note": "Pre-tax Rs crore by year [FY24, FY25, FY26]; negative reduces profit.",
+  "adjustments": [
+   {
+    "item": "Liabilities no longer required written back, in other income",
+    "short": "Write-backs",
+    "pre_tax": [
+     -0.232,
+     -0.357,
+     -0.867
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "Note 22 (p. ~320)",
+    "reason": "Old payables reversed to income: Rs 0.23 / 0.36 / 0.87 cr FY24-26 and Rs 0.25 cr in Q1 FY27. Not part of operating earnings."
+   },
+   {
+    "item": "Tax paid under a settlement in FY25 (Rs 3.05 cr after tax, entered at its pre-tax equivalent)",
+    "short": "FY25 tax settlement",
+    "pre_tax": [
+     0,
+     4.077,
+     0
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "p. 77",
+    "reason": "A one-off FY25 tax charge on an earlier-year dispute (the AY 2013-14 income-tax matter of Rs 25.13 cr fell to Rs 1.69 cr in FY25, p. 69). Added back to keep the test two-sided."
+   },
+   {
+    "item": "Foreign-exchange gain / loss",
+    "short": "FX",
+    "pre_tax": [
+     -0.05,
+     -0.112,
+     0.538
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "Notes 22, 28",
+    "reason": "FX gains of Rs 0.05 / 0.11 cr in FY24-25 removed and the FY26 FX loss of Rs 0.54 cr added back; these follow the rupee, not the business."
+   },
+   {
+    "item": "Loss on sale of property, plant and equipment",
+    "short": "PPE sale loss",
+    "pre_tax": [
+     0.113,
+     0.081,
+     0.009
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "p. 78",
+    "reason": "Small one-off disposal losses, added back."
+   },
+   {
+    "item": "Promoter-family pay at the FY26 level",
+    "short": "Promoter pay",
+    "pre_tax": [
+     -1.106,
+     -0.371,
+     0
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "pp. 70-71",
+    "reason": "Pay to Arun, Amita and Drishti Gupta was Rs 1.56 / 2.30 / 2.67 cr FY24-26 (Rs 0.84 cr in Q1 FY27). FY24-25 are restated as if the FY26 level had applied."
+   },
+   {
+    "item": "Intangible additions (software licences and intangibles under development) if expensed, net of amortisation",
+    "short": "Intangibles",
+    "pre_tax": [
+     0.122,
+     -1.635,
+     -2.615
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "Note 3 (p. ~303)",
+    "reason": "Additions of Rs 1.71 cr (FY25) and Rs 3.02 cr (FY26), described as software licences and 'routine expansions'. The RHP does not say they include staff cost, so they are shown for information only."
+   }
+  ],
+  "checked": [
+   "Interest income Rs 0.14 / 0.29 / 0.35 cr on margin-money deposits behind performance guarantees; recurring while guarantees are needed (Note 22)",
+   "Expected credit loss charged Rs 1.24 / 0.10 / 1.20 cr FY24-26 (Rs 0.25 cr written back in Q1 FY27). The Rs 3.11 cr allowance at Mar-26 covers the Rs 3.09 cr disputed balance; undisputed receivables over one year (Rs 25.6 cr) carry no specific provision. Not adjusted; monitored (Note 9)",
+   "Revenue on fixed-price contracts by percentage of completion with milestone billing; unbilled revenue Rs 145.5 cr at Mar-26 (30% of FY26 revenue) is a timing item, not adjusted (Note 21)",
+   "No change in accounting policies; restatement limited to the FY24 Ind AS transition (Note 49)",
+   "Fees, taxes and subscriptions fell from Rs 2.60 cr to Rs 0.50 cr in FY26 after an earlier-year GST demand was closed in FY25; the GST amount is not given separately, so it is not adjusted (pp. 371-372)",
+   "No goodwill, no revaluation, no exceptional items (pp. 76-77)"
+  ]
+ }
+}

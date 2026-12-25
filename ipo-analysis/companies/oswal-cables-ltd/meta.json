@@ -1,0 +1,135 @@
+{
+  "slug": "oswal-cables-ltd",
+  "company": "Oswal Cables Limited",
+  "platform": "Mainboard",
+  "stage": "RHP",
+  "rhp_read": true,
+  "filed_on": "2026-12-21",
+  "doc_date": "2026-12-21",
+  "doc_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-rhp_106412.html",
+  "sector": "Power conductors and cables (T&D, renewables, railways); EPC and a battery-storage project",
+  "brlm": "Pantomath Capital Advisors",
+  "issue_size_cr": 435.0,
+  "price_band": "Rs 100-106",
+  "open_date": "2026-12-28",
+  "close_date": "2026-12-30",
+  "allotment_date": "2026-12-31",
+  "listing_date": "2027-01-04",
+  "lot_size": 141,
+  "exchange": "NSE, BSE",
+  "depth": "Full",
+  "exit_route": "2-3 year hold (assumed)",
+  "status": "analysed",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 28.929,
+    "pat_basis": "restated consolidated profit after tax (total PAT; the only subsidiary is wholly owned)",
+    "eps_basic": 1.53,
+    "eps_diluted": 1.53,
+    "industry_pe": {
+      "high": 63.8,
+      "low": 19.37,
+      "avg": 36.15
+    },
+    "source": "RHP pp. 142-144 (Basis for Offer Price); PAT p. 77",
+    "note": "EPS is on 18.9 crore shares (after the September-2025 4.25:1 bonus and the split to Rs 5), before the fresh issue of about 2.83 crore shares at the cap; on 21.73 crore post-issue shares FY26 EPS is Rs 1.33 and the P/E at Rs 106 is 79.6x. H1 FY27 EPS was Rs 2.34 (six months, not annualised). The industry P/E covers Apar (high), Dynamic Cables (low), KEI and Universal Cables at 17-Dec-2026 closes on FY26 diluted EPS; Diamond Power Infrastructure (140.1x) is excluded as an outlier by the RHP.",
+    "pe_floor_basic": 65.36,
+    "pe_cap_basic": 69.28,
+    "pe_floor_diluted": 65.36,
+    "pe_cap_diluted": 69.28,
+    "floor": 100.0,
+    "cap": 106.0
+  },
+  "call": "Avoid",
+  "headline": "A 55-year-old conductor and cable maker whose H1 FY27 revenue of Rs 647 cr, led by US exports, already exceeds all of FY26; at Rs 106 the price is 79.6x post-issue FY26 EPS (69.3x on the company's basis) against a peer median of 30.7x, and the Neutral fair value of Rs 53.7 is 49% below the cap.",
+  "red_flags": [
+    "P/E 79.6x post-issue FY26 EPS (company basis 69.3x) against a peer median of 30.7x and an industry average of 36.15x; EV/EBITDA about 39x FY26",
+    "Revenue Rs 488 / 630 / 615 cr FY24-26 (-2.5% in FY26), then Rs 647 cr in H1 FY27 alone; EBITDA margin up from 7.0% to 10.4%",
+    "North America 71% of H1 FY27 export revenue (48% of total revenue) against 18% of revenue in FY26; no order book disclosed",
+    "Cumulative CFO Rs 13.5 cr = 16% of FY24-26 PAT; FY26 CFO -Rs 52.5 cr as receivables reached 137 days of revenue",
+    "ROE 21.1% in FY26, the highest in the RHP peer set, on debt-to-equity of 1.70; borrowings Rs 314 cr at Sep-26",
+    "Promoter family sells about Rs 275 cr (OFS Rs 135 cr at the cap plus Rs 140 cr to ValueQuest and Malabar at Rs 106 on 11-Dec-2026) beside a Rs 300 cr fresh issue for a new cables plant and debt repayment"
+  ],
+  "swot": {
+    "strengths": [
+      "ROE 21.1% FY26, highest in the RHP peer set (p. 143)",
+      "EBITDA margin 7.0% (FY24) to 10.4% (H1 FY27) (p. 145)",
+      "50+ customer approvals, RDSO, UL-audited plant (p. 250)",
+      "Exports since 1992 to 24 countries (p. 249)"
+    ],
+    "weaknesses": [
+      "CFO 16% of PAT over FY24-26 (p. 78)",
+      "Debt-to-equity 1.70; borrowings Rs 314 cr at Sep-26 (pp. 76, 145)",
+      "FY26 revenue -2.5% vs peers +17-26% (p. 147)",
+      "Top ten customers 78.8% of H1 FY27 revenue (p. 31)"
+    ],
+    "opportunities": [
+      "Unit-II: cables capacity 28,200 to 1,46,200 KMPA, COD Mar-2027 (p. 251)",
+      "Power cables market +17.8% a year to FY30 (F&S, p. 228)",
+      "North America Rs 309 cr of H1 FY27 export revenue (p. 249)",
+      "100 MW / 200 MWh battery-storage project on a fixed tariff (p. 45)"
+    ],
+    "threats": [
+      "US trade policy: IEEPA duties paid Feb-2025 to Feb-2026 (p. 342)",
+      "Aluminium and copper prices on LME (p. 42)",
+      "Much larger peers: Apar Rs 22,902 cr, KEI Rs 11,748 cr revenue (p. 144)",
+      "Battery storage is a new line with commissioning penalties (p. 44)"
+    ]
+  },
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor bidding 24-Dec-2026; allocation not found in public sources at the time of writing (exchange circular not read)"
+  },
+  "business_stage": "Scaling: a 55-year-old family conductor and cable maker whose revenue was flat at about Rs 615-630 cr in FY25-26 and then reached Rs 647 cr in H1 FY27 alone on US exports, while it builds a new cables plant (COD Mar-2027) and a battery-storage project",
+  "reference_note": "Rs 100-106 and lot 141 as announced by the company and reported (5paisa, Upstox, News24); RHP prints [●]. Fresh Rs 300.00 cr and OFS of 1,27,36,000 shares from the RHP; the OFS is Rs 135.00 cr at Rs 106 (Rs 127.36 cr at Rs 100), so the issue is Rs 435.00 cr at the cap, matching the reported size",
+  "call_basis": "Upper band Rs 106: Neutral fair value Rs 53.7 (DCF Rs 40.1 and relative Rs 59.5 blended 30:70) is 49.4% below the price, more than 30%, and the Bull value Rs 78.9 (-25.5%) is also below it, so the Avoid limb of the call rule (ROUTINE.md hard rule 6) applies. At the Rs 100 floor the Neutral value is 46.3% below. Subscribe would need about Rs 60 or below; Neutral would apply between about Rs 60 and Rs 79. The relative value uses the RHP's four included peers (median P/E 30.7x, P/B 4.44x) on FY26 earnings, with the P/E leg scaled by a growth factor of 1.13 (Neutral revenue growth 24.3% a year against 21.3% peer growth, the median FY24-26 revenue CAGR printed in the RHP, pp. 147-148); at the house default of 12% the factor would hit its 1.60 cap and the Neutral value would be about Rs 62.7 (-40.8%), so the call does not turn on that choice. The H1 FY27 step-up (PAT Rs 44.2 cr in six months) enters through the DCF's FY27 growth of +90%, not the relative base, because the house model does not annualise a stub; at the peer median P/E the price needs annual PAT of about Rs 75 cr, 2.6x FY26.",
+  "files": {
+    "screening": "OSWAL_CABLES_LTD_01_Screening.xlsx",
+    "anchor": "OSWAL_CABLES_LTD_02_Anchor_QIB.xlsx",
+    "valuation": "OSWAL_CABLES_LTD_03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "OSWAL_CABLES_LTD_Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 10.4348,
+      "relative": 49.2369,
+      "blended": 37.5963,
+      "upside_floor": -0.624,
+      "upside_cap": -0.6453
+    },
+    "neutral": {
+      "dcf": 40.0663,
+      "relative": 59.5265,
+      "blended": 53.6884,
+      "upside_floor": -0.4631,
+      "upside_cap": -0.4935
+    },
+    "flags": [
+      "AMBER: DCF and relative diverge by -32.7% - the divergence is the finding; name its cause"
+    ],
+    "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
+    "objects_floor": null,
+    "bull": {
+      "dcf": 94.1297,
+      "relative": 72.4001,
+      "blended": 78.919,
+      "upside_floor": -0.2108,
+      "upside_cap": -0.2555
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 4,
+    "pass": 11,
+    "open": 1
+  },
+  "focus_top": [
+    "Cash flow vs profit",
+    "Customer / supplier / geographic concentration",
+    "Auditor qualifications / changes"
+  ],
+  "analysed_on": "2026-12-25"
+}

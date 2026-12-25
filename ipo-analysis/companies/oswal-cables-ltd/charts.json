@@ -1,0 +1,944 @@
+{
+ "slug": "oswal-cables-ltd",
+ "company": "Oswal Cables Limited",
+ "generated": "2026-12-25T13:36Z",
+ "kpis": [
+  {
+   "label": "Revenue FY26",
+   "value": 614.769,
+   "fmt": "cr",
+   "sub": "CAGR FY24-FY26",
+   "subval": 0.1227,
+   "subfmt": "pct"
+  },
+  {
+   "label": "PAT FY26",
+   "value": 28.929,
+   "fmt": "cr",
+   "sub": "CAGR FY24-FY26",
+   "subval": 0.0401,
+   "subfmt": "pct"
+  },
+  {
+   "label": "EBITDA margin",
+   "value": 0.0927,
+   "fmt": "pct",
+   "sub": "FY24",
+   "subval": 0.0703,
+   "subfmt": "pct"
+  },
+  {
+   "label": "Cash conversion (CFO / PAT, 3 yrs)",
+   "value": 0.1584,
+   "fmt": "pct",
+   "tone": "bad"
+  },
+  {
+   "label": "Cash tax rate (3 yrs)",
+   "value": 0.2287,
+   "fmt": "pct",
+   "tone": "good"
+  },
+  {
+   "label": "P/E at reference (post-issue)",
+   "value": 79.62,
+   "fmt": "x",
+   "sub": "peer median",
+   "subval": 30.7045,
+   "subfmt": "x"
+  },
+  {
+   "label": "Adjusted P/E (earnings quality)",
+   "value": 86.76,
+   "fmt": "x",
+   "sub": "reported",
+   "subval": 79.62,
+   "subfmt": "x"
+  },
+  {
+   "label": "Blended value (Neutral)",
+   "value": 53.6884,
+   "fmt": "rs",
+   "sub": "vs reference",
+   "subval": -0.4935,
+   "subfmt": "pct"
+  },
+  {
+   "label": "Reference price",
+   "value": 106.0,
+   "fmt": "rs",
+   "sub": "Rs 100-106 and lot 141 as announced by the company and reported (5paisa, Upstox, News24); RHP prints [●]. Fresh Rs 300.00 cr and OFS of 1,27,36,000 shares from the RHP; the OFS is Rs 135.00 cr at Rs 106 (Rs 127.36 cr at Rs 100), so the issue is Rs 435.00 cr at the cap, matching the reported size"
+  }
+ ],
+ "focus": [
+  {
+   "level": "WATCH",
+   "title": "Cash flow vs profit",
+   "detail": "CFO Rs 16.8 / 49.2 / -52.5 cr FY24-26 against PAT Rs 26.7 / 29.8 / 28.9 cr: cumulative CFO Rs 13.5 cr = 16% of PAT. FY26 CFO was negative as receivables rose Rs 98.3 cr and inventories Rs 45.3 cr while revenue fell 2.5%; the RHP attributes this to US exports with longer credit and transit periods and stock for orders in hand. H1 FY27 CFO Rs 7.1 cr against PAT Rs 44.2 cr. A business reason is given, so WATCH, not FAIL.",
+   "page": "pp. 33, 78"
+  },
+  {
+   "level": "WATCH",
+   "title": "Customer / supplier / geographic concentration",
+   "detail": "Top customer 14.5% and top ten 57.8% of FY26 revenue, rising to 21.6% and 78.8% in H1 FY27; no long-term contract with the top customer. North America was 71.3% of H1 FY27 export revenue (Rs 308.9 cr, 47.7% of total revenue) against 18.4% of revenue in FY26 and 1.0% in FY25. Top ten suppliers 73.2% of FY26 purchases (84.8% in H1 FY27), aluminium bought on LME-linked terms.",
+   "page": "pp. 31, 41-42, 249-252"
+  },
+  {
+   "level": "WATCH",
+   "title": "Auditor qualifications / changes",
+   "detail": "Emphasis of matter, not qualifications: (a) an IEEPA duty-refund claim of Rs 5.17 cr (Rs 5.24 cr at Sep-26) recognised as an asset for US duties paid Feb-2025 to Feb-2026, expected in FY27; (b) Rs 4.60 cr of export receivables and Rs 0.70 cr of supplier advances written off in FY24, pending RBI EDPMS/IDPMS closure; (c) balances pending confirmation. Kalani & Company's term ended in Sep-2024 and Vikas Jain & Associates were appointed.",
+   "page": "pp. 36-37, 88, 326, 341-342"
+  },
+  {
+   "level": "WATCH",
+   "title": "SME conditions",
+   "detail": "H1 FY27 revenue of Rs 646.8 cr already exceeds FY26 (Rs 614.8 cr), driven by US exports; clearing and forwarding rose to Rs 70.1 cr (10.8% of revenue) from Rs 30.6 cr in all of FY26. FY24-25 are standalone and FY26-H1 FY27 consolidated (subsidiary formed Mar-2026). RHP EBITDA excludes other income, including exchange gains of Rs 8.57 cr in FY26 (used as defined).",
+   "page": "pp. 77, 249-252, 352, 356, 413-416"
+  },
+  {
+   "level": "GUARD",
+   "title": "Valuation model guard",
+   "detail": "AMBER: DCF and relative diverge by -32.7% - the divergence is the finding; name its cause",
+   "page": ""
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (high)",
+   "detail": "Order book and export order pipeline (none disclosed for the company) - decides whether the H1 FY27 run-rate holds",
+   "page": "Company"
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (medium)",
+   "detail": "H1 FY26 comparatives for the H1 FY27 results",
+   "page": "Company"
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (medium)",
+   "detail": "US duties borne by the company and the delivery terms behind clearing and forwarding of Rs 70.1 cr in H1 FY27",
+   "page": "Company"
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (medium)",
+   "detail": "Offer expenses and net proceeds (RHP prints [●]); 5% assumed",
+   "page": "Prospectus"
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (medium)",
+   "detail": "Anchor book (bids 24-Dec-2026); allocation not found at the time of writing",
+   "page": "NSE / BSE anchor allocation"
+  },
+  {
+   "level": "GAP",
+   "title": "Data gap (medium)",
+   "detail": "Cost, funding and timetable of the 100 MW / 200 MWh Badnu battery-storage project",
+   "page": "Company"
+  }
+ ],
+ "comfort": [
+  {
+   "title": "Bonus issue / share-count consistency",
+   "detail": "Bonus of 4.25:1 (7,65,00,000 shares) on 19-Sep-2025, then a split from Rs 10 to Rs 5; EPS restated in every year. FY26 PAT Rs 28.93 cr / EPS Rs 1.53 = 18.9 crore shares, as outstanding. On 11-Dec-2026 the two promoters sold 1,32,07,548 shares (7.0%) to ValueQuest and Malabar funds at Rs 106 a share (Rs 140.0 cr), the cap of the band.",
+   "page": "pp. 77, 97-98, 104, 106, 142"
+  },
+  {
+   "title": "Current vs deferred tax",
+   "detail": "Effective tax 17.2% / 25.3% / 28.1% of PBT FY24-26 and 25.5% in H1 FY27; FY26 includes Rs 1.73 cr of earlier-year tax. Normal 25.17% regime; deferred tax small (Rs 0.88 cr FY26).",
+   "page": "p. 77"
+  },
+  {
+   "title": "Related-party capex & subsidiaries",
+   "detail": "No related-party sales or purchases of goods. Interest on promoter-family unsecured loans Rs 0.74 cr and rent Rs 0.22 cr in FY26; land for some solar and wind assets leased from promoters and relatives. Family pay Rs 2.9 cr in FY26 (Rs 5.5 cr FY25, before the elder Taleras stopped drawing director pay).",
+   "page": "pp. 38, 80-83"
+  },
+  {
+   "title": "Objects arithmetic as price floor",
+   "detail": "Fresh issue Rs 300 cr: Jaipur Unit-II capex Rs 178.74 cr of a Rs 200.72 cr project (Rs 108.88 cr already spent by 30-Nov-2026 from a Yes Bank bridge loan to be repaid from the proceeds; COD 31-Mar-2027 per D&B TEV report), debt repayment Rs 48.00 cr, balance GCP. Not appraised by a bank; Crisil Ratings is the monitoring agency. The existing plants ran at 82-87% in H1 FY27, so the capacity is used.",
+   "page": "pp. 117-141"
+  },
+  {
+   "title": "Revaluation reserve",
+   "detail": "No revaluation reserve.",
+   "page": "p. 76"
+  },
+  {
+   "title": "Goodwill vs tangible equity",
+   "detail": "No goodwill; other intangibles Rs 0.32 cr at Mar-26.",
+   "page": "p. 76"
+  },
+  {
+   "title": "Contingent liabilities",
+   "detail": "Contingent tax demands Rs 2.9 cr at Mar-26 (direct-tax cases Rs 3.65 cr in the litigation chapter); bank guarantees and LCs Rs 97.0 cr are normal course. DRI summons (Oct-2026) on RoDTEP benefits claimed on DFIA exports: Rs 0.06 cr paid under protest, Rs 0.24 cr of credits held back pending the inquiry.",
+   "page": "pp. 79, 433-438"
+  },
+  {
+   "title": "CARO / audit trail",
+   "detail": "No criminal proceedings against the company, promoters or directors; no SEBI or stock-exchange action against the promoters in five years. Only regulatory matter: the DRI RoDTEP inquiry (Rs 0.06 cr paid under protest).",
+   "page": "pp. 433-438"
+  },
+  {
+   "title": "Monitoring agency",
+   "detail": "Crisil Ratings appointed monitoring agency (agreement 14-Dec-2026).",
+   "page": "pp. 9, 90"
+  },
+  {
+   "title": "Eligibility re-computation",
+   "detail": "Regulation 6(1): not more than 50% QIB, at least 15% NII and at least 35% retail; no employee or shareholder reservation.",
+   "page": "cover, p. 469"
+  },
+  {
+   "title": "Lead-manager track record",
+   "detail": "Pantomath Capital Advisors, sole BRLM; of its last ten mainboard issues four traded above the issue price on day 30 and six below (Appendix B).",
+   "page": "pp. 458-459"
+  }
+ ],
+ "scorecard": [
+  {
+   "id": "1",
+   "check": "Bonus issue / share-count consistency",
+   "status": "PASS",
+   "page": "pp. 77, 97-98, 104, 106, 142",
+   "finding": "Bonus of 4.25:1 (7,65,00,000 shares) on 19-Sep-2025, then a split from Rs 10 to Rs 5; EPS restated in every year. FY26 PAT Rs 28.93 cr / EPS Rs 1.53 = 18.9 crore shares, as outstanding. On 11-Dec-2026 the two promoters sold 1,32,07,548 shares (7.0%) to ValueQuest and Malabar funds at Rs 106 a share (Rs 140.0 cr), the cap of the band."
+  },
+  {
+   "id": "2",
+   "check": "Cash flow vs profit",
+   "status": "WATCH",
+   "page": "pp. 33, 78",
+   "finding": "CFO Rs 16.8 / 49.2 / -52.5 cr FY24-26 against PAT Rs 26.7 / 29.8 / 28.9 cr: cumulative CFO Rs 13.5 cr = 16% of PAT. FY26 CFO was negative as receivables rose Rs 98.3 cr and inventories Rs 45.3 cr while revenue fell 2.5%; the RHP attributes this to US exports with longer credit and transit periods and stock for orders in hand. H1 FY27 CFO Rs 7.1 cr against PAT Rs 44.2 cr. A business reason is given, so WATCH, not FAIL."
+  },
+  {
+   "id": "3",
+   "check": "Current vs deferred tax",
+   "status": "PASS",
+   "page": "p. 77",
+   "finding": "Effective tax 17.2% / 25.3% / 28.1% of PBT FY24-26 and 25.5% in H1 FY27; FY26 includes Rs 1.73 cr of earlier-year tax. Normal 25.17% regime; deferred tax small (Rs 0.88 cr FY26)."
+  },
+  {
+   "id": "4",
+   "check": "Related-party capex & subsidiaries",
+   "status": "PASS",
+   "page": "pp. 38, 80-83",
+   "finding": "No related-party sales or purchases of goods. Interest on promoter-family unsecured loans Rs 0.74 cr and rent Rs 0.22 cr in FY26; land for some solar and wind assets leased from promoters and relatives. Family pay Rs 2.9 cr in FY26 (Rs 5.5 cr FY25, before the elder Taleras stopped drawing director pay)."
+  },
+  {
+   "id": "5",
+   "check": "Objects arithmetic as price floor",
+   "status": "PASS",
+   "page": "pp. 117-141",
+   "finding": "Fresh issue Rs 300 cr: Jaipur Unit-II capex Rs 178.74 cr of a Rs 200.72 cr project (Rs 108.88 cr already spent by 30-Nov-2026 from a Yes Bank bridge loan to be repaid from the proceeds; COD 31-Mar-2027 per D&B TEV report), debt repayment Rs 48.00 cr, balance GCP. Not appraised by a bank; Crisil Ratings is the monitoring agency. The existing plants ran at 82-87% in H1 FY27, so the capacity is used."
+  },
+  {
+   "id": "6",
+   "check": "Revaluation reserve",
+   "status": "PASS",
+   "page": "p. 76",
+   "finding": "No revaluation reserve."
+  },
+  {
+   "id": "7",
+   "check": "Goodwill vs tangible equity",
+   "status": "PASS",
+   "page": "p. 76",
+   "finding": "No goodwill; other intangibles Rs 0.32 cr at Mar-26."
+  },
+  {
+   "id": "8",
+   "check": "Customer / supplier / geographic concentration",
+   "status": "WATCH",
+   "page": "pp. 31, 41-42, 249-252",
+   "finding": "Top customer 14.5% and top ten 57.8% of FY26 revenue, rising to 21.6% and 78.8% in H1 FY27; no long-term contract with the top customer. North America was 71.3% of H1 FY27 export revenue (Rs 308.9 cr, 47.7% of total revenue) against 18.4% of revenue in FY26 and 1.0% in FY25. Top ten suppliers 73.2% of FY26 purchases (84.8% in H1 FY27), aluminium bought on LME-linked terms."
+  },
+  {
+   "id": "9",
+   "check": "Contingent liabilities",
+   "status": "PASS",
+   "page": "pp. 79, 433-438",
+   "finding": "Contingent tax demands Rs 2.9 cr at Mar-26 (direct-tax cases Rs 3.65 cr in the litigation chapter); bank guarantees and LCs Rs 97.0 cr are normal course. DRI summons (Oct-2026) on RoDTEP benefits claimed on DFIA exports: Rs 0.06 cr paid under protest, Rs 0.24 cr of credits held back pending the inquiry."
+  },
+  {
+   "id": "10",
+   "check": "Investor presentation vs DRHP",
+   "status": "N.A.",
+   "page": "",
+   "finding": "No investor presentation reviewed."
+  },
+  {
+   "id": "R1",
+   "check": "Auditor qualifications / changes",
+   "status": "WATCH",
+   "page": "pp. 36-37, 88, 326, 341-342",
+   "finding": "Emphasis of matter, not qualifications: (a) an IEEPA duty-refund claim of Rs 5.17 cr (Rs 5.24 cr at Sep-26) recognised as an asset for US duties paid Feb-2025 to Feb-2026, expected in FY27; (b) Rs 4.60 cr of export receivables and Rs 0.70 cr of supplier advances written off in FY24, pending RBI EDPMS/IDPMS closure; (c) balances pending confirmation. Kalani & Company's term ended in Sep-2024 and Vikas Jain & Associates were appointed."
+  },
+  {
+   "id": "R2",
+   "check": "CARO / audit trail",
+   "status": "PASS",
+   "page": "pp. 433-438",
+   "finding": "No criminal proceedings against the company, promoters or directors; no SEBI or stock-exchange action against the promoters in five years. Only regulatory matter: the DRI RoDTEP inquiry (Rs 0.06 cr paid under protest)."
+  },
+  {
+   "id": "R3",
+   "check": "Monitoring agency",
+   "status": "PASS",
+   "page": "pp. 9, 90",
+   "finding": "Crisil Ratings appointed monitoring agency (agreement 14-Dec-2026)."
+  },
+  {
+   "id": "R4",
+   "check": "Eligibility re-computation",
+   "status": "PASS",
+   "page": "cover, p. 469",
+   "finding": "Regulation 6(1): not more than 50% QIB, at least 15% NII and at least 35% retail; no employee or shareholder reservation."
+  },
+  {
+   "id": "R5",
+   "check": "SME conditions",
+   "status": "WATCH",
+   "page": "pp. 77, 249-252, 352, 356, 413-416",
+   "finding": "H1 FY27 revenue of Rs 646.8 cr already exceeds FY26 (Rs 614.8 cr), driven by US exports; clearing and forwarding rose to Rs 70.1 cr (10.8% of revenue) from Rs 30.6 cr in all of FY26. FY24-25 are standalone and FY26-H1 FY27 consolidated (subsidiary formed Mar-2026). RHP EBITDA excludes other income, including exchange gains of Rs 8.57 cr in FY26 (used as defined)."
+  },
+  {
+   "id": "R6",
+   "check": "Lead-manager track record",
+   "status": "PASS",
+   "page": "pp. 458-459",
+   "finding": "Pantomath Capital Advisors, sole BRLM; of its last ten mainboard issues four traded above the issue price on day 30 and six below (Appendix B)."
+  },
+  {
+   "id": "R7",
+   "check": "Firm means of finance",
+   "status": "OPEN",
+   "page": "",
+   "finding": ""
+  }
+ ],
+ "history": {
+  "years": [
+   "FY24",
+   "FY25",
+   "FY26"
+  ],
+  "revenue": [
+   487.751,
+   630.424,
+   614.769
+  ],
+  "ebitda": [
+   34.278,
+   53.627,
+   56.966
+  ],
+  "pat": [
+   26.74,
+   29.772,
+   28.929
+  ],
+  "cfo": [
+   16.814,
+   49.217,
+   -52.501
+  ],
+  "ebitda_margin": [
+   0.0703,
+   0.0851,
+   0.0927
+  ],
+  "pat_margin": [
+   0.0548,
+   0.0472,
+   0.0471
+  ],
+  "inventory": [
+   22.175,
+   44.348,
+   89.655
+  ],
+  "receivables": [
+   163.998,
+   123.112,
+   230.511
+  ],
+  "payables": [
+   100.093,
+   96.616,
+   163.426
+  ],
+  "nwc": [
+   86.08,
+   70.84,
+   156.74
+  ],
+  "nwc_pct": [
+   0.1765,
+   0.1124,
+   0.255
+  ],
+  "unit": "Rs crore"
+ },
+ "valuation": {
+  "reference": 106.0,
+  "floor": 100.0,
+  "cap": 106.0,
+  "reference_note": "Rs 100-106 and lot 141 as announced by the company and reported (5paisa, Upstox, News24); RHP prints [●]. Fresh Rs 300.00 cr and OFS of 1,27,36,000 shares from the RHP; the OFS is Rs 135.00 cr at Rs 106 (Rs 127.36 cr at Rs 100), so the issue is Rs 435.00 cr at the cap, matching the reported size",
+  "scenarios": {
+   "bear": {
+    "dcf": 10.4348,
+    "relative": 49.2369,
+    "blended": 37.5963,
+    "upside_floor": -0.624,
+    "upside_cap": -0.6453
+   },
+   "neutral": {
+    "dcf": 40.0663,
+    "relative": 59.5265,
+    "blended": 53.6884,
+    "upside_floor": -0.4631,
+    "upside_cap": -0.4935
+   },
+   "bull": {
+    "dcf": 94.1297,
+    "relative": 72.4001,
+    "blended": 78.919,
+    "upside_floor": -0.2108,
+    "upside_cap": -0.2555
+   }
+  },
+  "objects_floor": null,
+  "wacc": 0.115,
+  "tv_share": 0.7213,
+  "reverse": {
+   "sentence": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
+   "levers": [
+    {
+     "label": "Lever 1 - implied perpetual growth on current FCFF",
+     "required": "n.m. (FCF negative)",
+     "actual": 0.06
+    },
+    {
+     "label": "Lever 2 - implied WACC at terminal g",
+     "required": "n.m. (FCF negative)",
+     "actual": 0.115
+    },
+    {
+     "label": "Lever 3 - required EBIT margin (steady state)",
+     "required": 0.4262914318813545,
+     "actual": 0.0848
+    },
+    {
+     "label": "Lever 4 - required NWC % of revenue (steady state)",
+     "required": "Unreachable: needs negative working capital",
+     "actual": 0.255
+    }
+   ]
+  }
+ },
+ "dcf": {
+  "years": [
+   "Y0 (A)",
+   "Y1",
+   "Y2",
+   "Y3",
+   "Y4",
+   "Y5"
+  ],
+  "revenue": [
+   614.769,
+   1168.0611,
+   1343.2703,
+   1504.4627,
+   1654.909,
+   1820.3999
+  ],
+  "ebitda": [
+   56.966,
+   96.5987,
+   111.0885,
+   124.4191,
+   136.861,
+   150.5471
+  ],
+  "nopat": [
+   39.0328,
+   65.4546,
+   75.2728,
+   84.3055,
+   92.7361,
+   102.0097
+  ],
+  "fcff": [
+   -103.6492,
+   -96.8159,
+   -27.9866,
+   55.0813,
+   65.4602,
+   72.0062
+  ]
+ },
+ "sensitivity": {
+  "wacc_g": {
+   "rows": [
+    0.095,
+    0.105,
+    0.115,
+    0.125,
+    0.135
+   ],
+   "cols": [
+    0.05,
+    0.055,
+    0.06,
+    0.065,
+    0.07
+   ],
+   "values": [
+    [
+     58.2243,
+     61.2839,
+     65.1912,
+     70.3705,
+     77.5863
+    ],
+    [
+     46.4731,
+     47.9972,
+     49.8408,
+     52.124,
+     55.0353
+    ],
+    [
+     38.3656,
+     39.1517,
+     40.0663,
+     41.148,
+     42.4526
+    ],
+    [
+     32.4444,
+     32.8453,
+     33.2968,
+     33.8114,
+     34.4065
+    ],
+    [
+     27.9379,
+     28.1272,
+     28.3329,
+     28.5585,
+     28.8085
+    ]
+   ]
+  },
+  "nwc_margin": {
+   "rows": [
+    0.1213,
+    0.1513,
+    0.1813,
+    0.2113,
+    0.2413
+   ],
+   "cols": [
+    0.0627,
+    0.0727,
+    0.0827,
+    0.0927,
+    0.1027
+   ],
+   "values": [
+    [
+     31.1264,
+     38.1646,
+     45.2027,
+     52.2409,
+     59.2791
+    ],
+    [
+     28.5582,
+     35.5964,
+     42.6345,
+     49.6727,
+     56.7108
+    ],
+    [
+     25.99,
+     33.0281,
+     40.0663,
+     47.1044,
+     54.1426
+    ],
+    [
+     23.4217,
+     30.4599,
+     37.498,
+     44.5362,
+     51.5743
+    ],
+    [
+     20.8535,
+     27.8916,
+     34.9298,
+     41.9679,
+     49.0061
+    ]
+   ]
+  }
+ },
+ "peers": [
+  {
+   "name": "Dynamic Cables Ltd",
+   "pe": 19.3743,
+   "pb": 3.5767,
+   "issuer": false
+  },
+  {
+   "name": "Universal Cables Ltd",
+   "pe": 22.8441,
+   "pb": 1.9704,
+   "issuer": false
+  },
+  {
+   "name": "Apar Industries Ltd",
+   "pe": 63.803,
+   "pb": 11.5379,
+   "issuer": false
+  },
+  {
+   "name": "KEI Industries Ltd",
+   "pe": 38.5649,
+   "pb": 5.3115,
+   "issuer": false
+  },
+  {
+   "name": "Oswal Cables Limited at reference",
+   "pe": 79.6225,
+   "pb": 5.4525,
+   "issuer": true
+  }
+ ],
+ "offer": {
+  "structure": [
+   {
+    "label": "Anchor: MF reserved",
+    "value": 43.4958
+   },
+   {
+    "label": "Anchor: insurers & pension",
+    "value": 8.7044
+   },
+   {
+    "label": "Anchor: open pool",
+    "value": 78.3003
+   },
+   {
+    "label": "QIB (non-anchor)",
+    "value": 87.0003
+   },
+   {
+    "label": "Non-institutional",
+    "value": 65.2502
+   },
+   {
+    "label": "Retail",
+    "value": 152.2506
+   }
+  ],
+  "issue_cr": 435.0016,
+  "overhang": [
+   {
+    "label": "Anchor - tranche 1",
+    "shares_lakh": 61.5568,
+    "days": 30,
+    "pct_float": 0.2143
+   },
+   {
+    "label": "Anchor - tranche 2",
+    "shares_lakh": 61.5568,
+    "days": 90,
+    "pct_float": 0.1765
+   },
+   {
+    "label": "Pre-IPO non-promoter shareholders (ValueQuest and Malabar funds, bought at Rs 106 on 11-Dec-2026)",
+    "shares_lakh": 132.0755,
+    "days": 180,
+    "pct_float": 0.3218
+   },
+   {
+    "label": "Promoters' minimum contribution (20% of post-issue capital)",
+    "shares_lakh": 434.6038,
+    "days": 1095,
+    "pct_float": 0.25
+   },
+   {
+    "label": "Promoter and promoter-group shares above minimum contribution (after the OFS)",
+    "shares_lakh": 1195.9607,
+    "days": 365,
+    "pct_float": 2.2047
+   }
+  ]
+ },
+ "brlm": {
+  "bankers": [],
+  "issues": []
+ },
+ "swot": {
+  "strengths": [
+   "ROE 21.1% FY26, highest in the RHP peer set (p. 143)",
+   "EBITDA margin 7.0% (FY24) to 10.4% (H1 FY27) (p. 145)",
+   "50+ customer approvals, RDSO, UL-audited plant (p. 250)",
+   "Exports since 1992 to 24 countries (p. 249)"
+  ],
+  "weaknesses": [
+   "CFO 16% of PAT over FY24-26 (p. 78)",
+   "Debt-to-equity 1.70; borrowings Rs 314 cr at Sep-26 (pp. 76, 145)",
+   "FY26 revenue -2.5% vs peers +17-26% (p. 147)",
+   "Top ten customers 78.8% of H1 FY27 revenue (p. 31)"
+  ],
+  "opportunities": [
+   "Unit-II: cables capacity 28,200 to 1,46,200 KMPA, COD Mar-2027 (p. 251)",
+   "Power cables market +17.8% a year to FY30 (F&S, p. 228)",
+   "North America Rs 309 cr of H1 FY27 export revenue (p. 249)",
+   "100 MW / 200 MWh battery-storage project on a fixed tariff (p. 45)"
+  ],
+  "threats": [
+   "US trade policy: IEEPA duties paid Feb-2025 to Feb-2026 (p. 342)",
+   "Aluminium and copper prices on LME (p. 42)",
+   "Much larger peers: Apar Rs 22,902 cr, KEI Rs 11,748 cr revenue (p. 144)",
+   "Battery storage is a new line with commissioning penalties (p. 44)"
+  ]
+ },
+ "earnings_quality": {
+  "years": [
+   "FY24",
+   "FY25",
+   "FY26"
+  ],
+  "price": 106.0,
+  "shares": 21.7302,
+  "tax": 0.2517,
+  "rows": [
+   {
+    "basis": "Reported FY26",
+    "pat": 28.929,
+    "eps": 1.3313,
+    "pe": 79.62
+   },
+   {
+    "basis": "FY26 after: PPE sale profit",
+    "pat": 28.929,
+    "eps": 1.3313,
+    "pe": 79.62
+   },
+   {
+    "basis": "FY26 after: Windmill sale",
+    "pat": 28.7292,
+    "eps": 1.3221,
+    "pe": 80.18
+   },
+   {
+    "basis": "FY26 after: Unrealised FX gain",
+    "pat": 24.8163,
+    "eps": 1.142,
+    "pe": 92.82
+   },
+   {
+    "basis": "FY26 after: FY24 write-off",
+    "pat": 24.8163,
+    "eps": 1.142,
+    "pe": 92.82
+   },
+   {
+    "basis": "FY26 after: Prior-year tax",
+    "pat": 26.5494,
+    "eps": 1.2218,
+    "pe": 86.76
+   },
+   {
+    "basis": "FY26 after: Family pay",
+    "pat": 26.5494,
+    "eps": 1.2218,
+    "pe": 86.76
+   },
+   {
+    "basis": "FY24-FY26 average, reported",
+    "pat": 28.4803,
+    "eps": 1.3106,
+    "pe": 80.88
+   },
+   {
+    "basis": "FY24-FY26 average, adjusted",
+    "pat": 27.1309,
+    "eps": 1.2485,
+    "pe": 84.9
+   }
+  ],
+  "adjustments": [
+   {
+    "item": "Profit on sale of property, plant and equipment",
+    "short": "PPE sale profit",
+    "pre_tax": [
+     -9.826,
+     0.0,
+     0.0
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "pp. 78, 352",
+    "reason": "Rs 9.83 cr gain in FY24 other income (proceeds Rs 10.0 cr); one-off.",
+    "post_tax": [
+     -7.3528,
+     0.0,
+     0.0
+    ],
+    "pe_if_applied": 79.62
+   },
+   {
+    "item": "Profit on slump sale of the Sikar windmill",
+    "short": "Windmill sale",
+    "pre_tax": [
+     0.0,
+     0.0,
+     -0.267
+    ],
+    "include": true,
+    "confidence": "High",
+    "page": "p. 352",
+    "reason": "Rs 0.27 cr gain in FY26 other income; one-off.",
+    "post_tax": [
+     0.0,
+     0.0,
+     -0.1998
+    ],
+    "pe_if_applied": 80.18
+   },
+   {
+    "item": "Unrealised foreign-exchange gain in other income",
+    "short": "Unrealised FX gain",
+    "pre_tax": [
+     -1.276,
+     -0.742,
+     -5.229
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "pp. 78, 352",
+    "reason": "Unrealised exchange gain Rs 1.28 / 0.74 / 5.23 cr FY24-26 (Rs 3.82 cr in H1 FY27), mainly on US-dollar export receivables; it reverses if the rupee strengthens. Realised gains are kept.",
+    "post_tax": [
+     -0.9548,
+     -0.5552,
+     -3.9129
+    ],
+    "pe_if_applied": 92.08
+   },
+   {
+    "item": "Old export receivables written off",
+    "short": "FY24 write-off",
+    "pre_tax": [
+     4.603,
+     0.0,
+     0.0
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "pp. 36, 356",
+    "reason": "Rs 4.60 cr of foreign receivables written off in FY24 under the RBI limit (auditor's emphasis of matter); a one-off clean-up, added back to keep the test two-sided.",
+    "post_tax": [
+     3.4444,
+     0.0,
+     0.0
+    ],
+    "pe_if_applied": 79.62
+   },
+   {
+    "item": "Earlier-year current tax (pre-tax equivalent)",
+    "short": "Prior-year tax",
+    "pre_tax": [
+     0.707,
+     -0.226,
+     2.316
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "p. 77",
+    "reason": "Current tax for earlier years Rs 0.53 / -0.17 / 1.73 cr FY24-26, shown at its pre-tax equivalent at 25.17% so that the after-tax effect equals the charge; it does not recur.",
+    "post_tax": [
+     0.529,
+     -0.1691,
+     1.7331
+    ],
+    "pe_if_applied": 75.12
+   },
+   {
+    "item": "Promoter-family pay at the FY26 level",
+    "short": "Family pay",
+    "pre_tax": [
+     1.95,
+     2.58,
+     0.0
+    ],
+    "include": true,
+    "confidence": "Medium",
+    "page": "pp. 80-81, 302-303",
+    "reason": "Pay to promoters and relatives Rs 4.83 / 5.46 / 2.88 cr FY24-26: the elder Taleras drew director pay of Rs 1.13-1.29 cr each until FY25; the promoters' current terms are Rs 1.2 cr each. FY24-25 restated as if the FY26 level had applied.",
+    "post_tax": [
+     1.4592,
+     1.9306,
+     0.0
+    ],
+    "pe_if_applied": 79.62
+   },
+   {
+    "item": "IEEPA duty-refund claim recognised as an asset",
+    "short": "IEEPA refund claim",
+    "pre_tax": [
+     0.0,
+     0.0,
+     -5.167
+    ],
+    "include": false,
+    "confidence": "Low",
+    "page": "pp. 36, 341-342",
+    "reason": "Rs 5.17 cr claim for US duties paid Feb-2025 to Feb-2026, recognised at Mar-26 and expected in FY27 (auditor's emphasis of matter). The RHP does not show the P&L line; if the refund were not received and the credit sits in FY26 profit, FY26 pre-tax profit would be Rs 5.17 cr lower. Shown for information.",
+    "post_tax": [
+     0.0,
+     0.0,
+     -3.8665
+    ],
+    "pe_if_applied": 91.91
+   }
+  ],
+  "adjusted_pat": [
+   23.865,
+   30.9783,
+   26.5494
+  ],
+  "pe_reported": 79.62,
+  "pe_adjusted": 86.76,
+  "pat_change": -0.0823,
+  "material": false,
+  "verdict": "Reported P/E is a fair measure: the adjustments found move FY26 PAT by -8.2%, within the 10% threshold. On the FY24-FY26 average, which smooths one-year items, the P/E is 80.9x reported and 84.9x adjusted.",
+  "flags": [
+   "Rs 9.83 cr gain in FY24 other income (proceeds Rs 10.0 cr); one-off.",
+   "Rs 0.27 cr gain in FY26 other income; one-off.",
+   "Unrealised exchange gain Rs 1.28 / 0.74 / 5.23 cr FY24-26 (Rs 3.82 cr in H1 FY27), mainly on US-dollar export receivables; it reverses if the rupee strengthens. Realised gains are kept.",
+   "Rs 4.60 cr of foreign receivables written off in FY24 under the RBI limit (auditor's emphasis of matter); a one-off clean-up, added back to keep the test two-sided.",
+   "Current tax for earlier years Rs 0.53 / -0.17 / 1.73 cr FY24-26, shown at its pre-tax equivalent at 25.17% so that the after-tax effect equals the charge; it does not recur.",
+   "Pay to promoters and relatives Rs 4.83 / 5.46 / 2.88 cr FY24-26: the elder Taleras drew director pay of Rs 1.13-1.29 cr each until FY25; the promoters' current terms are Rs 1.2 cr each. FY24-25 restated as if the FY26 level had applied."
+  ],
+  "checked": [
+   "Interest on deposits Rs 1.53 / 3.26 / 2.80 cr FY24-26, mainly margin money behind guarantees and LCs; recurring (p. 352)",
+   "Borrowing cost capitalised under Ind AS 23 on the solar plants and Unit-II: Rs 0.06 / 0.53 cr FY25-26 (small), Rs 3.13 cr in H1 FY27 while Unit-II is built (p. 355)",
+   "Expected credit loss charged in profit: Rs 1.70 / 0.04 / 0.91 cr FY24-26 and Rs 1.61 cr in H1 FY27; allowance Rs 3.46 cr at Mar-26, 1.5% of gross receivables (pp. 340, 356)",
+   "Commission expense Rs 16.60 cr in FY24 (3.4% of revenue), Rs 2.14 cr FY25, Rs 0.04 cr FY26: operating, not adjusted (p. 356)",
+   "No exceptional items, goodwill or revaluation; depreciation policy unchanged (pp. 76-77)"
+  ]
+ },
+ "counts": {
+  "fail": 0,
+  "watch": 4,
+  "pass": 11,
+  "open": 1
+ }
+}

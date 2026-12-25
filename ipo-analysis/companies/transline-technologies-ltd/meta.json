@@ -1,0 +1,134 @@
+{
+  "slug": "transline-technologies-ltd",
+  "company": "Transline Technologies Limited",
+  "platform": "Mainboard",
+  "stage": "RHP",
+  "rhp_read": true,
+  "doc_date": "2026-12-17",
+  "doc_url": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
+  "sector": "Video surveillance, biometrics and IT infrastructure system integration",
+  "brlm": "Motilal Oswal Investment Advisors",
+  "issue_size_cr": 429.07,
+  "price_band": "Rs 252-265",
+  "open_date": "2026-12-28",
+  "close_date": "2026-12-30",
+  "allotment_date": "2026-12-31",
+  "listing_date": "2027-01-04",
+  "lot_size": 56,
+  "exchange": "NSE, BSE",
+  "depth": "Full",
+  "exit_route": "2-3 year hold (assumed)",
+  "status": "analysed",
+  "company_pe": {
+    "period": "FY26",
+    "pat_cr": 70.28,
+    "pat_basis": "restated standalone profit after tax (the company has no subsidiary)",
+    "eps_basic": 7.84,
+    "eps_diluted": 7.84,
+    "industry_pe": {
+      "high": 494.83,
+      "low": 16.41,
+      "avg": 235.92
+    },
+    "source": "RHP pp. 121-123 (Basis for Offer Price); PAT p. 77",
+    "note": "There is no fresh issue, so the share count before and after the offer is the same (8,96,75,000) and the company's P/E equals ours: Rs 265 / Rs 7.84 = 33.8x. The industry P/E is the simple average of the RHP's three peers on 11-Dec-2026 closes: Nelco 494.83x, Orient Technologies 196.52x and Allied Digital Services 16.41x. The first two earned RoNW of 3.00% and 1.36%, so their P/Es are not usable multiples. Q1 FY27 EPS was Rs -0.25 (three months, not annualised).",
+    "pe_floor_basic": 32.14,
+    "pe_cap_basic": 33.8,
+    "pe_floor_diluted": 32.14,
+    "pe_cap_diluted": 33.8,
+    "floor": 252.0,
+    "cap": 265.0
+  },
+  "call": "Avoid",
+  "call_basis": "Upper band Rs 265: Neutral fair value Rs 101.7 (DCF Rs 138.3 and relative Rs 86.0 blended 30:70) is 61.6% below the price, more than 30%, and the Bull value Rs 137.2 (-48.2%) is also below it, so the Avoid limb of the call rule (ROUTINE.md hard rule 6) applies. At the Rs 252 floor the Neutral value is 59.6% below. Subscribe would need about Rs 113 or below; Neutral would apply between about Rs 113 and Rs 145. The relative value rests on one usable RHP peer (Allied Digital: P/E 16.41x, P/B 0.86x); the other two RHP peers trade at 196.5x and 494.8x on depressed earnings and are excluded. On P/E alone the Neutral value would be Rs 123.4, and with Allied's cited 18.7% revenue growth as peer growth Rs 92.1, so the call does not turn on those choices.",
+  "headline": "Transline grew revenue 47% a year to Rs 488 cr in FY26 at a 22% EBITDA margin, but its operating cash flow over FY24-26 was Rs -125.5 cr against PAT of Rs 154.1 cr and its order book has fallen to 0.28x revenue; the offer for sale at Rs 265 prices it at 33.8x FY26 EPS and 9.5x book.",
+  "red_flags": [
+    "P/E 33.8x FY26 EPS of Rs 7.84 at Rs 265 (no fresh issue, so no dilution), P/B 9.5x, EV/EBITDA about 23.0x; Allied Digital, the one usable RHP peer, trades at 16.4x and 0.86x book",
+    "Revenue Rs 225.9 / 371.1 / 488.5 cr FY24-26 (+47% a year); EBITDA margin 22.1% and RoNW 32.9% in FY26; PAT Rs 70.3 cr (+45%)",
+    "Cumulative CFO Rs -125.5 cr over FY24-26 against PAT of Rs 154.1 cr; working capital 71.5% of revenue at Mar-26, incl. unbilled revenue of Rs 145.5 cr",
+    "Order book Rs 255.3 cr (Mar-24) to Rs 137.1 cr (Mar-26, 0.28x revenue); Q1 FY27 revenue Rs 46.9 cr with a loss of Rs 2.3 cr",
+    "Top 10 customers 71% of FY26 revenue (94% in Q1 FY27); government and PSU share down from 66% to 27% as sales to other integrators and quick commerce grew",
+    "Asset-light: FY26 capex Rs 6.4 cr against EBITDA of Rs 107.9 cr; net debt Rs 108.3 cr = 1.0x EBITDA, debt-to-equity 0.44x"
+  ],
+  "swot": {
+    "strengths": [
+      "Revenue CAGR 47% FY24-26 to Rs 488.5 cr; PAT up 41% a year to Rs 70.3 cr (p. 124)",
+      "EBITDA margin 21-23% in each of FY24-26; RoNW 32.9% and RoCE 47.0% in FY26 (p. 124)",
+      "Asset-light: FY26 capex Rs 6.4 cr; services segment result Rs 100.1 cr on Rs 110.7 cr revenue (p. 78; Note 38)",
+      "25 years in surveillance and biometrics; 317 customers in FY26; AMCs on 25,640 cameras (pp. 201, 125)"
+    ],
+    "weaknesses": [
+      "Cumulative CFO Rs -125.5 cr against PAT Rs 154.1 cr over FY24-26 (p. 78)",
+      "Working capital 71.5% of revenue at Mar-26: unbilled revenue Rs 145.5 cr, retention Rs 63.4 cr (Notes 5, 11)",
+      "Top 10 customers 71.2% of FY26 revenue and 94.4% in Q1 FY27 (p. 23)",
+      "Traded content high: purchases 70% of FY26 revenue; solutions segment result 9.2% (p. 77; Note 38)"
+    ],
+    "opportunities": [
+      "F&S: India video surveillance and biometrics market Rs 43,111 cr in FY26, 18.3% a year to FY31 (p. 166)",
+      "Public-safety projects, e.g. a command centre for CCTV at 151 railway stations (p. 201)",
+      "Private demand: quick-commerce customers 47.3% of Q1 FY27 revenue (p. 203)",
+      "Own software (StorePulse, CamStore, CheckCam, IDOne, CamPulse); SaaS only 0.04% of FY26 revenue (p. 201)"
+    ],
+    "threats": [
+      "Order book Rs 137.1 cr at Mar-26 = 0.28x revenue, down from 1.13x at Mar-24 (p. 214)",
+      "Price competition from integrators and IT service firms in tenders (p. 48)",
+      "Import and trade restrictions on cameras and components could raise costs or limit bids (p. 22)",
+      "Slow public-sector payment: receivables over one year Rs 28.7 cr gross at Mar-26 (Note 9)"
+    ]
+  },
+  "anchor": {
+    "amount_cr": null,
+    "investors": null,
+    "mf_share": null,
+    "source": "Anchor bidding 24-Dec-2026; allocation not reviewed for this note (about Rs 128.7 cr at the cap if the anchor portion is fully allotted)"
+  },
+  "business_stage": "Scaling: a 25-year-old integrator (incorporated 2001) that more than doubled revenue in FY24-26, moving from government tenders toward sales through other integrators and to private companies; growth so far funded by equity and debt rather than operating cash",
+  "reference_note": "Rs 252-265 and lot 56 as announced by the company and reported (PL Capital, Flattrade); RHP prints [●]. One aggregator's Rs 265-280 / lot 53 is unconfirmed and not used.",
+  "files": {
+    "screening": "TRANSLINE_TECHNOLOGIES_L_01_Screening.xlsx",
+    "anchor": "TRANSLINE_TECHNOLOGIES_L_02_Anchor_QIB.xlsx",
+    "valuation": "TRANSLINE_TECHNOLOGIES_L_03_Valuation.xlsx",
+    "note": "note.md",
+    "pdf": "TRANSLINE_TECHNOLOGIES_L_Report.pdf"
+  },
+  "model": {
+    "bear": {
+      "dcf": 43.9479,
+      "relative": 72.2809,
+      "blended": 63.781,
+      "upside_floor": -0.7469,
+      "upside_cap": -0.7593
+    },
+    "neutral": {
+      "dcf": 138.2582,
+      "relative": 86.0062,
+      "blended": 101.6818,
+      "upside_floor": -0.5965,
+      "upside_cap": -0.6163
+    },
+    "flags": [
+      "AMBER: DCF and relative diverge by 60.8% - the divergence is the finding; name its cause"
+    ],
+    "reverse_dcf": "Current free cash flow is negative, so no multiple can be stated: the price assumes cash generation improves from here.",
+    "objects_floor": null,
+    "bull": {
+      "dcf": 204.7826,
+      "relative": 108.1833,
+      "blended": 137.1631,
+      "upside_floor": -0.4557,
+      "upside_cap": -0.4824
+    }
+  },
+  "counts": {
+    "fail": 0,
+    "watch": 5,
+    "pass": 8,
+    "open": 1
+  },
+  "focus_top": [
+    "Cash flow vs profit",
+    "Related-party capex & subsidiaries",
+    "Customer / supplier / geographic concentration"
+  ],
+  "analysed_on": "2026-12-25"
+}
