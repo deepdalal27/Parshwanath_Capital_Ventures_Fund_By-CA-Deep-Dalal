@@ -53,7 +53,7 @@ Never write a number you did not find in today's search. If you cannot verify a 
 - For a **quote** post: `"kind": "quote"`, `"label": "Investing Wisdom"`, `"headline": ""`, `"stats": []`,
   `"points": []`, `"chart": {"type": "none", "title": "", "unit": "", "labels": [], "values": [], "source": ""}`,
   and fill `quote` (max 220 chars) and `quote_author`. The script adds CA Deep Dalal's photo and the
-  "CA Deep Dalal, Fund Manager" card. The quote stays credited to the person who said it.
+  "CA Deep Dalal, Chartered Accountant" card. The quote stays credited to the person who said it.
 - Bar charts: `values` are plain numbers (no % sign) and in the same order as `labels`. Labels max 16 chars.
 
 ### 3. Preview and check
@@ -77,7 +77,7 @@ Do not open a pull request. The history lives on the `linkedin-history` branch.
 
 If `LINKEDIN_ORG_ID` or a LinkedIn token is missing, or LinkedIn refuses the request (for example a 403
 from the network proxy, or 401 for an expired token), do not retry repeatedly. Finish with the preview
-image and caption so the fund manager can post by hand, and state exactly what is missing.
+image and caption so Deep can post by hand, and state exactly what is missing.
 
 ### 5. Report
 End with: the post type, the headline or quote, the LinkedIn link printed by the script (or why it was
