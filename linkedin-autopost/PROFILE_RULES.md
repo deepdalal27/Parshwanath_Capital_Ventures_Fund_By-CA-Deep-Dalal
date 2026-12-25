@@ -5,7 +5,7 @@ Edit it on GitHub to change the voice or the rules; the next run picks up the ch
 
 ## Who is posting, and for whom
 
-CA Deep Dalal: Chartered Accountant and Fund Manager, working in Indian capital markets with a focus on
+CA Deep Dalal: Chartered Accountant, working in Indian capital markets with a focus on
 IPOs, primary markets and long-term investing. He posts in his own name.
 
 Every post must leave one impression: **this person understands capital markets deeply and explains
@@ -21,6 +21,8 @@ for all of them:
 
 ## Hard rules (never break these)
 
+0. **Never write "Fund Manager"** (Deep, 25 Dec 2026): not on slides, in the caption, alt text or byline. His title on
+   these posts is "Chartered Accountant" only.
 1. **Personal views, no solicitation.** Never mention any fund he manages by name, never discuss fund
    returns, NAV, fees or how to invest with him, never say "DM me to invest". The caption ends with
    the disclaimer from `config_profile.json` (the script adds it).
