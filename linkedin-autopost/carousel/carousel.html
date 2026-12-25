@@ -80,7 +80,7 @@ function chrome(i, inner, opts={}){
     <div class="top"><div style="display:flex;align-items:center"><span class="tag">${esc(P.label||'')}</span>${P.date?`<span class="date">${esc(P.date)}</span>`:''}</div>
       <span class="count">${String(i+1).padStart(2,'0')} / ${String(N).padStart(2,'0')}</span></div>
     <div class="body">${inner}</div>
-    ${opts.noFoot?'':`<div class="foot"><div class="sig"><div class="av" style="background-image:url('${P.avatar}')"></div><div><b>CA Deep Dalal</b><span>Chartered Accountant · Fund Manager</span></div></div>
+    ${opts.noFoot?'':`<div class="foot"><div class="sig"><div class="av" style="background-image:url('${P.avatar}')"></div><div><b>CA Deep Dalal</b><span>Chartered Accountant</span></div></div>
       ${photoSlide?'':(last?'<div class="swipe">Save · Share</div>':'<div class="swipe">Swipe <i>→</i></div>')}</div>`}
   </section>`;
 }

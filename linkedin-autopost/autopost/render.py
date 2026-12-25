@@ -1,7 +1,7 @@
 """Draw the branded 1080x1350 post image.
 
 Market post: logo header, headline, stat tiles, a data chart (bar or line), key observations.
-Quote post:  dark card with the Fund Manager's photo, the quote, and "CA Deep Dalal, Fund Manager".
+Quote post:  dark card with Deep's photo, the quote, and "CA Deep Dalal, Chartered Accountant".
 Both end with the registration + address footer.
 
 Colours follow the website (assets/css/main.css). Gain/loss colours were checked for
@@ -283,7 +283,7 @@ def _market(img, d, post, cfg, y, footer_top):
 # ---------------------------------------------------------------- quote post
 
 def _portrait(path, w, h):
-    """Crop the Fund Manager photo to w x h and feather its left and top edges into the card."""
+    """Crop Deep's photo to w x h and feather its left and top edges into the card."""
     src = Image.open(path).convert("RGB")
     sw, sh = src.size
     ratio = w / h
