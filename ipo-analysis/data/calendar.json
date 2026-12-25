@@ -923,6 +923,21 @@
       "slug": "conceptia-technologies-ltd",
       "report": "to_do",
       "rhp_zip": "https://nsearchives.nseindia.com/content/ipo/RHP_CONCEPTIA.zip"
+    },
+    {
+      "company": "Utazzo Services Limited",
+      "platform": "SME",
+      "exchange": "BSE SME",
+      "open_date": "2026-12-28",
+      "close_date": "2026-12-30",
+      "allotment_date": "2026-12-31",
+      "listing_date": "2027-01-04",
+      "price_band": "Rs 63",
+      "lot_size": 2000,
+      "source": "Fixed-price issue of 27,76,000 fresh shares at Rs 63 (about Rs 17.49 cr), lot 2,000 (minimum application 4,000 shares), allotment 31-Dec, listing 04-Jan-2027 as reported by Upstox/IPO Watch/Multibagg; RHP not reachable (BSE refuses automated requests)",
+      "status": "Upcoming",
+      "slug": "utazzo-services-ltd",
+      "report": "to_do"
     }
   ]
 }
